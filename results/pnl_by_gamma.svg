@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="480" viewBox="0 0 760 480">
+<rect width="100%" height="100%" fill="white"/>
+<text x="380.0" y="28" text-anchor="middle" font-size="18">Mean PnL by risk aversion (independent paired seeds)</text>
+<text x="215" y="75" text-anchor="middle" font-size="13">base</text>
+<line x1="85" y1="195" x2="345" y2="195" stroke="black"/>
+<line x1="85" y1="90" x2="85" y2="195" stroke="black"/>
+<polyline points="115.0,122.0 225.0,144.5 335.0,195.0" fill="none" stroke="#1f77b4" stroke-width="2"/>
+<polyline points="115.0,90.0 225.0,163.3 335.0,136.7" fill="none" stroke="#ff7f0e" stroke-width="2"/>
+<polyline points="115.0,102.2 225.0,115.2 335.0,158.0" fill="none" stroke="#2ca02c" stroke-width="2"/>
+<text x="215" y="220" text-anchor="middle" font-size="10">gamma</text>
+<text x="81" y="89" text-anchor="end" font-size="9">73.4</text>
+<text x="81" y="196" text-anchor="end" font-size="9">58.8</text>
+<text x="565" y="75" text-anchor="middle" font-size="13">high_volatility</text>
+<line x1="435" y1="195" x2="695" y2="195" stroke="black"/>
+<line x1="435" y1="90" x2="435" y2="195" stroke="black"/>
+<polyline points="465.0,103.9 575.0,136.6 685.0,195.0" fill="none" stroke="#1f77b4" stroke-width="2"/>
+<polyline points="465.0,100.8 575.0,90.0 685.0,143.1" fill="none" stroke="#ff7f0e" stroke-width="2"/>
+<polyline points="465.0,103.3 575.0,125.1 685.0,189.4" fill="none" stroke="#2ca02c" stroke-width="2"/>
+<text x="565" y="220" text-anchor="middle" font-size="10">gamma</text>
+<text x="431" y="89" text-anchor="end" font-size="9">65.1</text>
+<text x="431" y="196" text-anchor="end" font-size="9">22.3</text>
+<text x="215" y="265" text-anchor="middle" font-size="13">trend</text>
+<line x1="85" y1="385" x2="345" y2="385" stroke="black"/>
+<line x1="85" y1="280" x2="85" y2="385" stroke="black"/>
+<polyline points="115.0,304.0 225.0,328.8 335.0,385.0" fill="none" stroke="#1f77b4" stroke-width="2"/>
+<polyline points="115.0,293.5 225.0,360.9 335.0,333.3" fill="none" stroke="#ff7f0e" stroke-width="2"/>
+<polyline points="115.0,280.0 225.0,293.0 335.0,343.4" fill="none" stroke="#2ca02c" stroke-width="2"/>
+<text x="215" y="410" text-anchor="middle" font-size="10">gamma</text>
+<text x="81" y="279" text-anchor="end" font-size="9">71.7</text>
+<text x="81" y="386" text-anchor="end" font-size="9">58.8</text>
+<text x="565" y="265" text-anchor="middle" font-size="13">thin_liquidity</text>
+<line x1="435" y1="385" x2="695" y2="385" stroke="black"/>
+<line x1="435" y1="280" x2="435" y2="385" stroke="black"/>
+<polyline points="465.0,284.2 575.0,344.2 685.0,371.6" fill="none" stroke="#1f77b4" stroke-width="2"/>
+<polyline points="465.0,362.1 575.0,375.3 685.0,385.0" fill="none" stroke="#ff7f0e" stroke-width="2"/>
+<polyline points="465.0,283.4 575.0,280.0 685.0,367.4" fill="none" stroke="#2ca02c" stroke-width="2"/>
+<text x="565" y="410" text-anchor="middle" font-size="10">gamma</text>
+<text x="431" y="279" text-anchor="end" font-size="9">37.5</text>
+<text x="431" y="386" text-anchor="end" font-size="9">29.0</text>
+<text x="215" y="455" text-anchor="middle" font-size="13">informed</text>
+<line x1="85" y1="575" x2="345" y2="575" stroke="black"/>
+<line x1="85" y1="470" x2="85" y2="575" stroke="black"/>
+<polyline points="115.0,483.0 225.0,486.6 335.0,496.7" fill="none" stroke="#1f77b4" stroke-width="2"/>
+<polyline points="115.0,482.9 225.0,484.9 335.0,481.9" fill="none" stroke="#ff7f0e" stroke-width="2"/>
+<polyline points="115.0,470.0 225.0,519.7 335.0,575.0" fill="none" stroke="#2ca02c" stroke-width="2"/>
+<text x="215" y="600" text-anchor="middle" font-size="10">gamma</text>
+<text x="81" y="469" text-anchor="end" font-size="9">185.6</text>
+<text x="81" y="576" text-anchor="end" font-size="9">-311.6</text>
+<line x1="80" y1="455" x2="100" y2="455" stroke="#1f77b4" stroke-width="2"/>
+<text x="105" y="459" font-size="11">A-S assumed</text>
+<line x1="285" y1="455" x2="305" y2="455" stroke="#ff7f0e" stroke-width="2"/>
+<text x="310" y="459" font-size="11">symmetric</text>
+<line x1="490" y1="455" x2="510" y2="455" stroke="#2ca02c" stroke-width="2"/>
+<text x="515" y="459" font-size="11">A-S estimated</text>
+</svg>
