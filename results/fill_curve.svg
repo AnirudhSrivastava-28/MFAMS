@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="720" viewBox="0 0 760 720">
+<style>text{font:12px sans-serif}.title{font-size:15px;font-weight:bold}.axis{stroke:#555}.grid{stroke:#ddd}</style>
+<text x="20" y="24" class="title">Exponential fill curve: idealized fit vs. pooled full book</text>
+<text x="20" y="50" class="title">Idealized Poisson data (true A=140, k=1.5)</text>
+<line x1="75" y1="295" x2="720" y2="295" class="axis"/>
+<line x1="75" y1="70" x2="75" y2="295" class="axis"/>
+<line x1="75" y1="295.0" x2="720" y2="295.0" class="grid"/>
+<text x="28" y="299.0">0.0</text>
+<line x1="75" y1="240.0" x2="720" y2="240.0" class="grid"/>
+<text x="28" y="244.0">34.9</text>
+<line x1="75" y1="185.0" x2="720" y2="185.0" class="grid"/>
+<text x="28" y="189.0">69.8</text>
+<line x1="75" y1="130.0" x2="720" y2="130.0" class="grid"/>
+<text x="28" y="134.0">104.7</text>
+<line x1="75" y1="75.0" x2="720" y2="75.0" class="grid"/>
+<text x="28" y="79.0">139.6</text>
+<circle cx="75.00" cy="75.62" r="3" fill="#2457a6"/>
+<circle cx="128.75" cy="143.77" r="3" fill="#2457a6"/>
+<circle cx="182.50" cy="190.45" r="3" fill="#2457a6"/>
+<circle cx="236.25" cy="223.20" r="3" fill="#2457a6"/>
+<circle cx="290.00" cy="245.69" r="3" fill="#2457a6"/>
+<circle cx="343.75" cy="261.29" r="3" fill="#2457a6"/>
+<circle cx="397.50" cy="272.04" r="3" fill="#2457a6"/>
+<circle cx="451.25" cy="279.18" r="3" fill="#2457a6"/>
+<circle cx="505.00" cy="283.99" r="3" fill="#2457a6"/>
+<circle cx="558.75" cy="287.52" r="3" fill="#2457a6"/>
+<circle cx="612.50" cy="289.92" r="3" fill="#2457a6"/>
+<circle cx="666.25" cy="291.33" r="3" fill="#2457a6"/>
+<circle cx="720.00" cy="292.54" r="3" fill="#2457a6"/>
+<polyline points="75.00,75.00 83.06,87.03 91.12,98.40 99.19,109.14 107.25,119.30 115.31,128.91 123.38,137.99 131.44,146.57 139.50,154.69 147.56,162.36 155.62,169.61 163.69,176.46 171.75,182.94 179.81,189.07 187.88,194.86 195.94,200.33 204.00,205.51 212.06,210.40 220.12,215.03 228.19,219.40 236.25,223.53 244.31,227.44 252.37,231.13 260.44,234.62 268.50,237.92 276.56,241.04 284.62,243.99 292.69,246.78 300.75,249.42 308.81,251.91 316.88,254.27 324.94,256.49 333.00,258.60 341.06,260.59 349.12,262.47 357.19,264.25 365.25,265.93 373.31,267.52 381.38,269.02 389.44,270.44 397.50,271.78 405.56,273.05 413.62,274.25 421.69,275.39 429.75,276.46 437.81,277.47 445.88,278.43 453.94,279.34 462.00,280.19 470.06,281.00 478.12,281.77 486.19,282.49 494.25,283.17 502.31,283.82 510.37,284.43 518.44,285.01 526.50,285.56 534.56,286.07 542.62,286.56 550.69,287.02 558.75,287.46 566.81,287.87 574.88,288.26 582.94,288.63 591.00,288.98 599.06,289.31 607.12,289.62 615.19,289.91 623.25,290.19 631.31,290.45 639.38,290.70 647.44,290.94 655.50,291.16 663.56,291.37 671.62,291.57 679.69,291.75 687.75,291.93 695.81,292.10 703.88,292.26 711.94,292.41 720.00,292.55" fill="none" stroke="#cc4b37" stroke-width="2"/>
+<text x="410" y="50" fill="#a33">A=140, k=1.5</text>
+<text x="240" y="319">Distance from midpoint (price units); observed rate = fills / exposure</text>
+<text x="20" y="405" class="title">Full-book data pooled over 20 paired seeds</text>
+<line x1="75" y1="650" x2="720" y2="650" class="axis"/>
+<line x1="75" y1="425" x2="75" y2="650" class="axis"/>
+<line x1="75" y1="650.0" x2="720" y2="650.0" class="grid"/>
+<text x="28" y="654.0">0.0</text>
+<line x1="75" y1="595.0" x2="720" y2="595.0" class="grid"/>
+<text x="28" y="599.0">25.0</text>
+<line x1="75" y1="540.0" x2="720" y2="540.0" class="grid"/>
+<text x="28" y="544.0">50.0</text>
+<line x1="75" y1="485.0" x2="720" y2="485.0" class="grid"/>
+<text x="28" y="489.0">75.0</text>
+<line x1="75" y1="430.0" x2="720" y2="430.0" class="grid"/>
+<text x="28" y="434.0">100.0</text>
+<circle cx="75.00" cy="568.85" r="3" fill="#2457a6"/>
+<circle cx="85.24" cy="571.03" r="3" fill="#2457a6"/>
+<circle cx="95.48" cy="611.55" r="3" fill="#2457a6"/>
+<circle cx="105.71" cy="598.57" r="3" fill="#2457a6"/>
+<circle cx="115.95" cy="600.10" r="3" fill="#2457a6"/>
+<circle cx="126.19" cy="588.69" r="3" fill="#2457a6"/>
+<circle cx="136.43" cy="599.87" r="3" fill="#2457a6"/>
+<circle cx="146.67" cy="585.54" r="3" fill="#2457a6"/>
+<circle cx="156.90" cy="619.86" r="3" fill="#2457a6"/>
+<circle cx="167.14" cy="605.38" r="3" fill="#2457a6"/>
+<circle cx="177.38" cy="609.12" r="3" fill="#2457a6"/>
+<circle cx="187.62" cy="607.78" r="3" fill="#2457a6"/>
+<circle cx="197.86" cy="591.33" r="3" fill="#2457a6"/>
+<circle cx="208.10" cy="606.30" r="3" fill="#2457a6"/>
+<circle cx="218.33" cy="586.00" r="3" fill="#2457a6"/>
+<circle cx="228.57" cy="589.03" r="3" fill="#2457a6"/>
+<circle cx="238.81" cy="585.78" r="3" fill="#2457a6"/>
+<circle cx="249.05" cy="620.96" r="3" fill="#2457a6"/>
+<circle cx="259.29" cy="613.46" r="3" fill="#2457a6"/>
+<circle cx="269.52" cy="614.39" r="3" fill="#2457a6"/>
+<circle cx="279.76" cy="625.78" r="3" fill="#2457a6"/>
+<circle cx="290.00" cy="591.98" r="3" fill="#2457a6"/>
+<circle cx="300.24" cy="609.33" r="3" fill="#2457a6"/>
+<circle cx="310.48" cy="573.67" r="3" fill="#2457a6"/>
+<circle cx="320.71" cy="616.15" r="3" fill="#2457a6"/>
+<circle cx="330.95" cy="581.25" r="3" fill="#2457a6"/>
+<circle cx="341.19" cy="592.30" r="3" fill="#2457a6"/>
+<circle cx="351.43" cy="625.56" r="3" fill="#2457a6"/>
+<circle cx="361.67" cy="598.24" r="3" fill="#2457a6"/>
+<circle cx="371.90" cy="580.53" r="3" fill="#2457a6"/>
+<circle cx="382.14" cy="606.00" r="3" fill="#2457a6"/>
+<circle cx="392.38" cy="610.00" r="3" fill="#2457a6"/>
+<circle cx="402.62" cy="576.67" r="3" fill="#2457a6"/>
+<circle cx="412.86" cy="524.29" r="3" fill="#2457a6"/>
+<circle cx="423.10" cy="450.00" r="3" fill="#2457a6"/>
+<circle cx="433.33" cy="601.11" r="3" fill="#2457a6"/>
+<circle cx="443.57" cy="650.00" r="3" fill="#2457a6"/>
+<circle cx="453.81" cy="650.00" r="3" fill="#2457a6"/>
+<circle cx="464.05" cy="591.33" r="3" fill="#2457a6"/>
+<circle cx="474.29" cy="492.86" r="3" fill="#2457a6"/>
+<circle cx="484.52" cy="587.14" r="3" fill="#2457a6"/>
+<circle cx="494.76" cy="552.22" r="3" fill="#2457a6"/>
+<circle cx="505.00" cy="650.00" r="3" fill="#2457a6"/>
+<circle cx="515.24" cy="650.00" r="3" fill="#2457a6"/>
+<circle cx="525.48" cy="650.00" r="3" fill="#2457a6"/>
+<circle cx="535.71" cy="650.00" r="3" fill="#2457a6"/>
+<circle cx="545.95" cy="650.00" r="3" fill="#2457a6"/>
+<circle cx="556.19" cy="650.00" r="3" fill="#2457a6"/>
+<circle cx="576.67" cy="503.33" r="3" fill="#2457a6"/>
+<circle cx="586.90" cy="430.00" r="3" fill="#2457a6"/>
+<circle cx="617.62" cy="650.00" r="3" fill="#2457a6"/>
+<circle cx="668.81" cy="650.00" r="3" fill="#2457a6"/>
+<circle cx="720.00" cy="650.00" r="3" fill="#2457a6"/>
+<text x="410" y="405" fill="#a33">fit not identifiable: 95% fill-decay interval includes zero; decay is not identified</text>
+<text x="240" y="674">Distance from midpoint (price units); observed rate = fills / exposure</text>
+</svg>

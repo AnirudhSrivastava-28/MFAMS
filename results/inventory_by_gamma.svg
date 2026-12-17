@@ -1,0 +1,204 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="1000" viewBox="0 0 820 1000">
+<style>text{font:12px sans-serif}.title{font-size:16px;font-weight:bold}.axis{stroke:#555;stroke-width:1}.grid{stroke:#ddd;stroke-width:1}</style>
+<text x="20" y="24" class="title">Mean final inventory by gamma (bars: 95% CI)</text>
+<text x="20" y="70" class="title">baseline</text>
+<line x1="120" y1="187" x2="690" y2="187" class="axis"/>
+<line x1="120" y1="62" x2="120" y2="187" class="axis"/>
+<line x1="120" y1="187.0" x2="690" y2="187.0" class="grid"/>
+<text x="75" y="191.0">-4.93</text>
+<line x1="120" y1="155.8" x2="690" y2="155.8" class="grid"/>
+<text x="75" y="159.8">-2.56</text>
+<line x1="120" y1="124.5" x2="690" y2="124.5" class="grid"/>
+<text x="75" y="128.5">-0.19</text>
+<line x1="120" y1="93.2" x2="690" y2="93.2" class="grid"/>
+<text x="75" y="97.2">2.18</text>
+<line x1="120" y1="62.0" x2="690" y2="62.0" class="grid"/>
+<text x="75" y="66.0">4.55</text>
+<text x="108.0" y="204">0.05</text>
+<text x="393.0" y="204">0.1</text>
+<text x="678.0" y="204">0.2</text>
+<line x1="120.0" y1="98.3" x2="120.0" y2="177.2" stroke="#2457a6"/>
+<circle cx="120.0" cy="137.8" r="3" fill="#2457a6"/>
+<line x1="405.0" y1="90.0" x2="405.0" y2="168.4" stroke="#2457a6"/>
+<circle cx="405.0" cy="129.2" r="3" fill="#2457a6"/>
+<line x1="690.0" y1="76.7" x2="690.0" y2="136.8" stroke="#2457a6"/>
+<circle cx="690.0" cy="106.8" r="3" fill="#2457a6"/>
+<polyline points="120.0,137.8 405.0,129.2 690.0,106.8" fill="none" stroke="#2457a6" stroke-width="2"/>
+<line x1="120.0" y1="71.4" x2="120.0" y2="172.5" stroke="#cc4b37"/>
+<circle cx="120.0" cy="121.9" r="3" fill="#cc4b37"/>
+<line x1="405.0" y1="104.8" x2="405.0" y2="177.3" stroke="#cc4b37"/>
+<circle cx="405.0" cy="141.1" r="3" fill="#cc4b37"/>
+<line x1="690.0" y1="89.3" x2="690.0" y2="161.1" stroke="#cc4b37"/>
+<circle cx="690.0" cy="125.2" r="3" fill="#cc4b37"/>
+<polyline points="120.0,121.9 405.0,141.1 690.0,125.2" fill="none" stroke="#cc4b37" stroke-width="2"/>
+<line x1="120.0" y1="66.1" x2="120.0" y2="187.0" stroke="#32834a"/>
+<circle cx="120.0" cy="126.6" r="3" fill="#32834a"/>
+<line x1="405.0" y1="62.0" x2="405.0" y2="180.6" stroke="#32834a"/>
+<circle cx="405.0" cy="121.3" r="3" fill="#32834a"/>
+<line x1="690.0" y1="63.1" x2="690.0" y2="180.8" stroke="#32834a"/>
+<circle cx="690.0" cy="121.9" r="3" fill="#32834a"/>
+<polyline points="120.0,126.6 405.0,121.3 690.0,121.9" fill="none" stroke="#32834a" stroke-width="2"/>
+<text x="710" y="62" fill="#2457a6">assumed</text>
+<text x="790" y="62" fill="#cc4b37">estimated</text>
+<text x="710" y="78" fill="#32834a">symmetric</text>
+<text x="20" y="260" class="title">high_volatility</text>
+<line x1="120" y1="377" x2="690" y2="377" class="axis"/>
+<line x1="120" y1="252" x2="120" y2="377" class="axis"/>
+<line x1="120" y1="377.0" x2="690" y2="377.0" class="grid"/>
+<text x="75" y="381.0">-5.64</text>
+<line x1="120" y1="345.8" x2="690" y2="345.8" class="grid"/>
+<text x="75" y="349.8">-2.81</text>
+<line x1="120" y1="314.5" x2="690" y2="314.5" class="grid"/>
+<text x="75" y="318.5">0.02</text>
+<line x1="120" y1="283.2" x2="690" y2="283.2" class="grid"/>
+<text x="75" y="287.2">2.85</text>
+<line x1="120" y1="252.0" x2="690" y2="252.0" class="grid"/>
+<text x="75" y="256.0">5.68</text>
+<text x="108.0" y="394">0.05</text>
+<text x="393.0" y="394">0.1</text>
+<text x="678.0" y="394">0.2</text>
+<line x1="120.0" y1="259.5" x2="120.0" y2="342.3" stroke="#2457a6"/>
+<circle cx="120.0" cy="300.9" r="3" fill="#2457a6"/>
+<line x1="405.0" y1="252.0" x2="405.0" y2="324.4" stroke="#2457a6"/>
+<circle cx="405.0" cy="288.2" r="3" fill="#2457a6"/>
+<line x1="690.0" y1="256.8" x2="690.0" y2="327.4" stroke="#2457a6"/>
+<circle cx="690.0" cy="292.1" r="3" fill="#2457a6"/>
+<polyline points="120.0,300.9 405.0,288.2 690.0,292.1" fill="none" stroke="#2457a6" stroke-width="2"/>
+<line x1="120.0" y1="285.7" x2="120.0" y2="343.6" stroke="#cc4b37"/>
+<circle cx="120.0" cy="314.7" r="3" fill="#cc4b37"/>
+<line x1="405.0" y1="292.0" x2="405.0" y2="351.7" stroke="#cc4b37"/>
+<circle cx="405.0" cy="321.9" r="3" fill="#cc4b37"/>
+<line x1="690.0" y1="276.9" x2="690.0" y2="328.1" stroke="#cc4b37"/>
+<circle cx="690.0" cy="302.5" r="3" fill="#cc4b37"/>
+<polyline points="120.0,314.7 405.0,321.9 690.0,302.5" fill="none" stroke="#cc4b37" stroke-width="2"/>
+<line x1="120.0" y1="254.5" x2="120.0" y2="375.9" stroke="#32834a"/>
+<circle cx="120.0" cy="315.2" r="3" fill="#32834a"/>
+<line x1="405.0" y1="256.8" x2="405.0" y2="377.0" stroke="#32834a"/>
+<circle cx="405.0" cy="316.9" r="3" fill="#32834a"/>
+<line x1="690.0" y1="253.4" x2="690.0" y2="376.0" stroke="#32834a"/>
+<circle cx="690.0" cy="314.7" r="3" fill="#32834a"/>
+<polyline points="120.0,315.2 405.0,316.9 690.0,314.7" fill="none" stroke="#32834a" stroke-width="2"/>
+<text x="710" y="252" fill="#2457a6">assumed</text>
+<text x="790" y="252" fill="#cc4b37">estimated</text>
+<text x="710" y="268" fill="#32834a">symmetric</text>
+<text x="20" y="450" class="title">trending</text>
+<line x1="120" y1="567" x2="690" y2="567" class="axis"/>
+<line x1="120" y1="442" x2="120" y2="567" class="axis"/>
+<line x1="120" y1="567.0" x2="690" y2="567.0" class="grid"/>
+<text x="75" y="571.0">-7.64</text>
+<line x1="120" y1="535.8" x2="690" y2="535.8" class="grid"/>
+<text x="75" y="539.8">-5.30</text>
+<line x1="120" y1="504.5" x2="690" y2="504.5" class="grid"/>
+<text x="75" y="508.5">-2.96</text>
+<line x1="120" y1="473.2" x2="690" y2="473.2" class="grid"/>
+<text x="75" y="477.2">-0.61</text>
+<line x1="120" y1="442.0" x2="690" y2="442.0" class="grid"/>
+<text x="75" y="446.0">1.73</text>
+<text x="108.0" y="584">0.05</text>
+<text x="393.0" y="584">0.1</text>
+<text x="678.0" y="584">0.2</text>
+<line x1="120.0" y1="442.0" x2="120.0" y2="525.5" stroke="#2457a6"/>
+<circle cx="120.0" cy="483.7" r="3" fill="#2457a6"/>
+<line x1="405.0" y1="452.5" x2="405.0" y2="517.6" stroke="#2457a6"/>
+<circle cx="405.0" cy="485.1" r="3" fill="#2457a6"/>
+<line x1="690.0" y1="464.7" x2="690.0" y2="514.8" stroke="#2457a6"/>
+<circle cx="690.0" cy="489.7" r="3" fill="#2457a6"/>
+<polyline points="120.0,483.7 405.0,485.1 690.0,489.7" fill="none" stroke="#2457a6" stroke-width="2"/>
+<line x1="120.0" y1="476.3" x2="120.0" y2="532.5" stroke="#cc4b37"/>
+<circle cx="120.0" cy="504.4" r="3" fill="#cc4b37"/>
+<line x1="405.0" y1="462.8" x2="405.0" y2="539.3" stroke="#cc4b37"/>
+<circle cx="405.0" cy="501.1" r="3" fill="#cc4b37"/>
+<line x1="690.0" y1="444.6" x2="690.0" y2="510.9" stroke="#cc4b37"/>
+<circle cx="690.0" cy="477.7" r="3" fill="#cc4b37"/>
+<polyline points="120.0,504.4 405.0,501.1 690.0,477.7" fill="none" stroke="#cc4b37" stroke-width="2"/>
+<line x1="120.0" y1="471.4" x2="120.0" y2="558.8" stroke="#32834a"/>
+<circle cx="120.0" cy="515.1" r="3" fill="#32834a"/>
+<line x1="405.0" y1="471.2" x2="405.0" y2="567.0" stroke="#32834a"/>
+<circle cx="405.0" cy="519.1" r="3" fill="#32834a"/>
+<line x1="690.0" y1="467.2" x2="690.0" y2="548.3" stroke="#32834a"/>
+<circle cx="690.0" cy="507.7" r="3" fill="#32834a"/>
+<polyline points="120.0,515.1 405.0,519.1 690.0,507.7" fill="none" stroke="#32834a" stroke-width="2"/>
+<text x="710" y="442" fill="#2457a6">assumed</text>
+<text x="790" y="442" fill="#cc4b37">estimated</text>
+<text x="710" y="458" fill="#32834a">symmetric</text>
+<text x="20" y="640" class="title">thin_liquidity</text>
+<line x1="120" y1="757" x2="690" y2="757" class="axis"/>
+<line x1="120" y1="632" x2="120" y2="757" class="axis"/>
+<line x1="120" y1="757.0" x2="690" y2="757.0" class="grid"/>
+<text x="75" y="761.0">-4.98</text>
+<line x1="120" y1="725.8" x2="690" y2="725.8" class="grid"/>
+<text x="75" y="729.8">-2.36</text>
+<line x1="120" y1="694.5" x2="690" y2="694.5" class="grid"/>
+<text x="75" y="698.5">0.26</text>
+<line x1="120" y1="663.2" x2="690" y2="663.2" class="grid"/>
+<text x="75" y="667.2">2.88</text>
+<line x1="120" y1="632.0" x2="690" y2="632.0" class="grid"/>
+<text x="75" y="636.0">5.50</text>
+<text x="108.0" y="774">0.05</text>
+<text x="393.0" y="774">0.1</text>
+<text x="678.0" y="774">0.2</text>
+<line x1="120.0" y1="632.0" x2="120.0" y2="729.8" stroke="#2457a6"/>
+<circle cx="120.0" cy="680.9" r="3" fill="#2457a6"/>
+<line x1="405.0" y1="639.4" x2="405.0" y2="734.3" stroke="#2457a6"/>
+<circle cx="405.0" cy="686.9" r="3" fill="#2457a6"/>
+<line x1="690.0" y1="652.1" x2="690.0" y2="739.5" stroke="#2457a6"/>
+<circle cx="690.0" cy="695.8" r="3" fill="#2457a6"/>
+<polyline points="120.0,680.9 405.0,686.9 690.0,695.8" fill="none" stroke="#2457a6" stroke-width="2"/>
+<line x1="120.0" y1="651.4" x2="120.0" y2="742.6" stroke="#cc4b37"/>
+<circle cx="120.0" cy="697.0" r="3" fill="#cc4b37"/>
+<line x1="405.0" y1="652.1" x2="405.0" y2="743.1" stroke="#cc4b37"/>
+<circle cx="405.0" cy="697.6" r="3" fill="#cc4b37"/>
+<line x1="690.0" y1="643.0" x2="690.0" y2="739.1" stroke="#cc4b37"/>
+<circle cx="690.0" cy="691.0" r="3" fill="#cc4b37"/>
+<polyline points="120.0,697.0 405.0,697.6 690.0,691.0" fill="none" stroke="#cc4b37" stroke-width="2"/>
+<line x1="120.0" y1="665.3" x2="120.0" y2="753.8" stroke="#32834a"/>
+<circle cx="120.0" cy="709.5" r="3" fill="#32834a"/>
+<line x1="405.0" y1="665.3" x2="405.0" y2="753.8" stroke="#32834a"/>
+<circle cx="405.0" cy="709.5" r="3" fill="#32834a"/>
+<line x1="690.0" y1="664.5" x2="690.0" y2="757.0" stroke="#32834a"/>
+<circle cx="690.0" cy="710.7" r="3" fill="#32834a"/>
+<polyline points="120.0,709.5 405.0,709.5 690.0,710.7" fill="none" stroke="#32834a" stroke-width="2"/>
+<text x="710" y="632" fill="#2457a6">assumed</text>
+<text x="790" y="632" fill="#cc4b37">estimated</text>
+<text x="710" y="648" fill="#32834a">symmetric</text>
+<text x="20" y="830" class="title">informed</text>
+<line x1="120" y1="947" x2="690" y2="947" class="axis"/>
+<line x1="120" y1="822" x2="120" y2="947" class="axis"/>
+<line x1="120" y1="947.0" x2="690" y2="947.0" class="grid"/>
+<text x="75" y="951.0">-3.48</text>
+<line x1="120" y1="915.8" x2="690" y2="915.8" class="grid"/>
+<text x="75" y="919.8">-1.07</text>
+<line x1="120" y1="884.5" x2="690" y2="884.5" class="grid"/>
+<text x="75" y="888.5">1.35</text>
+<line x1="120" y1="853.2" x2="690" y2="853.2" class="grid"/>
+<text x="75" y="857.2">3.76</text>
+<line x1="120" y1="822.0" x2="690" y2="822.0" class="grid"/>
+<text x="75" y="826.0">6.17</text>
+<text x="108.0" y="964">0.05</text>
+<text x="393.0" y="964">0.1</text>
+<text x="678.0" y="964">0.2</text>
+<line x1="120.0" y1="860.6" x2="120.0" y2="931.6" stroke="#2457a6"/>
+<circle cx="120.0" cy="896.1" r="3" fill="#2457a6"/>
+<line x1="405.0" y1="878.0" x2="405.0" y2="944.0" stroke="#2457a6"/>
+<circle cx="405.0" cy="911.0" r="3" fill="#2457a6"/>
+<line x1="690.0" y1="886.0" x2="690.0" y2="930.8" stroke="#2457a6"/>
+<circle cx="690.0" cy="908.4" r="3" fill="#2457a6"/>
+<polyline points="120.0,896.1 405.0,911.0 690.0,908.4" fill="none" stroke="#2457a6" stroke-width="2"/>
+<line x1="120.0" y1="853.6" x2="120.0" y2="936.0" stroke="#cc4b37"/>
+<circle cx="120.0" cy="894.8" r="3" fill="#cc4b37"/>
+<line x1="405.0" y1="883.3" x2="405.0" y2="942.6" stroke="#cc4b37"/>
+<circle cx="405.0" cy="912.9" r="3" fill="#cc4b37"/>
+<line x1="690.0" y1="883.8" x2="690.0" y2="946.0" stroke="#cc4b37"/>
+<circle cx="690.0" cy="914.9" r="3" fill="#cc4b37"/>
+<polyline points="120.0,894.8 405.0,912.9 690.0,914.9" fill="none" stroke="#cc4b37" stroke-width="2"/>
+<line x1="120.0" y1="829.7" x2="120.0" y2="947.0" stroke="#32834a"/>
+<circle cx="120.0" cy="888.3" r="3" fill="#32834a"/>
+<line x1="405.0" y1="837.0" x2="405.0" y2="946.2" stroke="#32834a"/>
+<circle cx="405.0" cy="891.6" r="3" fill="#32834a"/>
+<line x1="690.0" y1="822.0" x2="690.0" y2="935.3" stroke="#32834a"/>
+<circle cx="690.0" cy="878.6" r="3" fill="#32834a"/>
+<polyline points="120.0,888.3 405.0,891.6 690.0,878.6" fill="none" stroke="#32834a" stroke-width="2"/>
+<text x="710" y="822" fill="#2457a6">assumed</text>
+<text x="790" y="822" fill="#cc4b37">estimated</text>
+<text x="710" y="838" fill="#32834a">symmetric</text>
+</svg>

@@ -1,0 +1,67 @@
+sample,distance,observed_rate,exposure,fills,fitted_rate,fit_A,fit_A_se,fit_A_ci95_low,fit_A_ci95_high,fit_k,fit_k_se,fit_k_ci95_low,fit_k_ci95_high,fit_status
+idealized,0.0,139.209,1000.0,139209,139.6043463429316,139.6043463429316,0.27897682601614965,139.05862119463086,140.15221314872127,1.4991582290554393,0.0025116532192111505,1.4942353887457853,1.5040810693650932,fit
+idealized,0.25,95.965,1000.0,95965,95.96876431857149,139.6043463429316,0.27897682601614965,139.05862119463086,140.15221314872127,1.4991582290554393,0.0025116532192111505,1.4942353887457853,1.5040810693650932,fit
+idealized,0.5,66.346,1000.0,66346,65.97218472130928,139.6043463429316,0.27897682601614965,139.05862119463086,140.15221314872127,1.4991582290554393,0.0025116532192111505,1.4942353887457853,1.5040810693650932,fit
+idealized,0.75,45.564,1000.0,45564,45.35151815078969,139.6043463429316,0.27897682601614965,139.05862119463086,140.15221314872127,1.4991582290554393,0.0025116532192111505,1.4942353887457853,1.5040810693650932,fit
+idealized,1.0,31.291,1000.0,31291,31.176172310647537,139.6043463429316,0.27897682601614965,139.05862119463086,140.15221314872127,1.4991582290554393,0.0025116532192111505,1.4942353887457853,1.5040810693650932,fit
+idealized,1.25,21.391,1000.0,21391,21.431558624157372,139.6043463429316,0.27897682601614965,139.05862119463086,140.15221314872127,1.4991582290554393,0.0025116532192111505,1.4942353887457853,1.5040810693650932,fit
+idealized,1.5,14.572,1000.0,14572,14.732780550607432,139.6043463429316,0.27897682601614965,139.05862119463086,140.15221314872127,1.4991582290554393,0.0025116532192111505,1.4942353887457853,1.5040810693650932,fit
+idealized,1.75,10.037,1000.0,10037,10.127813219692541,139.6043463429316,0.27897682601614965,139.05862119463086,140.15221314872127,1.4991582290554393,0.0025116532192111505,1.4942353887457853,1.5040810693650932,fit
+idealized,2.0,6.988,1000.0,6988,6.962202434268251,139.6043463429316,0.27897682601614965,139.05862119463086,140.15221314872127,1.4991582290554393,0.0025116532192111505,1.4942353887457853,1.5040810693650932,fit
+idealized,2.25,4.747,1000.0,4747,4.786054174210202,139.6043463429316,0.27897682601614965,139.05862119463086,140.15221314872127,1.4991582290554393,0.0025116532192111505,1.4942353887457853,1.5040810693650932,fit
+idealized,2.5,3.224,1000.0,3224,3.29009602560952,139.6043463429316,0.27897682601614965,139.05862119463086,140.15221314872127,1.4991582290554393,0.0025116532192111505,1.4942353887457853,1.5040810693650932,fit
+idealized,2.75,2.327,1000.0,2327,2.2617236378269494,139.6043463429316,0.27897682601614965,139.05862119463086,140.15221314872127,1.4991582290554393,0.0025116532192111505,1.4942353887457853,1.5040810693650932,fit
+idealized,3.0,1.559,1000.0,1559,1.5547855667700456,139.6043463429316,0.27897682601614965,139.05862119463086,140.15221314872127,1.4991582290554393,0.0025116532192111505,1.4942353887457853,1.5040810693650932,fit
+full_book_pooled,0.0,36.885245901639465,1.219999999999996,45,,,,,,,,,,95% fill-decay interval includes zero; decay is not identified
+full_book_pooled,0.05,35.89743589743588,0.39000000000000024,14,,,,,,,,,,95% fill-decay interval includes zero; decay is not identified
+full_book_pooled,0.1,17.475728155339795,0.5150000000000003,9,,,,,,,,,,95% fill-decay interval includes zero; decay is not identified
+full_book_pooled,0.15000000000000002,23.376623376623364,0.38500000000000023,9,,,,,,,,,,95% fill-decay interval includes zero; decay is not identified
+full_book_pooled,0.2,22.680412371134004,0.4850000000000003,11,,,,,,,,,,95% fill-decay interval includes zero; decay is not identified
+full_book_pooled,0.25,27.868852459016374,0.6100000000000004,17,,,,,,,,,,95% fill-decay interval includes zero; decay is not identified
+full_book_pooled,0.30000000000000004,22.78481012658226,0.7900000000000006,18,,,,,,,,,,95% fill-decay interval includes zero; decay is not identified
+full_book_pooled,0.35000000000000003,29.29936305732482,0.7850000000000006,23,,,,,,,,,,95% fill-decay interval includes zero; decay is not identified
+full_book_pooled,0.4,13.698630136986386,1.4599999999999909,20,,,,,,,,,,95% fill-decay interval includes zero; decay is not identified
+full_book_pooled,0.45,20.281690140845253,1.7749999999999841,36,,,,,,,,,,95% fill-decay interval includes zero; decay is not identified
+full_book_pooled,0.5,18.581907090464743,2.0449999999999786,38,,,,,,,,,,95% fill-decay interval includes zero; decay is not identified
+full_book_pooled,0.55,19.189765458422404,2.344999999999972,45,,,,,,,,,,95% fill-decay interval includes zero; decay is not identified
+full_book_pooled,0.6000000000000001,26.66666666666704,3.0749999999999567,82,,,,,,,,,,95% fill-decay interval includes zero; decay is not identified
+full_book_pooled,0.65,19.8630136986305,7.299999999999867,145,,,,,,,,,,95% fill-decay interval includes zero; decay is not identified
+full_book_pooled,0.7000000000000001,29.090909090909477,2.7499999999999636,80,,,,,,,,,,95% fill-decay interval includes zero; decay is not identified
+full_book_pooled,0.75,27.713625866051114,2.164999999999976,60,,,,,,,,,,95% fill-decay interval includes zero; decay is not identified
+full_book_pooled,0.8,29.189189189189463,1.8499999999999825,54,,,,,,,,,,95% fill-decay interval includes zero; decay is not identified
+full_book_pooled,0.8500000000000001,13.19796954314739,2.954999999999959,39,,,,,,,,,,95% fill-decay interval includes zero; decay is not identified
+full_book_pooled,0.9,16.60899653979249,1.4449999999999912,24,,,,,,,,,,95% fill-decay interval includes zero; decay is not identified
+full_book_pooled,0.9500000000000001,16.184971098265883,0.8650000000000007,14,,,,,,,,,,95% fill-decay interval includes zero; decay is not identified
+full_book_pooled,1.0,11.009174311926598,0.5450000000000004,6,,,,,,,,,,95% fill-decay interval includes zero; decay is not identified
+full_book_pooled,1.05,26.373626373626358,0.4550000000000003,12,,,,,,,,,,95% fill-decay interval includes zero; decay is not identified
+full_book_pooled,1.1,18.48739495798318,0.5950000000000004,11,,,,,,,,,,95% fill-decay interval includes zero; decay is not identified
+full_book_pooled,1.1500000000000001,34.693877551020385,0.4900000000000003,17,,,,,,,,,,95% fill-decay interval includes zero; decay is not identified
+full_book_pooled,1.2000000000000002,15.384615384615376,0.3250000000000002,5,,,,,,,,,,95% fill-decay interval includes zero; decay is not identified
+full_book_pooled,1.25,31.24999999999998,0.4800000000000003,15,,,,,,,,,,95% fill-decay interval includes zero; decay is not identified
+full_book_pooled,1.3,26.229508196721298,0.30500000000000016,8,,,,,,,,,,95% fill-decay interval includes zero; decay is not identified
+full_book_pooled,1.35,11.111111111111105,0.27000000000000013,3,,,,,,,,,,95% fill-decay interval includes zero; decay is not identified
+full_book_pooled,1.4000000000000001,23.529411764705873,0.17000000000000007,4,,,,,,,,,,95% fill-decay interval includes zero; decay is not identified
+full_book_pooled,1.4500000000000002,31.578947368421048,0.09500000000000001,3,,,,,,,,,,95% fill-decay interval includes zero; decay is not identified
+full_book_pooled,1.5,19.999999999999993,0.15000000000000005,3,,,,,,,,,,95% fill-decay interval includes zero; decay is not identified
+full_book_pooled,1.55,18.181818181818176,0.11000000000000003,2,,,,,,,,,,95% fill-decay interval includes zero; decay is not identified
+full_book_pooled,1.6,33.333333333333336,0.05999999999999999,2,,,,,,,,,,95% fill-decay interval includes zero; decay is not identified
+full_book_pooled,1.6500000000000001,57.14285714285714,0.035,2,,,,,,,,,,95% fill-decay interval includes zero; decay is not identified
+full_book_pooled,1.7000000000000002,90.90909090909092,0.05499999999999999,5,,,,,,,,,,95% fill-decay interval includes zero; decay is not identified
+full_book_pooled,1.75,22.222222222222218,0.09000000000000001,2,,,,,,,,,,95% fill-decay interval includes zero; decay is not identified
+full_book_pooled,1.8,0.0,0.075,0,,,,,,,,,,95% fill-decay interval includes zero; decay is not identified
+full_book_pooled,1.85,0.0,0.045,0,,,,,,,,,,95% fill-decay interval includes zero; decay is not identified
+full_book_pooled,1.9000000000000001,26.666666666666668,0.075,2,,,,,,,,,,95% fill-decay interval includes zero; decay is not identified
+full_book_pooled,1.9500000000000002,71.42857142857143,0.06999999999999999,5,,,,,,,,,,95% fill-decay interval includes zero; decay is not identified
+full_book_pooled,2.0,28.57142857142857,0.035,1,,,,,,,,,,95% fill-decay interval includes zero; decay is not identified
+full_book_pooled,2.0500000000000003,44.44444444444444,0.045,2,,,,,,,,,,95% fill-decay interval includes zero; decay is not identified
+full_book_pooled,2.1,0.0,0.06499999999999999,0,,,,,,,,,,95% fill-decay interval includes zero; decay is not identified
+full_book_pooled,2.15,0.0,0.025,0,,,,,,,,,,95% fill-decay interval includes zero; decay is not identified
+full_book_pooled,2.2,0.0,0.02,0,,,,,,,,,,95% fill-decay interval includes zero; decay is not identified
+full_book_pooled,2.25,0.0,0.015,0,,,,,,,,,,95% fill-decay interval includes zero; decay is not identified
+full_book_pooled,2.3000000000000003,0.0,0.02,0,,,,,,,,,,95% fill-decay interval includes zero; decay is not identified
+full_book_pooled,2.35,0.0,0.02,0,,,,,,,,,,95% fill-decay interval includes zero; decay is not identified
+full_book_pooled,2.45,66.66666666666667,0.015,1,,,,,,,,,,95% fill-decay interval includes zero; decay is not identified
+full_book_pooled,2.5,100.0,0.01,1,,,,,,,,,,95% fill-decay interval includes zero; decay is not identified
+full_book_pooled,2.6500000000000004,0.0,0.015,0,,,,,,,,,,95% fill-decay interval includes zero; decay is not identified
+full_book_pooled,2.9000000000000004,0.0,0.005,0,,,,,,,,,,95% fill-decay interval includes zero; decay is not identified
+full_book_pooled,3.1500000000000004,0.0,0.005,0,,,,,,,,,,95% fill-decay interval includes zero; decay is not identified
