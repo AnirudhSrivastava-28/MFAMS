@@ -28,6 +28,19 @@ class FullBookSimulationTests(unittest.TestCase):
         if result.estimated_A is not None:
             self.assertGreater(result.estimated_A.value, 0)
             self.assertGreaterEqual(result.estimated_k.value, 0)
+        quote_steps = round(config.horizon / config.dt)
+        self.assertEqual(
+            result.estimated_sigma_used_steps + result.assumed_sigma_fallback_steps,
+            quote_steps,
+        )
+        self.assertEqual(
+            result.estimated_A_used_steps + result.assumed_A_fallback_steps,
+            quote_steps,
+        )
+        self.assertEqual(
+            result.estimated_k_used_steps + result.assumed_k_fallback_steps,
+            quote_steps,
+        )
 
     def test_invalid_strategy_rejected(self):
         with self.assertRaises(ValueError):

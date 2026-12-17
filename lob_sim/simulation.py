@@ -121,6 +121,12 @@ class BookResult:
     fill_observations: int
     fill_fit_failure: str | None
     fill_observations_data: tuple[tuple[float, float, int], ...]
+    estimated_sigma_used_steps: int
+    assumed_sigma_fallback_steps: int
+    estimated_A_used_steps: int
+    assumed_A_fallback_steps: int
+    estimated_k_used_steps: int
+    assumed_k_fallback_steps: int
 
 
 def _maker_fill(
@@ -184,11 +190,17 @@ def simulate_book(
     returns: list[float] = []
     past_mid = mid
     last_return = 0.0
-    decision_history: list[tuple[float, int, float, float, float, float, float]] = []
+    decision_history: list[
+        tuple[float, int, float, float, float, float, float, bool, bool]
+    ] = []
     steps = math.ceil(config.horizon / config.dt)
     final_sigma: Estimate | None = None
     final_curve: FillCurveEstimate | None = None
     fit_failure: str | None = None
+    estimated_sigma_used_steps = 0
+    assumed_sigma_fallback_steps = 0
+    estimated_curve_used_steps = 0
+    assumed_curve_fallback_steps = 0
 
     for step in range(steps):
         time = min(step * config.dt, config.horizon)
@@ -228,7 +240,19 @@ def simulate_book(
             if trend_returns
             else 0.0
         )
-        decision_history.append((mid, inventory, time, sigma, k, a, drift_estimate))
+        decision_history.append(
+            (
+                mid,
+                inventory,
+                time,
+                sigma,
+                k,
+                a,
+                drift_estimate,
+                final_sigma is not None,
+                final_curve is not None,
+            )
+        )
         for order_id in list(quote_ids.values()):
             book.cancel(order_id)
         quote_ids.clear()
@@ -244,6 +268,8 @@ def simulate_book(
                 decision_k,
                 decision_a,
                 decision_drift,
+                decision_sigma_fitted,
+                decision_curve_fitted,
             ) = decision_history[decision_index]
         else:
             decision_mid = None
@@ -253,7 +279,10 @@ def simulate_book(
             decision_k = k
             decision_a = a
             decision_drift = 0.0
+            decision_sigma_fitted = False
+            decision_curve_fitted = False
 
+        quote_submitted = False
         if decision_mid is None:
             bid_price = ask_price = None
             quote_fills = []
@@ -302,6 +331,7 @@ def simulate_book(
             ask_price = max(ask_price, bid_price + 1)
             quote_fills = []
             if config.inventory_limit is None or inventory < config.inventory_limit:
+                quote_submitted = True
                 _, fills_at_bid = book.submit_limit(
                     MARKET_MAKER, Side.BUY, bid_price, 1
                 )
@@ -313,6 +343,7 @@ def simulate_book(
                     quote_ids[Side.BUY] = bid_order.order_id
                     quote_sides[bid_order.order_id] = Side.BUY
             if config.inventory_limit is None or inventory > -config.inventory_limit:
+                quote_submitted = True
                 _, fills_at_ask = book.submit_limit(
                     MARKET_MAKER, Side.SELL, ask_price, 1
                 )
@@ -329,6 +360,15 @@ def simulate_book(
             }
         else:
             quote_fills = []
+        if strategy == "estimated" and quote_submitted:
+            if decision_sigma_fitted:
+                estimated_sigma_used_steps += 1
+            else:
+                assumed_sigma_fallback_steps += 1
+            if decision_curve_fitted:
+                estimated_curve_used_steps += 1
+            else:
+                assumed_curve_fallback_steps += 1
         counts = {Side.BUY: 0, Side.SELL: 0}
         cash, inventory, fees_paid = _maker_fill(
             quote_fills,
@@ -436,4 +476,10 @@ def simulate_book(
         fill_observations=len(exposure),
         fill_fit_failure=fit_failure,
         fill_observations_data=tuple(exposure),
+        estimated_sigma_used_steps=estimated_sigma_used_steps,
+        assumed_sigma_fallback_steps=assumed_sigma_fallback_steps,
+        estimated_A_used_steps=estimated_curve_used_steps,
+        assumed_A_fallback_steps=assumed_curve_fallback_steps,
+        estimated_k_used_steps=estimated_curve_used_steps,
+        assumed_k_fallback_steps=assumed_curve_fallback_steps,
     )

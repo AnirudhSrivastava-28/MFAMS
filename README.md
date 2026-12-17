@@ -85,60 +85,105 @@ the failure and the policy retains its last identifiable estimate or its
 configured initial value. The symmetric baseline is centered at the current
 public midpoint and uses the same average spread expression.
 
-All run inputs are in [configs/baseline.json](configs/baseline.json). It
-specifies the initial price 100, horizon 1, step 0.005, volatility 2, risk
-aversion 0.1, decay 1.5, and intensity 140. The seed is an explicit simulator
-argument; each strategy is run with the same integer seed within a
-regime/gamma setting.
+All run inputs are in [configs/baseline.json](configs/baseline.json). The seed
+is an explicit simulator argument; each strategy is run with the same integer
+seed within a regime/gamma setting.
 
 ```sh
 python -m unittest discover -s tests -v
-python -m lob_sim.experiments --config configs/baseline.json --seeds 20 --output results
+python -m lob_sim.experiments --config configs/baseline.json --seeds 100 --output results
 ```
 
-The experiment command writes the full per-metric means, sample standard
-deviations, approximate 95% confidence intervals for the means, estimator
-uncertainty summaries, and fit-failure counts to
-[results/summary.csv](results/summary.csv). It also writes figures, raw
-binned-fill diagnostics, and a separate fresh-seed trend comparison.
+The experiment command writes per-metric means, sample standard deviations,
+normal-approximation confidence intervals, and fit-failure counts to
+[results/summary.csv](results/summary.csv). Paired PnL differences and
+deterministic bootstrap intervals are in
+[results/paired_summary.csv](results/paired_summary.csv); estimator-use counts
+are in [results/estimation_usage.csv](results/estimation_usage.csv). Quote
+distance ranges and binned fill-rate observations are in
+[results/quote_distance_summary.csv](results/quote_distance_summary.csv) and
+[results/fill_curve.csv](results/fill_curve.csv). The command also writes
+[results/pnl_by_gamma.svg](results/pnl_by_gamma.svg),
+[results/inventory_by_gamma.svg](results/inventory_by_gamma.svg),
+[results/fill_curve.svg](results/fill_curve.svg), and a paired trend-policy
+comparison on a separate seed range in
+[results/trend_modification.csv](results/trend_modification.csv).
 
 ## Results
 
-The committed result files are from 20 seeds per strategy, gamma
+The committed result files use 100 paired seeds per strategy, gamma values
 `0.05, 0.1, 0.2`, and five synthetic regimes. The table gives mean PnL
 (`mean +/- sample SD`), mean final inventory, and mean fills at `gamma=0.1`.
-Units are simulator price units and lots. See the CSV for the 95% confidence
-intervals and exact values.
+Units are simulator price units and lots. The estimated strategy's final
+fill-curve fit failed its identifiability check in 92-99 of 100 runs across
+the regimes; those runs remain included in the results.
 
 | Regime | Strategy | PnL mean +/- SD | Final inventory mean | Fills mean |
 |---|---|---:|---:|---:|
-| Baseline | Assumed A-S | 28.77 +/- 10.95 | -0.55 | 45.45 |
-| Baseline | Estimated A-S | 25.64 +/- 11.82 | -1.45 | 44.75 |
-| Baseline | Symmetric | 23.63 +/- 12.74 | 0.05 | 39.65 |
-| High volatility | Assumed A-S | 19.29 +/- 17.89 | 2.40 | 58.20 |
-| High volatility | Estimated A-S | 39.85 +/- 30.96 | -0.65 | 58.15 |
-| High volatility | Symmetric | 19.30 +/- 41.22 | -0.20 | 59.80 |
-| Trending | Assumed A-S | 27.04 +/- 12.48 | -1.50 | 48.30 |
-| Trending | Estimated A-S | 21.33 +/- 15.56 | -2.70 | 46.60 |
-| Trending | Symmetric | 22.10 +/- 18.80 | -4.05 | 44.45 |
-| Thin liquidity | Assumed A-S | 48.39 +/- 11.98 | 0.90 | 59.50 |
-| Thin liquidity | Estimated A-S | 35.84 +/- 10.73 | 0.00 | 58.00 |
-| Thin liquidity | Symmetric | 42.77 +/- 8.71 | -1.00 | 57.00 |
-| Informed-flow proxy | Assumed A-S | 28.61 +/- 10.86 | -0.70 | 45.00 |
-| Informed-flow proxy | Estimated A-S | 22.34 +/- 13.22 | -0.85 | 44.45 |
-| Informed-flow proxy | Symmetric | 25.36 +/- 17.59 | 0.80 | 42.60 |
+| Baseline | Assumed A-S | 28.36 +/- 11.44 | -0.34 | 45.84 |
+| Baseline | Estimated A-S | 26.15 +/- 13.51 | -0.57 | 44.83 |
+| Baseline | Symmetric | 23.57 +/- 16.77 | -1.94 | 41.08 |
+| High volatility | Assumed A-S | 21.87 +/- 22.62 | 0.79 | 60.45 |
+| High volatility | Estimated A-S | 50.05 +/- 66.18 | -0.47 | 58.13 |
+| High volatility | Symmetric | 20.84 +/- 41.48 | -0.41 | 58.23 |
+| Trending | Assumed A-S | 27.13 +/- 11.34 | -2.16 | 47.58 |
+| Trending | Estimated A-S | 24.53 +/- 17.18 | -2.74 | 47.40 |
+| Trending | Symmetric | 21.44 +/- 18.90 | -3.96 | 43.80 |
+| Thin liquidity | Assumed A-S | 48.35 +/- 12.88 | 0.61 | 59.37 |
+| Thin liquidity | Estimated A-S | 38.25 +/- 9.70 | 0.71 | 59.85 |
+| Thin liquidity | Symmetric | 42.92 +/- 9.49 | 0.62 | 58.48 |
+| Informed-flow proxy | Assumed A-S | 28.69 +/- 9.25 | -0.22 | 45.50 |
+| Informed-flow proxy | Estimated A-S | 25.62 +/- 13.45 | -0.28 | 45.26 |
+| Informed-flow proxy | Symmetric | 25.67 +/- 15.27 | -0.13 | 40.29 |
 
-The main result is not that one policy universally wins. The estimated policy
-had higher mean PnL in the high-volatility setting but lower mean PnL than the
-assumed-parameter policy in the baseline, trend, thin-liquidity, and
-informed-flow settings. The estimated strategy's PnL intervals overlap the
-assumed strategy's in several cases, so those mean differences alone are not
-proof of a robust advantage. Estimated fill-decay fits failed their
-identifiability check in 18-20 of 20 runs in these settings. The pooled
-full-book fit also could not distinguish a positive decay from zero. The
-synthetic idealized data does recover the known curve (`A=139.60`, `k=1.499`
-from true `A=140`, `k=1.5`), which helps isolate the issue: the exponential
-assumption is much cleaner in the idealized setup than in this order book.
+Paired PnL differences at `gamma=0.1` use 10,000 bootstrap resamples with seed
+271828. Values below are mean difference and bootstrap confidence interval.
+The CSV also reports the paired standard deviation and normal-approximation
+interval. Positive values favor the first-named strategy.
+
+| Regime | Assumed - symmetric | Estimated - assumed | Estimated - symmetric |
+|---|---:|---:|---:|
+| Baseline | +4.79 [1.50, 8.43] | -2.21 [-4.71, 0.62] | +2.58 [-0.77, 6.60] |
+| High volatility | +1.03 [-6.59, 9.48] | +28.18 [15.97, 43.18] | +29.21 [15.24, 46.30] |
+| Trending | +5.70 [2.50, 9.17] | -2.61 [-5.44, 0.65] | +3.09 [-0.94, 7.52] |
+| Thin liquidity | +5.43 [3.06, 7.98] | -10.11 [-12.52, -7.81] | -4.68 [-6.24, -2.90] |
+| Informed-flow proxy | +3.02 [0.28, 5.92] | -3.07 [-5.66, -0.53] | -0.05 [-2.94, 3.04] |
+
+The estimated strategy has the highest mean PnL in the high-volatility regime,
+but lower mean PnL than assumed A-S in the other regimes. The paired
+intervals show that several differences are uncertain, while the thin
+liquidity and informed-flow estimated-versus-assumed comparisons are negative
+in these runs. This is not a universal policy ranking.
+
+The estimator audit at `gamma=0.1` reports the mean final volatility estimate
+and mean number of quote-decision steps using an estimate versus falling back
+to configured values. A and k share the same fitted fill curve, so their
+usage counts match.
+
+| Regime | True sigma | Estimated sigma mean +/- SD | Sigma estimated / fallback steps | A and k estimated / fallback steps |
+|---|---:|---:|---:|---:|
+| Baseline | 2.00 | 1.76 +/- 0.56 | 195 / 5 | 18.25 / 181.75 |
+| High volatility | 5.00 | 4.33 +/- 1.73 | 195 / 5 | 35.05 / 164.95 |
+| Trending | 2.00 | 2.08 +/- 0.77 | 195 / 5 | 29.60 / 170.40 |
+| Thin liquidity | 2.00 | 0.54 +/- 0.70 | 195 / 5 | 9.55 / 190.45 |
+| Informed-flow proxy | 2.00 | 1.73 +/- 0.58 | 195 / 5 | 22.55 / 177.45 |
+
+The quote-distance audit aggregates 40,000 observations per regime at
+`gamma=0.1`. The median distances are well below the maxima, with many
+distinct tick-rounded distances. Pooled exponential fits are diagnostic
+summaries, not proof that the fill model is correctly specified.
+
+| Regime | Distance min / median / max | Distinct distances | Pooled fit k |
+|---|---:|---:|---:|
+| Baseline | 0.005 / 0.655 / 14.160 | 771 | 0.0643 |
+| High volatility | 0.005 / 0.735 / 92.345 | 2,224 | 0.0271 |
+| Trending | 0.005 / 0.655 / 18.630 | 998 | 0.0520 |
+| Thin liquidity | 0.005 / 0.650 / 6.595 | 616 | Not identified |
+| Informed-flow proxy | 0.005 / 0.655 / 5.740 | 718 | 0.0860 |
+
+The pooled fit does not remove the poor per-run identification. The idealized
+diagnostic and the per-regime binned observations are visualized below; the
+full fit parameters and their intervals are in `fill_curve.csv`.
 
 ![Mean PnL by risk aversion and regime](results/pnl_by_gamma.svg)
 
@@ -148,11 +193,11 @@ assumption is much cleaner in the idealized setup than in this order book.
 
 The optional trend-aware policy shifts the quote center by
 `estimated drift*(T-t)`, with drift estimated only from past mid returns. On
-200 fresh paired seeds (10000-10199) in the trending regime, its mean PnL was
-39.12 versus 27.99 for assumed A-S. The paired mean difference was +11.14,
-with 95% interval [+8.52, +13.75]. This is evidence only for this known
-synthetic trending regime; it does not establish a general market-making
-improvement.
+the 200 fresh paired seeds recorded in `trend_modification.csv` in the
+trending regime, its mean PnL was 39.12 versus 27.99 for assumed A-S. The
+paired mean difference was +11.14, with interval [+8.52, +13.75]. This is
+evidence only for this known synthetic trending regime; it does not establish
+a general market-making improvement.
 
 ## Limitations
 
@@ -173,8 +218,9 @@ improvement.
 - Midpoint volatility is estimated from public-book midpoint returns, which
   can be stale if one public side is empty. The latent fair price and observed
   book midpoint need not agree.
-- Confidence intervals use a normal approximation over seeds; 20 seeds are
-  enough for an initial comparison, not for precise tail-risk claims.
+- The core sweep uses 100 seeds and normal-approximation intervals for
+  unpaired summaries; paired comparisons additionally report deterministic
+  bootstrap intervals. These do not support precise tail-risk claims.
 - Fees default to zero in the reported core sweep. Inventory limits and
   latency are implemented but not included in the main reported table.
 

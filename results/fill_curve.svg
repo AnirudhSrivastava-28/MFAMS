@@ -1,101 +1,1253 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="760" height="720" viewBox="0 0 760 720">
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="1605" viewBox="0 0 920 1605">
 <style>text{font:12px sans-serif}.title{font-size:15px;font-weight:bold}.axis{stroke:#555}.grid{stroke:#ddd}</style>
-<text x="20" y="24" class="title">Exponential fill curve: idealized fit vs. pooled full book</text>
-<text x="20" y="50" class="title">Idealized Poisson data (true A=140, k=1.5)</text>
-<line x1="75" y1="295" x2="720" y2="295" class="axis"/>
-<line x1="75" y1="70" x2="75" y2="295" class="axis"/>
-<line x1="75" y1="295.0" x2="720" y2="295.0" class="grid"/>
-<text x="28" y="299.0">0.0</text>
-<line x1="75" y1="240.0" x2="720" y2="240.0" class="grid"/>
-<text x="28" y="244.0">34.9</text>
-<line x1="75" y1="185.0" x2="720" y2="185.0" class="grid"/>
-<text x="28" y="189.0">69.8</text>
-<line x1="75" y1="130.0" x2="720" y2="130.0" class="grid"/>
-<text x="28" y="134.0">104.7</text>
-<line x1="75" y1="75.0" x2="720" y2="75.0" class="grid"/>
-<text x="28" y="79.0">139.6</text>
-<circle cx="75.00" cy="75.62" r="3" fill="#2457a6"/>
-<circle cx="128.75" cy="143.77" r="3" fill="#2457a6"/>
-<circle cx="182.50" cy="190.45" r="3" fill="#2457a6"/>
-<circle cx="236.25" cy="223.20" r="3" fill="#2457a6"/>
-<circle cx="290.00" cy="245.69" r="3" fill="#2457a6"/>
-<circle cx="343.75" cy="261.29" r="3" fill="#2457a6"/>
-<circle cx="397.50" cy="272.04" r="3" fill="#2457a6"/>
-<circle cx="451.25" cy="279.18" r="3" fill="#2457a6"/>
-<circle cx="505.00" cy="283.99" r="3" fill="#2457a6"/>
-<circle cx="558.75" cy="287.52" r="3" fill="#2457a6"/>
-<circle cx="612.50" cy="289.92" r="3" fill="#2457a6"/>
-<circle cx="666.25" cy="291.33" r="3" fill="#2457a6"/>
-<circle cx="720.00" cy="292.54" r="3" fill="#2457a6"/>
-<polyline points="75.00,75.00 83.06,87.03 91.12,98.40 99.19,109.14 107.25,119.30 115.31,128.91 123.38,137.99 131.44,146.57 139.50,154.69 147.56,162.36 155.62,169.61 163.69,176.46 171.75,182.94 179.81,189.07 187.88,194.86 195.94,200.33 204.00,205.51 212.06,210.40 220.12,215.03 228.19,219.40 236.25,223.53 244.31,227.44 252.37,231.13 260.44,234.62 268.50,237.92 276.56,241.04 284.62,243.99 292.69,246.78 300.75,249.42 308.81,251.91 316.88,254.27 324.94,256.49 333.00,258.60 341.06,260.59 349.12,262.47 357.19,264.25 365.25,265.93 373.31,267.52 381.38,269.02 389.44,270.44 397.50,271.78 405.56,273.05 413.62,274.25 421.69,275.39 429.75,276.46 437.81,277.47 445.88,278.43 453.94,279.34 462.00,280.19 470.06,281.00 478.12,281.77 486.19,282.49 494.25,283.17 502.31,283.82 510.37,284.43 518.44,285.01 526.50,285.56 534.56,286.07 542.62,286.56 550.69,287.02 558.75,287.46 566.81,287.87 574.88,288.26 582.94,288.63 591.00,288.98 599.06,289.31 607.12,289.62 615.19,289.91 623.25,290.19 631.31,290.45 639.38,290.70 647.44,290.94 655.50,291.16 663.56,291.37 671.62,291.57 679.69,291.75 687.75,291.93 695.81,292.10 703.88,292.26 711.94,292.41 720.00,292.55" fill="none" stroke="#cc4b37" stroke-width="2"/>
-<text x="410" y="50" fill="#a33">A=140, k=1.5</text>
-<text x="240" y="319">Distance from midpoint (price units); observed rate = fills / exposure</text>
-<text x="20" y="405" class="title">Full-book data pooled over 20 paired seeds</text>
-<line x1="75" y1="650" x2="720" y2="650" class="axis"/>
-<line x1="75" y1="425" x2="75" y2="650" class="axis"/>
-<line x1="75" y1="650.0" x2="720" y2="650.0" class="grid"/>
-<text x="28" y="654.0">0.0</text>
-<line x1="75" y1="595.0" x2="720" y2="595.0" class="grid"/>
-<text x="28" y="599.0">25.0</text>
-<line x1="75" y1="540.0" x2="720" y2="540.0" class="grid"/>
-<text x="28" y="544.0">50.0</text>
-<line x1="75" y1="485.0" x2="720" y2="485.0" class="grid"/>
-<text x="28" y="489.0">75.0</text>
-<line x1="75" y1="430.0" x2="720" y2="430.0" class="grid"/>
-<text x="28" y="434.0">100.0</text>
-<circle cx="75.00" cy="568.85" r="3" fill="#2457a6"/>
-<circle cx="85.24" cy="571.03" r="3" fill="#2457a6"/>
-<circle cx="95.48" cy="611.55" r="3" fill="#2457a6"/>
-<circle cx="105.71" cy="598.57" r="3" fill="#2457a6"/>
-<circle cx="115.95" cy="600.10" r="3" fill="#2457a6"/>
-<circle cx="126.19" cy="588.69" r="3" fill="#2457a6"/>
-<circle cx="136.43" cy="599.87" r="3" fill="#2457a6"/>
-<circle cx="146.67" cy="585.54" r="3" fill="#2457a6"/>
-<circle cx="156.90" cy="619.86" r="3" fill="#2457a6"/>
-<circle cx="167.14" cy="605.38" r="3" fill="#2457a6"/>
-<circle cx="177.38" cy="609.12" r="3" fill="#2457a6"/>
-<circle cx="187.62" cy="607.78" r="3" fill="#2457a6"/>
-<circle cx="197.86" cy="591.33" r="3" fill="#2457a6"/>
-<circle cx="208.10" cy="606.30" r="3" fill="#2457a6"/>
-<circle cx="218.33" cy="586.00" r="3" fill="#2457a6"/>
-<circle cx="228.57" cy="589.03" r="3" fill="#2457a6"/>
-<circle cx="238.81" cy="585.78" r="3" fill="#2457a6"/>
-<circle cx="249.05" cy="620.96" r="3" fill="#2457a6"/>
-<circle cx="259.29" cy="613.46" r="3" fill="#2457a6"/>
-<circle cx="269.52" cy="614.39" r="3" fill="#2457a6"/>
-<circle cx="279.76" cy="625.78" r="3" fill="#2457a6"/>
-<circle cx="290.00" cy="591.98" r="3" fill="#2457a6"/>
-<circle cx="300.24" cy="609.33" r="3" fill="#2457a6"/>
-<circle cx="310.48" cy="573.67" r="3" fill="#2457a6"/>
-<circle cx="320.71" cy="616.15" r="3" fill="#2457a6"/>
-<circle cx="330.95" cy="581.25" r="3" fill="#2457a6"/>
-<circle cx="341.19" cy="592.30" r="3" fill="#2457a6"/>
-<circle cx="351.43" cy="625.56" r="3" fill="#2457a6"/>
-<circle cx="361.67" cy="598.24" r="3" fill="#2457a6"/>
-<circle cx="371.90" cy="580.53" r="3" fill="#2457a6"/>
-<circle cx="382.14" cy="606.00" r="3" fill="#2457a6"/>
-<circle cx="392.38" cy="610.00" r="3" fill="#2457a6"/>
-<circle cx="402.62" cy="576.67" r="3" fill="#2457a6"/>
-<circle cx="412.86" cy="524.29" r="3" fill="#2457a6"/>
-<circle cx="423.10" cy="450.00" r="3" fill="#2457a6"/>
-<circle cx="433.33" cy="601.11" r="3" fill="#2457a6"/>
-<circle cx="443.57" cy="650.00" r="3" fill="#2457a6"/>
-<circle cx="453.81" cy="650.00" r="3" fill="#2457a6"/>
-<circle cx="464.05" cy="591.33" r="3" fill="#2457a6"/>
-<circle cx="474.29" cy="492.86" r="3" fill="#2457a6"/>
-<circle cx="484.52" cy="587.14" r="3" fill="#2457a6"/>
-<circle cx="494.76" cy="552.22" r="3" fill="#2457a6"/>
-<circle cx="505.00" cy="650.00" r="3" fill="#2457a6"/>
-<circle cx="515.24" cy="650.00" r="3" fill="#2457a6"/>
-<circle cx="525.48" cy="650.00" r="3" fill="#2457a6"/>
-<circle cx="535.71" cy="650.00" r="3" fill="#2457a6"/>
-<circle cx="545.95" cy="650.00" r="3" fill="#2457a6"/>
-<circle cx="556.19" cy="650.00" r="3" fill="#2457a6"/>
-<circle cx="576.67" cy="503.33" r="3" fill="#2457a6"/>
-<circle cx="586.90" cy="430.00" r="3" fill="#2457a6"/>
-<circle cx="617.62" cy="650.00" r="3" fill="#2457a6"/>
-<circle cx="668.81" cy="650.00" r="3" fill="#2457a6"/>
-<circle cx="720.00" cy="650.00" r="3" fill="#2457a6"/>
-<text x="410" y="405" fill="#a33">fit not identifiable: 95% fill-decay interval includes zero; decay is not identified</text>
-<text x="240" y="674">Distance from midpoint (price units); observed rate = fills / exposure</text>
+<text x="20" y="24" class="title">Binned fills per exposure versus quote distance</text>
+<text x="20" y="50" class="title">Idealized (true A=140, k=1.5); fit</text>
+<line x1="75" y1="250" x2="850" y2="250" class="axis"/>
+<line x1="75" y1="70" x2="75" y2="250" class="axis"/>
+<line x1="75" y1="250.0" x2="850" y2="250.0" class="grid"/>
+<text x="28" y="254.0">0.0</text>
+<line x1="75" y1="205.0" x2="850" y2="205.0" class="grid"/>
+<text x="28" y="209.0">34.9</text>
+<line x1="75" y1="160.0" x2="850" y2="160.0" class="grid"/>
+<text x="28" y="164.0">69.8</text>
+<line x1="75" y1="115.0" x2="850" y2="115.0" class="grid"/>
+<text x="28" y="119.0">104.7</text>
+<line x1="75" y1="70.0" x2="850" y2="70.0" class="grid"/>
+<text x="28" y="74.0">139.6</text>
+<circle cx="75.00" cy="70.51" r="3" fill="#2457a6"><title>distance=0; observations=1; fills=139209; exposure=1000; rate=139.209</title></circle>
+<circle cx="139.58" cy="126.27" r="3" fill="#2457a6"><title>distance=0.25; observations=1; fills=95965; exposure=1000; rate=95.965</title></circle>
+<circle cx="204.17" cy="164.46" r="3" fill="#2457a6"><title>distance=0.5; observations=1; fills=66346; exposure=1000; rate=66.346</title></circle>
+<circle cx="268.75" cy="191.25" r="3" fill="#2457a6"><title>distance=0.75; observations=1; fills=45564; exposure=1000; rate=45.564</title></circle>
+<circle cx="333.33" cy="209.65" r="3" fill="#2457a6"><title>distance=1; observations=1; fills=31291; exposure=1000; rate=31.291</title></circle>
+<circle cx="397.92" cy="222.42" r="3" fill="#2457a6"><title>distance=1.25; observations=1; fills=21391; exposure=1000; rate=21.391</title></circle>
+<circle cx="462.50" cy="231.21" r="3" fill="#2457a6"><title>distance=1.5; observations=1; fills=14572; exposure=1000; rate=14.572</title></circle>
+<circle cx="527.08" cy="237.06" r="3" fill="#2457a6"><title>distance=1.75; observations=1; fills=10037; exposure=1000; rate=10.037</title></circle>
+<circle cx="591.67" cy="240.99" r="3" fill="#2457a6"><title>distance=2; observations=1; fills=6988; exposure=1000; rate=6.988</title></circle>
+<circle cx="656.25" cy="243.88" r="3" fill="#2457a6"><title>distance=2.25; observations=1; fills=4747; exposure=1000; rate=4.747</title></circle>
+<circle cx="720.83" cy="245.84" r="3" fill="#2457a6"><title>distance=2.5; observations=1; fills=3224; exposure=1000; rate=3.224</title></circle>
+<circle cx="785.42" cy="247.00" r="3" fill="#2457a6"><title>distance=2.75; observations=1; fills=2327; exposure=1000; rate=2.327</title></circle>
+<circle cx="850.00" cy="247.99" r="3" fill="#2457a6"><title>distance=3; observations=1; fills=1559; exposure=1000; rate=1.559</title></circle>
+<polyline points="75.00,70.00 84.69,79.84 94.38,89.14 104.06,97.94 113.75,106.25 123.44,114.11 133.12,121.54 142.81,128.56 152.50,135.20 162.19,141.47 171.88,147.41 181.56,153.02 191.25,158.32 200.94,163.33 210.62,168.07 220.31,172.55 230.00,176.78 239.69,180.78 249.38,184.57 259.06,188.14 268.75,191.53 278.44,194.72 288.12,197.74 297.81,200.60 307.50,203.30 317.19,205.85 326.88,208.27 336.56,210.55 346.25,212.71 355.94,214.74 365.62,216.67 375.31,218.49 385.00,220.22 394.69,221.84 404.38,223.38 414.06,224.84 423.75,226.21 433.44,227.51 443.12,228.74 452.81,229.91 462.50,231.00 472.19,232.04 481.88,233.02 491.56,233.95 501.25,234.83 510.94,235.66 520.62,236.44 530.31,237.18 540.00,237.88 549.69,238.55 559.38,239.17 569.06,239.76 578.75,240.32 588.44,240.85 598.12,241.35 607.81,241.83 617.50,242.27 627.19,242.70 636.88,243.09 646.56,243.47 656.25,243.83 665.94,244.17 675.62,244.49 685.31,244.79 695.00,245.07 704.69,245.34 714.38,245.60 724.06,245.84 733.75,246.06 743.44,246.28 753.12,246.48 762.81,246.68 772.50,246.86 782.19,247.03 791.88,247.19 801.56,247.34 811.25,247.49 820.94,247.63 830.62,247.76 840.31,247.88 850.00,248.00" fill="none" stroke="#cc4b37" stroke-width="2"/>
+<text x="240" y="272">Distance from midpoint (price units); hover points for bin counts</text>
+<text x="20" y="310" class="title">baseline full book (gamma=0.1, 40000 quote observations); fit</text>
+<line x1="75" y1="510" x2="850" y2="510" class="axis"/>
+<line x1="75" y1="330" x2="75" y2="510" class="axis"/>
+<line x1="75" y1="510.0" x2="850" y2="510.0" class="grid"/>
+<text x="28" y="514.0">0.0</text>
+<line x1="75" y1="465.0" x2="850" y2="465.0" class="grid"/>
+<text x="28" y="469.0">50.0</text>
+<line x1="75" y1="420.0" x2="850" y2="420.0" class="grid"/>
+<text x="28" y="424.0">100.0</text>
+<line x1="75" y1="375.0" x2="850" y2="375.0" class="grid"/>
+<text x="28" y="379.0">150.0</text>
+<line x1="75" y1="330.0" x2="850" y2="330.0" class="grid"/>
+<text x="28" y="334.0">200.0</text>
+<circle cx="75.00" cy="478.45" r="3" fill="#2457a6"><title>distance=0; observations=1706; fills=299; exposure=8.53; rate=35.0528</title></circle>
+<circle cx="77.74" cy="482.91" r="3" fill="#2457a6"><title>distance=0.05; observations=299; fills=45; exposure=1.495; rate=30.1003</title></circle>
+<circle cx="80.48" cy="485.94" r="3" fill="#2457a6"><title>distance=0.1; observations=419; fills=56; exposure=2.095; rate=26.7303</title></circle>
+<circle cx="83.22" cy="481.65" r="3" fill="#2457a6"><title>distance=0.15; observations=381; fills=60; exposure=1.905; rate=31.4961</title></circle>
+<circle cx="85.95" cy="482.40" r="3" fill="#2457a6"><title>distance=0.2; observations=450; fills=69; exposure=2.25; rate=30.6667</title></circle>
+<circle cx="88.69" cy="490.87" r="3" fill="#2457a6"><title>distance=0.25; observations=574; fills=61; exposure=2.87; rate=21.2544</title></circle>
+<circle cx="91.43" cy="492.37" r="3" fill="#2457a6"><title>distance=0.3; observations=735; fills=72; exposure=3.675; rate=19.5918</title></circle>
+<circle cx="94.17" cy="488.18" r="3" fill="#2457a6"><title>distance=0.35; observations=965; fills=117; exposure=4.825; rate=24.2487</title></circle>
+<circle cx="96.91" cy="492.49" r="3" fill="#2457a6"><title>distance=0.4; observations=1182; fills=115; exposure=5.91; rate=19.4585</title></circle>
+<circle cx="99.65" cy="489.46" r="3" fill="#2457a6"><title>distance=0.45; observations=1253; fills=143; exposure=6.265; rate=22.8252</title></circle>
+<circle cx="102.39" cy="489.25" r="3" fill="#2457a6"><title>distance=0.5; observations=1726; fills=199; exposure=8.63; rate=23.0591</title></circle>
+<circle cx="105.12" cy="493.31" r="3" fill="#2457a6"><title>distance=0.55; observations=1931; fills=179; exposure=9.655; rate=18.5396</title></circle>
+<circle cx="107.86" cy="488.94" r="3" fill="#2457a6"><title>distance=0.6; observations=3026; fills=354; exposure=15.13; rate=23.3972</title></circle>
+<circle cx="110.60" cy="490.94" r="3" fill="#2457a6"><title>distance=0.65; observations=8113; fills=859; exposure=40.565; rate=21.1759</title></circle>
+<circle cx="113.34" cy="489.28" r="3" fill="#2457a6"><title>distance=0.7; observations=3015; fills=347; exposure=15.075; rate=23.0182</title></circle>
+<circle cx="116.08" cy="489.66" r="3" fill="#2457a6"><title>distance=0.75; observations=2044; fills=231; exposure=10.22; rate=22.6027</title></circle>
+<circle cx="118.82" cy="488.08" r="3" fill="#2457a6"><title>distance=0.8; observations=1741; fills=212; exposure=8.705; rate=24.3538</title></circle>
+<circle cx="121.55" cy="497.62" r="3" fill="#2457a6"><title>distance=0.85; observations=2428; fills=167; exposure=12.14; rate=13.7562</title></circle>
+<circle cx="124.29" cy="493.42" r="3" fill="#2457a6"><title>distance=0.9; observations=1238; fills=114; exposure=6.19; rate=18.4168</title></circle>
+<circle cx="127.03" cy="491.24" r="3" fill="#2457a6"><title>distance=0.95; observations=825; fills=86; exposure=4.125; rate=20.8485</title></circle>
+<circle cx="129.77" cy="488.13" r="3" fill="#2457a6"><title>distance=1; observations=716; fills=87; exposure=3.58; rate=24.3017</title></circle>
+<circle cx="132.51" cy="485.37" r="3" fill="#2457a6"><title>distance=1.05; observations=614; fills=84; exposure=3.07; rate=27.3616</title></circle>
+<circle cx="135.25" cy="492.71" r="3" fill="#2457a6"><title>distance=1.1; observations=739; fills=71; exposure=3.695; rate=19.2152</title></circle>
+<circle cx="137.99" cy="489.23" r="3" fill="#2457a6"><title>distance=1.15; observations=520; fills=60; exposure=2.6; rate=23.0769</title></circle>
+<circle cx="140.72" cy="487.57" r="3" fill="#2457a6"><title>distance=1.2; observations=345; fills=43; exposure=1.725; rate=24.9275</title></circle>
+<circle cx="143.46" cy="485.24" r="3" fill="#2457a6"><title>distance=1.25; observations=378; fills=52; exposure=1.89; rate=27.5132</title></circle>
+<circle cx="146.20" cy="486.70" r="3" fill="#2457a6"><title>distance=1.3; observations=309; fills=40; exposure=1.545; rate=25.89</title></circle>
+<circle cx="148.94" cy="490.87" r="3" fill="#2457a6"><title>distance=1.35; observations=254; fills=27; exposure=1.27; rate=21.2598</title></circle>
+<circle cx="151.68" cy="490.10" r="3" fill="#2457a6"><title>distance=1.4; observations=199; fills=22; exposure=0.995; rate=22.1106</title></circle>
+<circle cx="154.42" cy="491.81" r="3" fill="#2457a6"><title>distance=1.45; observations=188; fills=19; exposure=0.94; rate=20.2128</title></circle>
+<circle cx="157.16" cy="497.62" r="3" fill="#2457a6"><title>distance=1.5; observations=160; fills=11; exposure=0.8; rate=13.75</title></circle>
+<circle cx="159.89" cy="490.58" r="3" fill="#2457a6"><title>distance=1.55; observations=139; fills=15; exposure=0.695; rate=21.5827</title></circle>
+<circle cx="162.63" cy="496.72" r="3" fill="#2457a6"><title>distance=1.6; observations=122; fills=9; exposure=0.61; rate=14.7541</title></circle>
+<circle cx="165.37" cy="490.71" r="3" fill="#2457a6"><title>distance=1.65; observations=84; fills=9; exposure=0.42; rate=21.4286</title></circle>
+<circle cx="168.11" cy="490.24" r="3" fill="#2457a6"><title>distance=1.7; observations=82; fills=9; exposure=0.41; rate=21.9512</title></circle>
+<circle cx="170.85" cy="485.73" r="3" fill="#2457a6"><title>distance=1.75; observations=89; fills=12; exposure=0.445; rate=26.9663</title></circle>
+<circle cx="173.59" cy="498.16" r="3" fill="#2457a6"><title>distance=1.8; observations=76; fills=5; exposure=0.38; rate=13.1579</title></circle>
+<circle cx="176.33" cy="484.29" r="3" fill="#2457a6"><title>distance=1.85; observations=63; fills=9; exposure=0.315; rate=28.5714</title></circle>
+<circle cx="179.06" cy="478.85" r="3" fill="#2457a6"><title>distance=1.9; observations=52; fills=9; exposure=0.26; rate=34.6154</title></circle>
+<circle cx="181.80" cy="477.00" r="3" fill="#2457a6"><title>distance=1.95; observations=60; fills=11; exposure=0.3; rate=36.6667</title></circle>
+<circle cx="184.54" cy="491.69" r="3" fill="#2457a6"><title>distance=2; observations=59; fills=6; exposure=0.295; rate=20.339</title></circle>
+<circle cx="187.28" cy="473.18" r="3" fill="#2457a6"><title>distance=2.05; observations=44; fills=9; exposure=0.22; rate=40.9091</title></circle>
+<circle cx="190.02" cy="500.85" r="3" fill="#2457a6"><title>distance=2.1; observations=59; fills=3; exposure=0.295; rate=10.1695</title></circle>
+<circle cx="192.76" cy="501.82" r="3" fill="#2457a6"><title>distance=2.15; observations=44; fills=2; exposure=0.22; rate=9.09091</title></circle>
+<circle cx="195.49" cy="475.16" r="3" fill="#2457a6"><title>distance=2.2; observations=31; fills=6; exposure=0.155; rate=38.7097</title></circle>
+<circle cx="198.23" cy="470.00" r="3" fill="#2457a6"><title>distance=2.25; observations=27; fills=6; exposure=0.135; rate=44.4444</title></circle>
+<circle cx="200.97" cy="478.97" r="3" fill="#2457a6"><title>distance=2.3; observations=29; fills=5; exposure=0.145; rate=34.4828</title></circle>
+<circle cx="203.71" cy="484.29" r="3" fill="#2457a6"><title>distance=2.35; observations=28; fills=4; exposure=0.14; rate=28.5714</title></circle>
+<circle cx="206.45" cy="484.29" r="3" fill="#2457a6"><title>distance=2.4; observations=28; fills=4; exposure=0.14; rate=28.5714</title></circle>
+<circle cx="209.19" cy="450.00" r="3" fill="#2457a6"><title>distance=2.45; observations=24; fills=8; exposure=0.12; rate=66.6667</title></circle>
+<circle cx="211.93" cy="478.70" r="3" fill="#2457a6"><title>distance=2.5; observations=23; fills=4; exposure=0.115; rate=34.7826</title></circle>
+<circle cx="214.66" cy="501.82" r="3" fill="#2457a6"><title>distance=2.55; observations=22; fills=1; exposure=0.11; rate=9.09091</title></circle>
+<circle cx="217.40" cy="500.00" r="3" fill="#2457a6"><title>distance=2.6; observations=18; fills=1; exposure=0.09; rate=11.1111</title></circle>
+<circle cx="220.14" cy="492.00" r="3" fill="#2457a6"><title>distance=2.65; observations=20; fills=2; exposure=0.1; rate=20</title></circle>
+<circle cx="222.88" cy="442.50" r="3" fill="#2457a6"><title>distance=2.7; observations=8; fills=3; exposure=0.04; rate=75</title></circle>
+<circle cx="225.62" cy="480.00" r="3" fill="#2457a6"><title>distance=2.75; observations=12; fills=2; exposure=0.06; rate=33.3333</title></circle>
+<circle cx="228.36" cy="510.00" r="3" fill="#2457a6"><title>distance=2.8; observations=11; fills=0; exposure=0.055; rate=0</title></circle>
+<circle cx="231.10" cy="492.00" r="3" fill="#2457a6"><title>distance=2.85; observations=10; fills=1; exposure=0.05; rate=20</title></circle>
+<circle cx="233.83" cy="495.60" r="3" fill="#2457a6"><title>distance=2.9; observations=25; fills=2; exposure=0.125; rate=16</title></circle>
+<circle cx="236.57" cy="510.00" r="3" fill="#2457a6"><title>distance=2.95; observations=11; fills=0; exposure=0.055; rate=0</title></circle>
+<circle cx="239.31" cy="480.00" r="3" fill="#2457a6"><title>distance=3; observations=6; fills=1; exposure=0.03; rate=33.3333</title></circle>
+<circle cx="242.05" cy="510.00" r="3" fill="#2457a6"><title>distance=3.05; observations=6; fills=0; exposure=0.03; rate=0</title></circle>
+<circle cx="244.79" cy="480.00" r="3" fill="#2457a6"><title>distance=3.1; observations=6; fills=1; exposure=0.03; rate=33.3333</title></circle>
+<circle cx="247.53" cy="496.15" r="3" fill="#2457a6"><title>distance=3.15; observations=13; fills=1; exposure=0.065; rate=15.3846</title></circle>
+<circle cx="250.27" cy="510.00" r="3" fill="#2457a6"><title>distance=3.2; observations=10; fills=0; exposure=0.05; rate=0</title></circle>
+<circle cx="253.00" cy="474.00" r="3" fill="#2457a6"><title>distance=3.25; observations=5; fills=1; exposure=0.025; rate=40</title></circle>
+<circle cx="255.74" cy="510.00" r="3" fill="#2457a6"><title>distance=3.3; observations=6; fills=0; exposure=0.03; rate=0</title></circle>
+<circle cx="258.48" cy="510.00" r="3" fill="#2457a6"><title>distance=3.35; observations=5; fills=0; exposure=0.025; rate=0</title></circle>
+<circle cx="261.22" cy="510.00" r="3" fill="#2457a6"><title>distance=3.4; observations=5; fills=0; exposure=0.025; rate=0</title></circle>
+<circle cx="263.96" cy="510.00" r="3" fill="#2457a6"><title>distance=3.45; observations=3; fills=0; exposure=0.015; rate=0</title></circle>
+<circle cx="266.70" cy="510.00" r="3" fill="#2457a6"><title>distance=3.5; observations=2; fills=0; exposure=0.01; rate=0</title></circle>
+<circle cx="269.43" cy="510.00" r="3" fill="#2457a6"><title>distance=3.55; observations=6; fills=0; exposure=0.03; rate=0</title></circle>
+<circle cx="272.17" cy="480.00" r="3" fill="#2457a6"><title>distance=3.6; observations=6; fills=1; exposure=0.03; rate=33.3333</title></circle>
+<circle cx="274.91" cy="450.00" r="3" fill="#2457a6"><title>distance=3.65; observations=3; fills=1; exposure=0.015; rate=66.6667</title></circle>
+<circle cx="277.65" cy="510.00" r="3" fill="#2457a6"><title>distance=3.7; observations=3; fills=0; exposure=0.015; rate=0</title></circle>
+<circle cx="280.39" cy="510.00" r="3" fill="#2457a6"><title>distance=3.75; observations=6; fills=0; exposure=0.03; rate=0</title></circle>
+<circle cx="283.13" cy="510.00" r="3" fill="#2457a6"><title>distance=3.8; observations=5; fills=0; exposure=0.025; rate=0</title></circle>
+<circle cx="285.87" cy="510.00" r="3" fill="#2457a6"><title>distance=3.85; observations=3; fills=0; exposure=0.015; rate=0</title></circle>
+<circle cx="288.60" cy="510.00" r="3" fill="#2457a6"><title>distance=3.9; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="294.08" cy="510.00" r="3" fill="#2457a6"><title>distance=4; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="296.82" cy="330.00" r="3" fill="#2457a6"><title>distance=4.05; observations=1; fills=1; exposure=0.005; rate=200</title></circle>
+<circle cx="299.56" cy="510.00" r="3" fill="#2457a6"><title>distance=4.1; observations=3; fills=0; exposure=0.015; rate=0</title></circle>
+<circle cx="302.30" cy="450.00" r="3" fill="#2457a6"><title>distance=4.15; observations=3; fills=1; exposure=0.015; rate=66.6667</title></circle>
+<circle cx="305.04" cy="330.00" r="3" fill="#2457a6"><title>distance=4.2; observations=1; fills=1; exposure=0.005; rate=200</title></circle>
+<circle cx="307.77" cy="510.00" r="3" fill="#2457a6"><title>distance=4.25; observations=3; fills=0; exposure=0.015; rate=0</title></circle>
+<circle cx="310.51" cy="510.00" r="3" fill="#2457a6"><title>distance=4.3; observations=2; fills=0; exposure=0.01; rate=0</title></circle>
+<circle cx="313.25" cy="450.00" r="3" fill="#2457a6"><title>distance=4.35; observations=3; fills=1; exposure=0.015; rate=66.6667</title></circle>
+<circle cx="315.99" cy="450.00" r="3" fill="#2457a6"><title>distance=4.4; observations=3; fills=1; exposure=0.015; rate=66.6667</title></circle>
+<circle cx="318.73" cy="510.00" r="3" fill="#2457a6"><title>distance=4.45; observations=2; fills=0; exposure=0.01; rate=0</title></circle>
+<circle cx="321.47" cy="510.00" r="3" fill="#2457a6"><title>distance=4.5; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="324.20" cy="510.00" r="3" fill="#2457a6"><title>distance=4.55; observations=3; fills=0; exposure=0.015; rate=0</title></circle>
+<circle cx="326.94" cy="510.00" r="3" fill="#2457a6"><title>distance=4.6; observations=3; fills=0; exposure=0.015; rate=0</title></circle>
+<circle cx="329.68" cy="510.00" r="3" fill="#2457a6"><title>distance=4.65; observations=3; fills=0; exposure=0.015; rate=0</title></circle>
+<circle cx="332.42" cy="510.00" r="3" fill="#2457a6"><title>distance=4.7; observations=2; fills=0; exposure=0.01; rate=0</title></circle>
+<circle cx="335.16" cy="510.00" r="3" fill="#2457a6"><title>distance=4.75; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="337.90" cy="510.00" r="3" fill="#2457a6"><title>distance=4.8; observations=2; fills=0; exposure=0.01; rate=0</title></circle>
+<circle cx="340.64" cy="510.00" r="3" fill="#2457a6"><title>distance=4.85; observations=2; fills=0; exposure=0.01; rate=0</title></circle>
+<circle cx="346.11" cy="510.00" r="3" fill="#2457a6"><title>distance=4.95; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="351.59" cy="420.00" r="3" fill="#2457a6"><title>distance=5.05; observations=2; fills=1; exposure=0.01; rate=100</title></circle>
+<circle cx="354.33" cy="420.00" r="3" fill="#2457a6"><title>distance=5.1; observations=2; fills=1; exposure=0.01; rate=100</title></circle>
+<circle cx="368.02" cy="330.00" r="3" fill="#2457a6"><title>distance=5.35; observations=1; fills=1; exposure=0.005; rate=200</title></circle>
+<circle cx="370.76" cy="510.00" r="3" fill="#2457a6"><title>distance=5.4; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="373.50" cy="420.00" r="3" fill="#2457a6"><title>distance=5.45; observations=2; fills=1; exposure=0.01; rate=100</title></circle>
+<circle cx="376.24" cy="510.00" r="3" fill="#2457a6"><title>distance=5.5; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="378.98" cy="330.00" r="3" fill="#2457a6"><title>distance=5.55; observations=1; fills=1; exposure=0.005; rate=200</title></circle>
+<circle cx="381.71" cy="420.00" r="3" fill="#2457a6"><title>distance=5.6; observations=2; fills=1; exposure=0.01; rate=100</title></circle>
+<circle cx="384.45" cy="420.00" r="3" fill="#2457a6"><title>distance=5.65; observations=2; fills=1; exposure=0.01; rate=100</title></circle>
+<circle cx="387.19" cy="510.00" r="3" fill="#2457a6"><title>distance=5.7; observations=4; fills=0; exposure=0.02; rate=0</title></circle>
+<circle cx="389.93" cy="510.00" r="3" fill="#2457a6"><title>distance=5.75; observations=3; fills=0; exposure=0.015; rate=0</title></circle>
+<circle cx="392.67" cy="510.00" r="3" fill="#2457a6"><title>distance=5.8; observations=2; fills=0; exposure=0.01; rate=0</title></circle>
+<circle cx="395.41" cy="510.00" r="3" fill="#2457a6"><title>distance=5.85; observations=2; fills=0; exposure=0.01; rate=0</title></circle>
+<circle cx="398.14" cy="510.00" r="3" fill="#2457a6"><title>distance=5.9; observations=3; fills=0; exposure=0.015; rate=0</title></circle>
+<circle cx="400.88" cy="510.00" r="3" fill="#2457a6"><title>distance=5.95; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="406.36" cy="510.00" r="3" fill="#2457a6"><title>distance=6.05; observations=2; fills=0; exposure=0.01; rate=0</title></circle>
+<circle cx="422.79" cy="510.00" r="3" fill="#2457a6"><title>distance=6.35; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="425.53" cy="510.00" r="3" fill="#2457a6"><title>distance=6.4; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="428.27" cy="510.00" r="3" fill="#2457a6"><title>distance=6.45; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="431.01" cy="510.00" r="3" fill="#2457a6"><title>distance=6.5; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="444.70" cy="510.00" r="3" fill="#2457a6"><title>distance=6.75; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="447.44" cy="510.00" r="3" fill="#2457a6"><title>distance=6.8; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="450.18" cy="510.00" r="3" fill="#2457a6"><title>distance=6.85; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="452.92" cy="510.00" r="3" fill="#2457a6"><title>distance=6.9; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="463.87" cy="510.00" r="3" fill="#2457a6"><title>distance=7.1; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="466.61" cy="510.00" r="3" fill="#2457a6"><title>distance=7.15; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="469.35" cy="510.00" r="3" fill="#2457a6"><title>distance=7.2; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="472.08" cy="330.00" r="3" fill="#2457a6"><title>distance=7.25; observations=1; fills=1; exposure=0.005; rate=200</title></circle>
+<circle cx="477.56" cy="510.00" r="3" fill="#2457a6"><title>distance=7.35; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="532.33" cy="510.00" r="3" fill="#2457a6"><title>distance=8.35; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="535.07" cy="510.00" r="3" fill="#2457a6"><title>distance=8.4; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="537.81" cy="510.00" r="3" fill="#2457a6"><title>distance=8.45; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="540.55" cy="510.00" r="3" fill="#2457a6"><title>distance=8.5; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="546.02" cy="510.00" r="3" fill="#2457a6"><title>distance=8.6; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="548.76" cy="510.00" r="3" fill="#2457a6"><title>distance=8.65; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="551.50" cy="510.00" r="3" fill="#2457a6"><title>distance=8.7; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="554.24" cy="330.00" r="3" fill="#2457a6"><title>distance=8.75; observations=1; fills=1; exposure=0.005; rate=200</title></circle>
+<circle cx="556.98" cy="510.00" r="3" fill="#2457a6"><title>distance=8.8; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="576.15" cy="510.00" r="3" fill="#2457a6"><title>distance=9.15; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="578.89" cy="510.00" r="3" fill="#2457a6"><title>distance=9.2; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="581.63" cy="330.00" r="3" fill="#2457a6"><title>distance=9.25; observations=1; fills=1; exposure=0.005; rate=200</title></circle>
+<circle cx="584.36" cy="510.00" r="3" fill="#2457a6"><title>distance=9.3; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="587.10" cy="510.00" r="3" fill="#2457a6"><title>distance=9.35; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="589.84" cy="510.00" r="3" fill="#2457a6"><title>distance=9.4; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="630.92" cy="510.00" r="3" fill="#2457a6"><title>distance=10.15; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="636.40" cy="510.00" r="3" fill="#2457a6"><title>distance=10.25; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="639.13" cy="510.00" r="3" fill="#2457a6"><title>distance=10.3; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="644.61" cy="510.00" r="3" fill="#2457a6"><title>distance=10.4; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="647.35" cy="510.00" r="3" fill="#2457a6"><title>distance=10.45; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="655.57" cy="510.00" r="3" fill="#2457a6"><title>distance=10.6; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="658.30" cy="510.00" r="3" fill="#2457a6"><title>distance=10.65; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="663.78" cy="330.00" r="3" fill="#2457a6"><title>distance=10.75; observations=1; fills=1; exposure=0.005; rate=200</title></circle>
+<circle cx="669.26" cy="330.00" r="3" fill="#2457a6"><title>distance=10.85; observations=1; fills=1; exposure=0.005; rate=200</title></circle>
+<circle cx="704.86" cy="510.00" r="3" fill="#2457a6"><title>distance=11.5; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="710.34" cy="510.00" r="3" fill="#2457a6"><title>distance=11.6; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="726.77" cy="330.00" r="3" fill="#2457a6"><title>distance=11.9; observations=1; fills=1; exposure=0.005; rate=200</title></circle>
+<circle cx="729.51" cy="510.00" r="3" fill="#2457a6"><title>distance=11.95; observations=2; fills=0; exposure=0.01; rate=0</title></circle>
+<circle cx="732.24" cy="510.00" r="3" fill="#2457a6"><title>distance=12; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="737.72" cy="510.00" r="3" fill="#2457a6"><title>distance=12.1; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="740.46" cy="420.00" r="3" fill="#2457a6"><title>distance=12.15; observations=2; fills=1; exposure=0.01; rate=100</title></circle>
+<circle cx="745.94" cy="510.00" r="3" fill="#2457a6"><title>distance=12.25; observations=2; fills=0; exposure=0.01; rate=0</title></circle>
+<circle cx="762.37" cy="510.00" r="3" fill="#2457a6"><title>distance=12.55; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="765.11" cy="510.00" r="3" fill="#2457a6"><title>distance=12.6; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="781.54" cy="510.00" r="3" fill="#2457a6"><title>distance=12.9; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="784.28" cy="510.00" r="3" fill="#2457a6"><title>distance=12.95; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="819.88" cy="510.00" r="3" fill="#2457a6"><title>distance=13.6; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="839.05" cy="510.00" r="3" fill="#2457a6"><title>distance=13.95; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="844.52" cy="510.00" r="3" fill="#2457a6"><title>distance=14.05; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="850.00" cy="510.00" r="3" fill="#2457a6"><title>distance=14.15; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<polyline points="75.00,488.88 84.69,489.12 94.38,489.35 104.06,489.59 113.75,489.82 123.44,490.04 133.12,490.27 142.81,490.49 152.50,490.71 162.19,490.93 171.88,491.15 181.56,491.36 191.25,491.57 200.94,491.78 210.62,491.99 220.31,492.19 230.00,492.39 239.69,492.59 249.38,492.79 259.06,492.98 268.75,493.18 278.44,493.37 288.12,493.55 297.81,493.74 307.50,493.92 317.19,494.11 326.88,494.29 336.56,494.46 346.25,494.64 355.94,494.81 365.62,494.98 375.31,495.15 385.00,495.32 394.69,495.49 404.38,495.65 414.06,495.81 423.75,495.98 433.44,496.13 443.12,496.29 452.81,496.45 462.50,496.60 472.19,496.75 481.88,496.90 491.56,497.05 501.25,497.20 510.94,497.34 520.62,497.48 530.31,497.62 540.00,497.76 549.69,497.90 559.38,498.04 569.06,498.18 578.75,498.31 588.44,498.44 598.12,498.57 607.81,498.70 617.50,498.83 627.19,498.96 636.88,499.08 646.56,499.20 656.25,499.33 665.94,499.45 675.62,499.57 685.31,499.68 695.00,499.80 704.69,499.92 714.38,500.03 724.06,500.14 733.75,500.25 743.44,500.36 753.12,500.47 762.81,500.58 772.50,500.69 782.19,500.79 791.88,500.90 801.56,501.00 811.25,501.10 820.94,501.20 830.62,501.30 840.31,501.40 850.00,501.50" fill="none" stroke="#cc4b37" stroke-width="2"/>
+<text x="240" y="532">Distance from midpoint (price units); hover points for bin counts</text>
+<text x="20" y="570" class="title">high_volatility full book (gamma=0.1, 40000 quote observations); fit</text>
+<line x1="75" y1="770" x2="850" y2="770" class="axis"/>
+<line x1="75" y1="590" x2="75" y2="770" class="axis"/>
+<line x1="75" y1="770.0" x2="850" y2="770.0" class="grid"/>
+<text x="28" y="774.0">0.0</text>
+<line x1="75" y1="725.0" x2="850" y2="725.0" class="grid"/>
+<text x="28" y="729.0">50.0</text>
+<line x1="75" y1="680.0" x2="850" y2="680.0" class="grid"/>
+<text x="28" y="684.0">100.0</text>
+<line x1="75" y1="635.0" x2="850" y2="635.0" class="grid"/>
+<text x="28" y="639.0">150.0</text>
+<line x1="75" y1="590.0" x2="850" y2="590.0" class="grid"/>
+<text x="28" y="594.0">200.0</text>
+<circle cx="75.00" cy="735.67" r="3" fill="#2457a6"><title>distance=0; observations=6171; fills=1177; exposure=30.855; rate=38.1462</title></circle>
+<circle cx="75.42" cy="731.82" r="3" fill="#2457a6"><title>distance=0.05; observations=330; fills=70; exposure=1.65; rate=42.4242</title></circle>
+<circle cx="75.84" cy="736.30" r="3" fill="#2457a6"><title>distance=0.1; observations=486; fills=91; exposure=2.43; rate=37.4486</title></circle>
+<circle cx="76.26" cy="739.63" r="3" fill="#2457a6"><title>distance=0.15; observations=409; fills=69; exposure=2.045; rate=33.7408</title></circle>
+<circle cx="76.68" cy="736.17" r="3" fill="#2457a6"><title>distance=0.2; observations=415; fills=78; exposure=2.075; rate=37.5904</title></circle>
+<circle cx="77.10" cy="738.06" r="3" fill="#2457a6"><title>distance=0.25; observations=479; fills=85; exposure=2.395; rate=35.4906</title></circle>
+<circle cx="77.52" cy="742.46" r="3" fill="#2457a6"><title>distance=0.3; observations=536; fills=82; exposure=2.68; rate=30.597</title></circle>
+<circle cx="77.94" cy="744.62" r="3" fill="#2457a6"><title>distance=0.35; observations=617; fills=87; exposure=3.085; rate=28.201</title></circle>
+<circle cx="78.36" cy="746.00" r="3" fill="#2457a6"><title>distance=0.4; observations=855; fills=114; exposure=4.275; rate=26.6667</title></circle>
+<circle cx="78.78" cy="742.31" r="3" fill="#2457a6"><title>distance=0.45; observations=845; fills=130; exposure=4.225; rate=30.7692</title></circle>
+<circle cx="79.20" cy="741.21" r="3" fill="#2457a6"><title>distance=0.5; observations=819; fills=131; exposure=4.095; rate=31.9902</title></circle>
+<circle cx="79.62" cy="745.15" r="3" fill="#2457a6"><title>distance=0.55; observations=985; fills=136; exposure=4.925; rate=27.6142</title></circle>
+<circle cx="80.04" cy="744.38" r="3" fill="#2457a6"><title>distance=0.6; observations=1145; fills=163; exposure=5.725; rate=28.4716</title></circle>
+<circle cx="80.45" cy="747.26" r="3" fill="#2457a6"><title>distance=0.65; observations=4789; fills=605; exposure=23.945; rate=25.2662</title></circle>
+<circle cx="80.87" cy="738.92" r="3" fill="#2457a6"><title>distance=0.7; observations=973; fills=168; exposure=4.865; rate=34.5324</title></circle>
+<circle cx="81.29" cy="742.27" r="3" fill="#2457a6"><title>distance=0.75; observations=1123; fills=173; exposure=5.615; rate=30.8103</title></circle>
+<circle cx="81.71" cy="745.62" r="3" fill="#2457a6"><title>distance=0.8; observations=1019; fills=138; exposure=5.095; rate=27.0854</title></circle>
+<circle cx="82.13" cy="757.28" r="3" fill="#2457a6"><title>distance=0.85; observations=1854; fills=131; exposure=9.27; rate=14.1316</title></circle>
+<circle cx="82.55" cy="741.14" r="3" fill="#2457a6"><title>distance=0.9; observations=842; fills=135; exposure=4.21; rate=32.0665</title></circle>
+<circle cx="82.97" cy="744.40" r="3" fill="#2457a6"><title>distance=0.95; observations=682; fills=97; exposure=3.41; rate=28.4457</title></circle>
+<circle cx="83.39" cy="742.56" r="3" fill="#2457a6"><title>distance=1; observations=656; fills=100; exposure=3.28; rate=30.4878</title></circle>
+<circle cx="83.81" cy="746.95" r="3" fill="#2457a6"><title>distance=1.05; observations=617; fills=79; exposure=3.085; rate=25.6078</title></circle>
+<circle cx="84.23" cy="746.61" r="3" fill="#2457a6"><title>distance=1.1; observations=685; fills=89; exposure=3.425; rate=25.9854</title></circle>
+<circle cx="84.65" cy="741.68" r="3" fill="#2457a6"><title>distance=1.15; observations=572; fills=90; exposure=2.86; rate=31.4685</title></circle>
+<circle cx="85.07" cy="742.68" r="3" fill="#2457a6"><title>distance=1.2; observations=514; fills=78; exposure=2.57; rate=30.3502</title></circle>
+<circle cx="85.49" cy="739.94" r="3" fill="#2457a6"><title>distance=1.25; observations=527; fills=88; exposure=2.635; rate=33.3966</title></circle>
+<circle cx="85.91" cy="743.58" r="3" fill="#2457a6"><title>distance=1.3; observations=477; fills=70; exposure=2.385; rate=29.3501</title></circle>
+<circle cx="86.33" cy="741.73" r="3" fill="#2457a6"><title>distance=1.35; observations=452; fills=71; exposure=2.26; rate=31.4159</title></circle>
+<circle cx="86.75" cy="743.98" r="3" fill="#2457a6"><title>distance=1.4; observations=415; fills=60; exposure=2.075; rate=28.9157</title></circle>
+<circle cx="87.17" cy="740.42" r="3" fill="#2457a6"><title>distance=1.45; observations=353; fills=58; exposure=1.765; rate=32.8612</title></circle>
+<circle cx="87.59" cy="743.43" r="3" fill="#2457a6"><title>distance=1.5; observations=332; fills=49; exposure=1.66; rate=29.5181</title></circle>
+<circle cx="88.01" cy="745.43" r="3" fill="#2457a6"><title>distance=1.55; observations=337; fills=46; exposure=1.685; rate=27.2997</title></circle>
+<circle cx="88.43" cy="744.72" r="3" fill="#2457a6"><title>distance=1.6; observations=356; fills=50; exposure=1.78; rate=28.0899</title></circle>
+<circle cx="88.85" cy="751.09" r="3" fill="#2457a6"><title>distance=1.65; observations=238; fills=25; exposure=1.19; rate=21.0084</title></circle>
+<circle cx="89.27" cy="747.50" r="3" fill="#2457a6"><title>distance=1.7; observations=216; fills=27; exposure=1.08; rate=25</title></circle>
+<circle cx="89.69" cy="752.07" r="3" fill="#2457a6"><title>distance=1.75; observations=241; fills=24; exposure=1.205; rate=19.917</title></circle>
+<circle cx="90.11" cy="749.34" r="3" fill="#2457a6"><title>distance=1.8; observations=183; fills=21; exposure=0.915; rate=22.9508</title></circle>
+<circle cx="90.53" cy="738.70" r="3" fill="#2457a6"><title>distance=1.85; observations=230; fills=40; exposure=1.15; rate=34.7826</title></circle>
+<circle cx="90.94" cy="750.80" r="3" fill="#2457a6"><title>distance=1.9; observations=225; fills=24; exposure=1.125; rate=21.3333</title></circle>
+<circle cx="91.36" cy="744.41" r="3" fill="#2457a6"><title>distance=1.95; observations=211; fills=30; exposure=1.055; rate=28.436</title></circle>
+<circle cx="91.78" cy="750.94" r="3" fill="#2457a6"><title>distance=2; observations=255; fills=27; exposure=1.275; rate=21.1765</title></circle>
+<circle cx="92.20" cy="743.00" r="3" fill="#2457a6"><title>distance=2.05; observations=200; fills=30; exposure=1; rate=30</title></circle>
+<circle cx="92.62" cy="745.53" r="3" fill="#2457a6"><title>distance=2.1; observations=206; fills=28; exposure=1.03; rate=27.1845</title></circle>
+<circle cx="93.04" cy="751.90" r="3" fill="#2457a6"><title>distance=2.15; observations=179; fills=18; exposure=0.895; rate=20.1117</title></circle>
+<circle cx="93.46" cy="751.76" r="3" fill="#2457a6"><title>distance=2.2; observations=148; fills=15; exposure=0.74; rate=20.2703</title></circle>
+<circle cx="93.88" cy="752.00" r="3" fill="#2457a6"><title>distance=2.25; observations=150; fills=15; exposure=0.75; rate=20</title></circle>
+<circle cx="94.30" cy="732.81" r="3" fill="#2457a6"><title>distance=2.3; observations=121; fills=25; exposure=0.605; rate=41.3223</title></circle>
+<circle cx="94.72" cy="746.35" r="3" fill="#2457a6"><title>distance=2.35; observations=137; fills=18; exposure=0.685; rate=26.2774</title></circle>
+<circle cx="95.14" cy="743.24" r="3" fill="#2457a6"><title>distance=2.4; observations=148; fills=22; exposure=0.74; rate=29.7297</title></circle>
+<circle cx="95.56" cy="740.92" r="3" fill="#2457a6"><title>distance=2.45; observations=130; fills=21; exposure=0.65; rate=32.3077</title></circle>
+<circle cx="95.98" cy="760.22" r="3" fill="#2457a6"><title>distance=2.5; observations=92; fills=5; exposure=0.46; rate=10.8696</title></circle>
+<circle cx="96.40" cy="749.38" r="3" fill="#2457a6"><title>distance=2.55; observations=96; fills=11; exposure=0.48; rate=22.9167</title></circle>
+<circle cx="96.82" cy="728.14" r="3" fill="#2457a6"><title>distance=2.6; observations=129; fills=30; exposure=0.645; rate=46.5116</title></circle>
+<circle cx="97.24" cy="747.50" r="3" fill="#2457a6"><title>distance=2.65; observations=96; fills=12; exposure=0.48; rate=25</title></circle>
+<circle cx="97.66" cy="748.71" r="3" fill="#2457a6"><title>distance=2.7; observations=93; fills=11; exposure=0.465; rate=23.6559</title></circle>
+<circle cx="98.08" cy="737.47" r="3" fill="#2457a6"><title>distance=2.75; observations=83; fills=15; exposure=0.415; rate=36.1446</title></circle>
+<circle cx="98.50" cy="745.00" r="3" fill="#2457a6"><title>distance=2.8; observations=72; fills=10; exposure=0.36; rate=27.7778</title></circle>
+<circle cx="98.92" cy="745.25" r="3" fill="#2457a6"><title>distance=2.85; observations=80; fills=11; exposure=0.4; rate=27.5</title></circle>
+<circle cx="99.34" cy="745.53" r="3" fill="#2457a6"><title>distance=2.9; observations=103; fills=14; exposure=0.515; rate=27.1845</title></circle>
+<circle cx="99.76" cy="753.47" r="3" fill="#2457a6"><title>distance=2.95; observations=98; fills=9; exposure=0.49; rate=18.3673</title></circle>
+<circle cx="100.18" cy="753.06" r="3" fill="#2457a6"><title>distance=3; observations=85; fills=8; exposure=0.425; rate=18.8235</title></circle>
+<circle cx="100.60" cy="745.11" r="3" fill="#2457a6"><title>distance=3.05; observations=94; fills=13; exposure=0.47; rate=27.6596</title></circle>
+<circle cx="101.02" cy="753.78" r="3" fill="#2457a6"><title>distance=3.1; observations=111; fills=10; exposure=0.555; rate=18.018</title></circle>
+<circle cx="101.43" cy="732.57" r="3" fill="#2457a6"><title>distance=3.15; observations=101; fills=21; exposure=0.505; rate=41.5842</title></circle>
+<circle cx="101.85" cy="758.13" r="3" fill="#2457a6"><title>distance=3.2; observations=91; fills=6; exposure=0.455; rate=13.1868</title></circle>
+<circle cx="102.27" cy="752.00" r="3" fill="#2457a6"><title>distance=3.25; observations=60; fills=6; exposure=0.3; rate=20</title></circle>
+<circle cx="102.69" cy="747.85" r="3" fill="#2457a6"><title>distance=3.3; observations=65; fills=8; exposure=0.325; rate=24.6154</title></circle>
+<circle cx="103.11" cy="747.50" r="3" fill="#2457a6"><title>distance=3.35; observations=72; fills=9; exposure=0.36; rate=25</title></circle>
+<circle cx="103.53" cy="746.86" r="3" fill="#2457a6"><title>distance=3.4; observations=70; fills=9; exposure=0.35; rate=25.7143</title></circle>
+<circle cx="103.95" cy="736.25" r="3" fill="#2457a6"><title>distance=3.45; observations=80; fills=15; exposure=0.4; rate=37.5</title></circle>
+<circle cx="104.37" cy="755.88" r="3" fill="#2457a6"><title>distance=3.5; observations=51; fills=4; exposure=0.255; rate=15.6863</title></circle>
+<circle cx="104.79" cy="739.43" r="3" fill="#2457a6"><title>distance=3.55; observations=53; fills=9; exposure=0.265; rate=33.9623</title></circle>
+<circle cx="105.21" cy="742.73" r="3" fill="#2457a6"><title>distance=3.6; observations=66; fills=10; exposure=0.33; rate=30.303</title></circle>
+<circle cx="105.63" cy="755.48" r="3" fill="#2457a6"><title>distance=3.65; observations=62; fills=5; exposure=0.31; rate=16.129</title></circle>
+<circle cx="106.05" cy="746.67" r="3" fill="#2457a6"><title>distance=3.7; observations=54; fills=7; exposure=0.27; rate=25.9259</title></circle>
+<circle cx="106.47" cy="739.43" r="3" fill="#2457a6"><title>distance=3.75; observations=53; fills=9; exposure=0.265; rate=33.9623</title></circle>
+<circle cx="106.89" cy="717.32" r="3" fill="#2457a6"><title>distance=3.8; observations=41; fills=12; exposure=0.205; rate=58.5366</title></circle>
+<circle cx="107.31" cy="740.00" r="3" fill="#2457a6"><title>distance=3.85; observations=54; fills=9; exposure=0.27; rate=33.3333</title></circle>
+<circle cx="107.73" cy="746.00" r="3" fill="#2457a6"><title>distance=3.9; observations=60; fills=8; exposure=0.3; rate=26.6667</title></circle>
+<circle cx="108.15" cy="751.25" r="3" fill="#2457a6"><title>distance=3.95; observations=48; fills=5; exposure=0.24; rate=20.8333</title></circle>
+<circle cx="108.57" cy="735.71" r="3" fill="#2457a6"><title>distance=4; observations=42; fills=8; exposure=0.21; rate=38.0952</title></circle>
+<circle cx="108.99" cy="747.50" r="3" fill="#2457a6"><title>distance=4.05; observations=40; fills=5; exposure=0.2; rate=25</title></circle>
+<circle cx="109.41" cy="735.53" r="3" fill="#2457a6"><title>distance=4.1; observations=47; fills=9; exposure=0.235; rate=38.2979</title></circle>
+<circle cx="109.83" cy="744.29" r="3" fill="#2457a6"><title>distance=4.15; observations=49; fills=7; exposure=0.245; rate=28.5714</title></circle>
+<circle cx="110.25" cy="753.33" r="3" fill="#2457a6"><title>distance=4.2; observations=54; fills=5; exposure=0.27; rate=18.5185</title></circle>
+<circle cx="110.67" cy="742.31" r="3" fill="#2457a6"><title>distance=4.25; observations=52; fills=8; exposure=0.26; rate=30.7692</title></circle>
+<circle cx="111.09" cy="744.88" r="3" fill="#2457a6"><title>distance=4.3; observations=43; fills=6; exposure=0.215; rate=27.907</title></circle>
+<circle cx="111.51" cy="752.00" r="3" fill="#2457a6"><title>distance=4.35; observations=30; fills=3; exposure=0.15; rate=20</title></circle>
+<circle cx="111.92" cy="753.26" r="3" fill="#2457a6"><title>distance=4.4; observations=43; fills=4; exposure=0.215; rate=18.6047</title></circle>
+<circle cx="112.34" cy="756.83" r="3" fill="#2457a6"><title>distance=4.45; observations=41; fills=3; exposure=0.205; rate=14.6341</title></circle>
+<circle cx="112.76" cy="751.54" r="3" fill="#2457a6"><title>distance=4.5; observations=39; fills=4; exposure=0.195; rate=20.5128</title></circle>
+<circle cx="113.18" cy="746.92" r="3" fill="#2457a6"><title>distance=4.55; observations=39; fills=5; exposure=0.195; rate=25.641</title></circle>
+<circle cx="113.60" cy="743.19" r="3" fill="#2457a6"><title>distance=4.6; observations=47; fills=7; exposure=0.235; rate=29.7872</title></circle>
+<circle cx="114.02" cy="746.32" r="3" fill="#2457a6"><title>distance=4.65; observations=38; fills=5; exposure=0.19; rate=26.3158</title></circle>
+<circle cx="114.44" cy="752.86" r="3" fill="#2457a6"><title>distance=4.7; observations=42; fills=4; exposure=0.21; rate=19.0476</title></circle>
+<circle cx="114.86" cy="756.15" r="3" fill="#2457a6"><title>distance=4.75; observations=26; fills=2; exposure=0.13; rate=15.3846</title></circle>
+<circle cx="115.28" cy="765.00" r="3" fill="#2457a6"><title>distance=4.8; observations=36; fills=1; exposure=0.18; rate=5.55556</title></circle>
+<circle cx="115.70" cy="746.32" r="3" fill="#2457a6"><title>distance=4.85; observations=38; fills=5; exposure=0.19; rate=26.3158</title></circle>
+<circle cx="116.12" cy="743.33" r="3" fill="#2457a6"><title>distance=4.9; observations=27; fills=4; exposure=0.135; rate=29.6296</title></circle>
+<circle cx="116.54" cy="754.12" r="3" fill="#2457a6"><title>distance=4.95; observations=34; fills=3; exposure=0.17; rate=17.6471</title></circle>
+<circle cx="116.96" cy="749.07" r="3" fill="#2457a6"><title>distance=5; observations=43; fills=5; exposure=0.215; rate=23.2558</title></circle>
+<circle cx="117.38" cy="763.08" r="3" fill="#2457a6"><title>distance=5.05; observations=26; fills=1; exposure=0.13; rate=7.69231</title></circle>
+<circle cx="117.80" cy="734.88" r="3" fill="#2457a6"><title>distance=5.1; observations=41; fills=8; exposure=0.205; rate=39.0244</title></circle>
+<circle cx="118.22" cy="755.00" r="3" fill="#2457a6"><title>distance=5.15; observations=36; fills=3; exposure=0.18; rate=16.6667</title></circle>
+<circle cx="118.64" cy="731.82" r="3" fill="#2457a6"><title>distance=5.2; observations=33; fills=7; exposure=0.165; rate=42.4242</title></circle>
+<circle cx="119.06" cy="752.00" r="3" fill="#2457a6"><title>distance=5.25; observations=30; fills=3; exposure=0.15; rate=20</title></circle>
+<circle cx="119.48" cy="749.23" r="3" fill="#2457a6"><title>distance=5.3; observations=26; fills=3; exposure=0.13; rate=23.0769</title></circle>
+<circle cx="119.90" cy="745.17" r="3" fill="#2457a6"><title>distance=5.35; observations=29; fills=4; exposure=0.145; rate=27.5862</title></circle>
+<circle cx="120.32" cy="760.27" r="3" fill="#2457a6"><title>distance=5.4; observations=37; fills=2; exposure=0.185; rate=10.8108</title></circle>
+<circle cx="120.74" cy="747.50" r="3" fill="#2457a6"><title>distance=5.45; observations=40; fills=5; exposure=0.2; rate=25</title></circle>
+<circle cx="121.16" cy="730.87" r="3" fill="#2457a6"><title>distance=5.5; observations=23; fills=5; exposure=0.115; rate=43.4783</title></circle>
+<circle cx="121.58" cy="751.38" r="3" fill="#2457a6"><title>distance=5.55; observations=29; fills=3; exposure=0.145; rate=20.6897</title></circle>
+<circle cx="122.00" cy="737.27" r="3" fill="#2457a6"><title>distance=5.6; observations=22; fills=4; exposure=0.11; rate=36.3636</title></circle>
+<circle cx="122.41" cy="742.31" r="3" fill="#2457a6"><title>distance=5.65; observations=26; fills=4; exposure=0.13; rate=30.7692</title></circle>
+<circle cx="122.83" cy="770.00" r="3" fill="#2457a6"><title>distance=5.7; observations=17; fills=0; exposure=0.085; rate=0</title></circle>
+<circle cx="123.25" cy="759.41" r="3" fill="#2457a6"><title>distance=5.75; observations=17; fills=1; exposure=0.085; rate=11.7647</title></circle>
+<circle cx="123.67" cy="770.00" r="3" fill="#2457a6"><title>distance=5.8; observations=21; fills=0; exposure=0.105; rate=0</title></circle>
+<circle cx="124.09" cy="755.00" r="3" fill="#2457a6"><title>distance=5.85; observations=24; fills=2; exposure=0.12; rate=16.6667</title></circle>
+<circle cx="124.51" cy="752.86" r="3" fill="#2457a6"><title>distance=5.9; observations=21; fills=2; exposure=0.105; rate=19.0476</title></circle>
+<circle cx="124.93" cy="761.00" r="3" fill="#2457a6"><title>distance=5.95; observations=20; fills=1; exposure=0.1; rate=10</title></circle>
+<circle cx="125.35" cy="752.00" r="3" fill="#2457a6"><title>distance=6; observations=20; fills=2; exposure=0.1; rate=20</title></circle>
+<circle cx="125.77" cy="760.53" r="3" fill="#2457a6"><title>distance=6.05; observations=19; fills=1; exposure=0.095; rate=10.5263</title></circle>
+<circle cx="126.19" cy="759.41" r="3" fill="#2457a6"><title>distance=6.1; observations=17; fills=1; exposure=0.085; rate=11.7647</title></circle>
+<circle cx="126.61" cy="734.00" r="3" fill="#2457a6"><title>distance=6.15; observations=10; fills=2; exposure=0.05; rate=40</title></circle>
+<circle cx="127.03" cy="761.82" r="3" fill="#2457a6"><title>distance=6.2; observations=22; fills=1; exposure=0.11; rate=9.09091</title></circle>
+<circle cx="127.45" cy="758.00" r="3" fill="#2457a6"><title>distance=6.25; observations=15; fills=1; exposure=0.075; rate=13.3333</title></circle>
+<circle cx="127.87" cy="770.00" r="3" fill="#2457a6"><title>distance=6.3; observations=10; fills=0; exposure=0.05; rate=0</title></circle>
+<circle cx="128.29" cy="770.00" r="3" fill="#2457a6"><title>distance=6.35; observations=9; fills=0; exposure=0.045; rate=0</title></circle>
+<circle cx="128.71" cy="745.45" r="3" fill="#2457a6"><title>distance=6.4; observations=22; fills=3; exposure=0.11; rate=27.2727</title></circle>
+<circle cx="129.13" cy="728.46" r="3" fill="#2457a6"><title>distance=6.45; observations=13; fills=3; exposure=0.065; rate=46.1538</title></circle>
+<circle cx="129.55" cy="736.25" r="3" fill="#2457a6"><title>distance=6.5; observations=16; fills=3; exposure=0.08; rate=37.5</title></circle>
+<circle cx="129.97" cy="757.14" r="3" fill="#2457a6"><title>distance=6.55; observations=14; fills=1; exposure=0.07; rate=14.2857</title></circle>
+<circle cx="130.39" cy="735.71" r="3" fill="#2457a6"><title>distance=6.6; observations=21; fills=4; exposure=0.105; rate=38.0952</title></circle>
+<circle cx="130.81" cy="755.00" r="3" fill="#2457a6"><title>distance=6.65; observations=12; fills=1; exposure=0.06; rate=16.6667</title></circle>
+<circle cx="131.23" cy="747.50" r="3" fill="#2457a6"><title>distance=6.7; observations=16; fills=2; exposure=0.08; rate=25</title></circle>
+<circle cx="131.65" cy="748.82" r="3" fill="#2457a6"><title>distance=6.75; observations=17; fills=2; exposure=0.085; rate=23.5294</title></circle>
+<circle cx="132.07" cy="752.86" r="3" fill="#2457a6"><title>distance=6.8; observations=21; fills=2; exposure=0.105; rate=19.0476</title></circle>
+<circle cx="132.49" cy="770.00" r="3" fill="#2457a6"><title>distance=6.85; observations=19; fills=0; exposure=0.095; rate=0</title></circle>
+<circle cx="132.90" cy="752.86" r="3" fill="#2457a6"><title>distance=6.9; observations=21; fills=2; exposure=0.105; rate=19.0476</title></circle>
+<circle cx="133.32" cy="770.00" r="3" fill="#2457a6"><title>distance=6.95; observations=14; fills=0; exposure=0.07; rate=0</title></circle>
+<circle cx="133.74" cy="736.25" r="3" fill="#2457a6"><title>distance=7; observations=16; fills=3; exposure=0.08; rate=37.5</title></circle>
+<circle cx="134.16" cy="750.00" r="3" fill="#2457a6"><title>distance=7.05; observations=9; fills=1; exposure=0.045; rate=22.2222</title></circle>
+<circle cx="134.58" cy="770.00" r="3" fill="#2457a6"><title>distance=7.1; observations=12; fills=0; exposure=0.06; rate=0</title></circle>
+<circle cx="135.00" cy="770.00" r="3" fill="#2457a6"><title>distance=7.15; observations=9; fills=0; exposure=0.045; rate=0</title></circle>
+<circle cx="135.42" cy="737.27" r="3" fill="#2457a6"><title>distance=7.2; observations=11; fills=2; exposure=0.055; rate=36.3636</title></circle>
+<circle cx="135.84" cy="710.00" r="3" fill="#2457a6"><title>distance=7.25; observations=9; fills=3; exposure=0.045; rate=66.6667</title></circle>
+<circle cx="136.26" cy="750.00" r="3" fill="#2457a6"><title>distance=7.3; observations=9; fills=1; exposure=0.045; rate=22.2222</title></circle>
+<circle cx="136.68" cy="747.50" r="3" fill="#2457a6"><title>distance=7.35; observations=8; fills=1; exposure=0.04; rate=25</title></circle>
+<circle cx="137.10" cy="744.29" r="3" fill="#2457a6"><title>distance=7.4; observations=14; fills=2; exposure=0.07; rate=28.5714</title></circle>
+<circle cx="137.52" cy="755.00" r="3" fill="#2457a6"><title>distance=7.45; observations=12; fills=1; exposure=0.06; rate=16.6667</title></circle>
+<circle cx="137.94" cy="770.00" r="3" fill="#2457a6"><title>distance=7.5; observations=10; fills=0; exposure=0.05; rate=0</title></circle>
+<circle cx="138.36" cy="740.00" r="3" fill="#2457a6"><title>distance=7.55; observations=12; fills=2; exposure=0.06; rate=33.3333</title></circle>
+<circle cx="138.78" cy="770.00" r="3" fill="#2457a6"><title>distance=7.6; observations=19; fills=0; exposure=0.095; rate=0</title></circle>
+<circle cx="139.20" cy="744.29" r="3" fill="#2457a6"><title>distance=7.65; observations=14; fills=2; exposure=0.07; rate=28.5714</title></circle>
+<circle cx="139.62" cy="770.00" r="3" fill="#2457a6"><title>distance=7.7; observations=12; fills=0; exposure=0.06; rate=0</title></circle>
+<circle cx="140.04" cy="770.00" r="3" fill="#2457a6"><title>distance=7.75; observations=12; fills=0; exposure=0.06; rate=0</title></circle>
+<circle cx="140.46" cy="710.00" r="3" fill="#2457a6"><title>distance=7.8; observations=9; fills=3; exposure=0.045; rate=66.6667</title></circle>
+<circle cx="140.88" cy="755.00" r="3" fill="#2457a6"><title>distance=7.85; observations=12; fills=1; exposure=0.06; rate=16.6667</title></circle>
+<circle cx="141.30" cy="755.00" r="3" fill="#2457a6"><title>distance=7.9; observations=12; fills=1; exposure=0.06; rate=16.6667</title></circle>
+<circle cx="141.72" cy="710.00" r="3" fill="#2457a6"><title>distance=7.95; observations=6; fills=2; exposure=0.03; rate=66.6667</title></circle>
+<circle cx="142.14" cy="750.00" r="3" fill="#2457a6"><title>distance=8; observations=9; fills=1; exposure=0.045; rate=22.2222</title></circle>
+<circle cx="142.56" cy="734.00" r="3" fill="#2457a6"><title>distance=8.05; observations=5; fills=1; exposure=0.025; rate=40</title></circle>
+<circle cx="142.98" cy="770.00" r="3" fill="#2457a6"><title>distance=8.1; observations=3; fills=0; exposure=0.015; rate=0</title></circle>
+<circle cx="143.39" cy="740.00" r="3" fill="#2457a6"><title>distance=8.15; observations=6; fills=1; exposure=0.03; rate=33.3333</title></circle>
+<circle cx="143.81" cy="770.00" r="3" fill="#2457a6"><title>distance=8.2; observations=2; fills=0; exposure=0.01; rate=0</title></circle>
+<circle cx="144.23" cy="770.00" r="3" fill="#2457a6"><title>distance=8.25; observations=3; fills=0; exposure=0.015; rate=0</title></circle>
+<circle cx="144.65" cy="770.00" r="3" fill="#2457a6"><title>distance=8.3; observations=7; fills=0; exposure=0.035; rate=0</title></circle>
+<circle cx="145.07" cy="725.00" r="3" fill="#2457a6"><title>distance=8.35; observations=8; fills=2; exposure=0.04; rate=50</title></circle>
+<circle cx="145.49" cy="770.00" r="3" fill="#2457a6"><title>distance=8.4; observations=6; fills=0; exposure=0.03; rate=0</title></circle>
+<circle cx="145.91" cy="730.00" r="3" fill="#2457a6"><title>distance=8.45; observations=9; fills=2; exposure=0.045; rate=44.4444</title></circle>
+<circle cx="146.33" cy="770.00" r="3" fill="#2457a6"><title>distance=8.5; observations=5; fills=0; exposure=0.025; rate=0</title></circle>
+<circle cx="146.75" cy="770.00" r="3" fill="#2457a6"><title>distance=8.55; observations=6; fills=0; exposure=0.03; rate=0</title></circle>
+<circle cx="147.17" cy="770.00" r="3" fill="#2457a6"><title>distance=8.6; observations=4; fills=0; exposure=0.02; rate=0</title></circle>
+<circle cx="147.59" cy="770.00" r="3" fill="#2457a6"><title>distance=8.65; observations=4; fills=0; exposure=0.02; rate=0</title></circle>
+<circle cx="148.01" cy="725.00" r="3" fill="#2457a6"><title>distance=8.7; observations=8; fills=2; exposure=0.04; rate=50</title></circle>
+<circle cx="148.43" cy="744.29" r="3" fill="#2457a6"><title>distance=8.75; observations=14; fills=2; exposure=0.07; rate=28.5714</title></circle>
+<circle cx="148.85" cy="698.00" r="3" fill="#2457a6"><title>distance=8.8; observations=5; fills=2; exposure=0.025; rate=80</title></circle>
+<circle cx="149.27" cy="770.00" r="3" fill="#2457a6"><title>distance=8.85; observations=3; fills=0; exposure=0.015; rate=0</title></circle>
+<circle cx="149.69" cy="744.29" r="3" fill="#2457a6"><title>distance=8.9; observations=7; fills=1; exposure=0.035; rate=28.5714</title></circle>
+<circle cx="150.11" cy="725.00" r="3" fill="#2457a6"><title>distance=8.95; observations=4; fills=1; exposure=0.02; rate=50</title></circle>
+<circle cx="150.53" cy="744.29" r="3" fill="#2457a6"><title>distance=9; observations=7; fills=1; exposure=0.035; rate=28.5714</title></circle>
+<circle cx="150.95" cy="744.29" r="3" fill="#2457a6"><title>distance=9.05; observations=7; fills=1; exposure=0.035; rate=28.5714</title></circle>
+<circle cx="151.37" cy="770.00" r="3" fill="#2457a6"><title>distance=9.1; observations=6; fills=0; exposure=0.03; rate=0</title></circle>
+<circle cx="151.79" cy="770.00" r="3" fill="#2457a6"><title>distance=9.15; observations=4; fills=0; exposure=0.02; rate=0</title></circle>
+<circle cx="152.21" cy="770.00" r="3" fill="#2457a6"><title>distance=9.2; observations=3; fills=0; exposure=0.015; rate=0</title></circle>
+<circle cx="152.63" cy="740.00" r="3" fill="#2457a6"><title>distance=9.25; observations=6; fills=1; exposure=0.03; rate=33.3333</title></circle>
+<circle cx="153.05" cy="770.00" r="3" fill="#2457a6"><title>distance=9.3; observations=7; fills=0; exposure=0.035; rate=0</title></circle>
+<circle cx="153.47" cy="710.00" r="3" fill="#2457a6"><title>distance=9.35; observations=6; fills=2; exposure=0.03; rate=66.6667</title></circle>
+<circle cx="153.88" cy="770.00" r="3" fill="#2457a6"><title>distance=9.4; observations=6; fills=0; exposure=0.03; rate=0</title></circle>
+<circle cx="154.30" cy="718.57" r="3" fill="#2457a6"><title>distance=9.45; observations=7; fills=2; exposure=0.035; rate=57.1429</title></circle>
+<circle cx="154.72" cy="744.29" r="3" fill="#2457a6"><title>distance=9.5; observations=7; fills=1; exposure=0.035; rate=28.5714</title></circle>
+<circle cx="155.14" cy="698.00" r="3" fill="#2457a6"><title>distance=9.55; observations=5; fills=2; exposure=0.025; rate=80</title></circle>
+<circle cx="155.56" cy="740.00" r="3" fill="#2457a6"><title>distance=9.6; observations=6; fills=1; exposure=0.03; rate=33.3333</title></circle>
+<circle cx="155.98" cy="740.00" r="3" fill="#2457a6"><title>distance=9.65; observations=6; fills=1; exposure=0.03; rate=33.3333</title></circle>
+<circle cx="156.40" cy="770.00" r="3" fill="#2457a6"><title>distance=9.7; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="156.82" cy="770.00" r="3" fill="#2457a6"><title>distance=9.75; observations=7; fills=0; exposure=0.035; rate=0</title></circle>
+<circle cx="157.24" cy="770.00" r="3" fill="#2457a6"><title>distance=9.8; observations=4; fills=0; exposure=0.02; rate=0</title></circle>
+<circle cx="157.66" cy="770.00" r="3" fill="#2457a6"><title>distance=9.85; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="158.08" cy="770.00" r="3" fill="#2457a6"><title>distance=9.9; observations=6; fills=0; exposure=0.03; rate=0</title></circle>
+<circle cx="158.50" cy="770.00" r="3" fill="#2457a6"><title>distance=9.95; observations=5; fills=0; exposure=0.025; rate=0</title></circle>
+<circle cx="158.92" cy="770.00" r="3" fill="#2457a6"><title>distance=10; observations=4; fills=0; exposure=0.02; rate=0</title></circle>
+<circle cx="159.34" cy="710.00" r="3" fill="#2457a6"><title>distance=10.05; observations=3; fills=1; exposure=0.015; rate=66.6667</title></circle>
+<circle cx="159.76" cy="770.00" r="3" fill="#2457a6"><title>distance=10.1; observations=6; fills=0; exposure=0.03; rate=0</title></circle>
+<circle cx="160.18" cy="770.00" r="3" fill="#2457a6"><title>distance=10.15; observations=5; fills=0; exposure=0.025; rate=0</title></circle>
+<circle cx="160.60" cy="710.00" r="3" fill="#2457a6"><title>distance=10.2; observations=6; fills=2; exposure=0.03; rate=66.6667</title></circle>
+<circle cx="161.02" cy="740.00" r="3" fill="#2457a6"><title>distance=10.25; observations=6; fills=1; exposure=0.03; rate=33.3333</title></circle>
+<circle cx="161.44" cy="680.00" r="3" fill="#2457a6"><title>distance=10.3; observations=6; fills=3; exposure=0.03; rate=100</title></circle>
+<circle cx="161.86" cy="725.00" r="3" fill="#2457a6"><title>distance=10.35; observations=4; fills=1; exposure=0.02; rate=50</title></circle>
+<circle cx="162.28" cy="770.00" r="3" fill="#2457a6"><title>distance=10.4; observations=8; fills=0; exposure=0.04; rate=0</title></circle>
+<circle cx="162.70" cy="770.00" r="3" fill="#2457a6"><title>distance=10.45; observations=7; fills=0; exposure=0.035; rate=0</title></circle>
+<circle cx="163.12" cy="770.00" r="3" fill="#2457a6"><title>distance=10.5; observations=4; fills=0; exposure=0.02; rate=0</title></circle>
+<circle cx="163.54" cy="753.64" r="3" fill="#2457a6"><title>distance=10.55; observations=11; fills=1; exposure=0.055; rate=18.1818</title></circle>
+<circle cx="163.96" cy="770.00" r="3" fill="#2457a6"><title>distance=10.6; observations=8; fills=0; exposure=0.04; rate=0</title></circle>
+<circle cx="164.37" cy="753.64" r="3" fill="#2457a6"><title>distance=10.65; observations=11; fills=1; exposure=0.055; rate=18.1818</title></circle>
+<circle cx="164.79" cy="770.00" r="3" fill="#2457a6"><title>distance=10.7; observations=7; fills=0; exposure=0.035; rate=0</title></circle>
+<circle cx="165.21" cy="770.00" r="3" fill="#2457a6"><title>distance=10.75; observations=5; fills=0; exposure=0.025; rate=0</title></circle>
+<circle cx="165.63" cy="734.00" r="3" fill="#2457a6"><title>distance=10.8; observations=5; fills=1; exposure=0.025; rate=40</title></circle>
+<circle cx="166.05" cy="770.00" r="3" fill="#2457a6"><title>distance=10.85; observations=4; fills=0; exposure=0.02; rate=0</title></circle>
+<circle cx="166.47" cy="725.00" r="3" fill="#2457a6"><title>distance=10.9; observations=4; fills=1; exposure=0.02; rate=50</title></circle>
+<circle cx="166.89" cy="710.00" r="3" fill="#2457a6"><title>distance=10.95; observations=6; fills=2; exposure=0.03; rate=66.6667</title></circle>
+<circle cx="167.31" cy="770.00" r="3" fill="#2457a6"><title>distance=11; observations=2; fills=0; exposure=0.01; rate=0</title></circle>
+<circle cx="167.73" cy="770.00" r="3" fill="#2457a6"><title>distance=11.05; observations=2; fills=0; exposure=0.01; rate=0</title></circle>
+<circle cx="168.15" cy="770.00" r="3" fill="#2457a6"><title>distance=11.1; observations=2; fills=0; exposure=0.01; rate=0</title></circle>
+<circle cx="168.57" cy="770.00" r="3" fill="#2457a6"><title>distance=11.15; observations=2; fills=0; exposure=0.01; rate=0</title></circle>
+<circle cx="168.99" cy="770.00" r="3" fill="#2457a6"><title>distance=11.2; observations=2; fills=0; exposure=0.01; rate=0</title></circle>
+<circle cx="169.41" cy="770.00" r="3" fill="#2457a6"><title>distance=11.25; observations=4; fills=0; exposure=0.02; rate=0</title></circle>
+<circle cx="169.83" cy="710.00" r="3" fill="#2457a6"><title>distance=11.3; observations=3; fills=1; exposure=0.015; rate=66.6667</title></circle>
+<circle cx="170.25" cy="770.00" r="3" fill="#2457a6"><title>distance=11.35; observations=6; fills=0; exposure=0.03; rate=0</title></circle>
+<circle cx="170.67" cy="770.00" r="3" fill="#2457a6"><title>distance=11.4; observations=4; fills=0; exposure=0.02; rate=0</title></circle>
+<circle cx="171.09" cy="734.00" r="3" fill="#2457a6"><title>distance=11.45; observations=5; fills=1; exposure=0.025; rate=40</title></circle>
+<circle cx="171.51" cy="770.00" r="3" fill="#2457a6"><title>distance=11.5; observations=6; fills=0; exposure=0.03; rate=0</title></circle>
+<circle cx="171.93" cy="770.00" r="3" fill="#2457a6"><title>distance=11.55; observations=3; fills=0; exposure=0.015; rate=0</title></circle>
+<circle cx="172.35" cy="770.00" r="3" fill="#2457a6"><title>distance=11.6; observations=4; fills=0; exposure=0.02; rate=0</title></circle>
+<circle cx="172.77" cy="740.00" r="3" fill="#2457a6"><title>distance=11.65; observations=6; fills=1; exposure=0.03; rate=33.3333</title></circle>
+<circle cx="173.19" cy="770.00" r="3" fill="#2457a6"><title>distance=11.7; observations=2; fills=0; exposure=0.01; rate=0</title></circle>
+<circle cx="173.61" cy="770.00" r="3" fill="#2457a6"><title>distance=11.75; observations=3; fills=0; exposure=0.015; rate=0</title></circle>
+<circle cx="174.03" cy="770.00" r="3" fill="#2457a6"><title>distance=11.8; observations=2; fills=0; exposure=0.01; rate=0</title></circle>
+<circle cx="174.45" cy="770.00" r="3" fill="#2457a6"><title>distance=11.85; observations=2; fills=0; exposure=0.01; rate=0</title></circle>
+<circle cx="175.28" cy="770.00" r="3" fill="#2457a6"><title>distance=11.95; observations=2; fills=0; exposure=0.01; rate=0</title></circle>
+<circle cx="175.70" cy="770.00" r="3" fill="#2457a6"><title>distance=12; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="176.12" cy="680.00" r="3" fill="#2457a6"><title>distance=12.05; observations=2; fills=1; exposure=0.01; rate=100</title></circle>
+<circle cx="176.54" cy="680.00" r="3" fill="#2457a6"><title>distance=12.1; observations=2; fills=1; exposure=0.01; rate=100</title></circle>
+<circle cx="176.96" cy="770.00" r="3" fill="#2457a6"><title>distance=12.15; observations=2; fills=0; exposure=0.01; rate=0</title></circle>
+<circle cx="177.38" cy="770.00" r="3" fill="#2457a6"><title>distance=12.2; observations=2; fills=0; exposure=0.01; rate=0</title></circle>
+<circle cx="177.80" cy="770.00" r="3" fill="#2457a6"><title>distance=12.25; observations=2; fills=0; exposure=0.01; rate=0</title></circle>
+<circle cx="178.22" cy="680.00" r="3" fill="#2457a6"><title>distance=12.3; observations=2; fills=1; exposure=0.01; rate=100</title></circle>
+<circle cx="178.64" cy="770.00" r="3" fill="#2457a6"><title>distance=12.35; observations=2; fills=0; exposure=0.01; rate=0</title></circle>
+<circle cx="179.06" cy="770.00" r="3" fill="#2457a6"><title>distance=12.4; observations=3; fills=0; exposure=0.015; rate=0</title></circle>
+<circle cx="179.48" cy="770.00" r="3" fill="#2457a6"><title>distance=12.45; observations=3; fills=0; exposure=0.015; rate=0</title></circle>
+<circle cx="179.90" cy="770.00" r="3" fill="#2457a6"><title>distance=12.5; observations=3; fills=0; exposure=0.015; rate=0</title></circle>
+<circle cx="180.74" cy="770.00" r="3" fill="#2457a6"><title>distance=12.6; observations=6; fills=0; exposure=0.03; rate=0</title></circle>
+<circle cx="181.16" cy="770.00" r="3" fill="#2457a6"><title>distance=12.65; observations=2; fills=0; exposure=0.01; rate=0</title></circle>
+<circle cx="181.58" cy="770.00" r="3" fill="#2457a6"><title>distance=12.7; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="182.00" cy="770.00" r="3" fill="#2457a6"><title>distance=12.75; observations=3; fills=0; exposure=0.015; rate=0</title></circle>
+<circle cx="182.42" cy="770.00" r="3" fill="#2457a6"><title>distance=12.8; observations=3; fills=0; exposure=0.015; rate=0</title></circle>
+<circle cx="183.26" cy="770.00" r="3" fill="#2457a6"><title>distance=12.9; observations=4; fills=0; exposure=0.02; rate=0</title></circle>
+<circle cx="183.68" cy="710.00" r="3" fill="#2457a6"><title>distance=12.95; observations=3; fills=1; exposure=0.015; rate=66.6667</title></circle>
+<circle cx="184.10" cy="770.00" r="3" fill="#2457a6"><title>distance=13; observations=6; fills=0; exposure=0.03; rate=0</title></circle>
+<circle cx="184.52" cy="770.00" r="3" fill="#2457a6"><title>distance=13.05; observations=2; fills=0; exposure=0.01; rate=0</title></circle>
+<circle cx="184.94" cy="770.00" r="3" fill="#2457a6"><title>distance=13.1; observations=3; fills=0; exposure=0.015; rate=0</title></circle>
+<circle cx="185.35" cy="770.00" r="3" fill="#2457a6"><title>distance=13.15; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="185.77" cy="770.00" r="3" fill="#2457a6"><title>distance=13.2; observations=3; fills=0; exposure=0.015; rate=0</title></circle>
+<circle cx="186.19" cy="770.00" r="3" fill="#2457a6"><title>distance=13.25; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="187.45" cy="770.00" r="3" fill="#2457a6"><title>distance=13.4; observations=2; fills=0; exposure=0.01; rate=0</title></circle>
+<circle cx="187.87" cy="770.00" r="3" fill="#2457a6"><title>distance=13.45; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="188.29" cy="770.00" r="3" fill="#2457a6"><title>distance=13.5; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="189.13" cy="725.00" r="3" fill="#2457a6"><title>distance=13.6; observations=4; fills=1; exposure=0.02; rate=50</title></circle>
+<circle cx="189.55" cy="770.00" r="3" fill="#2457a6"><title>distance=13.65; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="189.97" cy="710.00" r="3" fill="#2457a6"><title>distance=13.7; observations=3; fills=1; exposure=0.015; rate=66.6667</title></circle>
+<circle cx="190.39" cy="770.00" r="3" fill="#2457a6"><title>distance=13.75; observations=2; fills=0; exposure=0.01; rate=0</title></circle>
+<circle cx="190.81" cy="680.00" r="3" fill="#2457a6"><title>distance=13.8; observations=2; fills=1; exposure=0.01; rate=100</title></circle>
+<circle cx="191.23" cy="770.00" r="3" fill="#2457a6"><title>distance=13.85; observations=2; fills=0; exposure=0.01; rate=0</title></circle>
+<circle cx="192.07" cy="770.00" r="3" fill="#2457a6"><title>distance=13.95; observations=2; fills=0; exposure=0.01; rate=0</title></circle>
+<circle cx="192.49" cy="770.00" r="3" fill="#2457a6"><title>distance=14; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="193.75" cy="770.00" r="3" fill="#2457a6"><title>distance=14.15; observations=2; fills=0; exposure=0.01; rate=0</title></circle>
+<circle cx="194.59" cy="770.00" r="3" fill="#2457a6"><title>distance=14.25; observations=2; fills=0; exposure=0.01; rate=0</title></circle>
+<circle cx="195.43" cy="770.00" r="3" fill="#2457a6"><title>distance=14.35; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="195.84" cy="590.00" r="3" fill="#2457a6"><title>distance=14.4; observations=1; fills=1; exposure=0.005; rate=200</title></circle>
+<circle cx="197.10" cy="770.00" r="3" fill="#2457a6"><title>distance=14.55; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="197.94" cy="770.00" r="3" fill="#2457a6"><title>distance=14.65; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="198.78" cy="770.00" r="3" fill="#2457a6"><title>distance=14.75; observations=2; fills=0; exposure=0.01; rate=0</title></circle>
+<circle cx="199.20" cy="770.00" r="3" fill="#2457a6"><title>distance=14.8; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="200.04" cy="710.00" r="3" fill="#2457a6"><title>distance=14.9; observations=3; fills=1; exposure=0.015; rate=66.6667</title></circle>
+<circle cx="200.88" cy="770.00" r="3" fill="#2457a6"><title>distance=15; observations=2; fills=0; exposure=0.01; rate=0</title></circle>
+<circle cx="201.30" cy="770.00" r="3" fill="#2457a6"><title>distance=15.05; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="201.72" cy="770.00" r="3" fill="#2457a6"><title>distance=15.1; observations=2; fills=0; exposure=0.01; rate=0</title></circle>
+<circle cx="202.14" cy="770.00" r="3" fill="#2457a6"><title>distance=15.15; observations=2; fills=0; exposure=0.01; rate=0</title></circle>
+<circle cx="202.56" cy="680.00" r="3" fill="#2457a6"><title>distance=15.2; observations=2; fills=1; exposure=0.01; rate=100</title></circle>
+<circle cx="202.98" cy="770.00" r="3" fill="#2457a6"><title>distance=15.25; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="203.40" cy="710.00" r="3" fill="#2457a6"><title>distance=15.3; observations=3; fills=1; exposure=0.015; rate=66.6667</title></circle>
+<circle cx="203.82" cy="770.00" r="3" fill="#2457a6"><title>distance=15.35; observations=2; fills=0; exposure=0.01; rate=0</title></circle>
+<circle cx="204.24" cy="770.00" r="3" fill="#2457a6"><title>distance=15.4; observations=3; fills=0; exposure=0.015; rate=0</title></circle>
+<circle cx="205.08" cy="770.00" r="3" fill="#2457a6"><title>distance=15.5; observations=3; fills=0; exposure=0.015; rate=0</title></circle>
+<circle cx="205.50" cy="590.00" r="3" fill="#2457a6"><title>distance=15.55; observations=1; fills=1; exposure=0.005; rate=200</title></circle>
+<circle cx="205.91" cy="770.00" r="3" fill="#2457a6"><title>distance=15.6; observations=2; fills=0; exposure=0.01; rate=0</title></circle>
+<circle cx="206.33" cy="770.00" r="3" fill="#2457a6"><title>distance=15.65; observations=2; fills=0; exposure=0.01; rate=0</title></circle>
+<circle cx="206.75" cy="680.00" r="3" fill="#2457a6"><title>distance=15.7; observations=2; fills=1; exposure=0.01; rate=100</title></circle>
+<circle cx="207.17" cy="770.00" r="3" fill="#2457a6"><title>distance=15.75; observations=3; fills=0; exposure=0.015; rate=0</title></circle>
+<circle cx="207.59" cy="770.00" r="3" fill="#2457a6"><title>distance=15.8; observations=2; fills=0; exposure=0.01; rate=0</title></circle>
+<circle cx="208.01" cy="725.00" r="3" fill="#2457a6"><title>distance=15.85; observations=4; fills=1; exposure=0.02; rate=50</title></circle>
+<circle cx="208.43" cy="770.00" r="3" fill="#2457a6"><title>distance=15.9; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="209.27" cy="770.00" r="3" fill="#2457a6"><title>distance=16; observations=2; fills=0; exposure=0.01; rate=0</title></circle>
+<circle cx="209.69" cy="590.00" r="3" fill="#2457a6"><title>distance=16.05; observations=1; fills=1; exposure=0.005; rate=200</title></circle>
+<circle cx="210.11" cy="770.00" r="3" fill="#2457a6"><title>distance=16.1; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="210.95" cy="770.00" r="3" fill="#2457a6"><title>distance=16.2; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="211.79" cy="770.00" r="3" fill="#2457a6"><title>distance=16.3; observations=2; fills=0; exposure=0.01; rate=0</title></circle>
+<circle cx="212.21" cy="770.00" r="3" fill="#2457a6"><title>distance=16.35; observations=4; fills=0; exposure=0.02; rate=0</title></circle>
+<circle cx="212.63" cy="770.00" r="3" fill="#2457a6"><title>distance=16.4; observations=2; fills=0; exposure=0.01; rate=0</title></circle>
+<circle cx="213.05" cy="770.00" r="3" fill="#2457a6"><title>distance=16.45; observations=2; fills=0; exposure=0.01; rate=0</title></circle>
+<circle cx="213.47" cy="770.00" r="3" fill="#2457a6"><title>distance=16.5; observations=3; fills=0; exposure=0.015; rate=0</title></circle>
+<circle cx="213.89" cy="680.00" r="3" fill="#2457a6"><title>distance=16.55; observations=2; fills=1; exposure=0.01; rate=100</title></circle>
+<circle cx="214.31" cy="740.00" r="3" fill="#2457a6"><title>distance=16.6; observations=6; fills=1; exposure=0.03; rate=33.3333</title></circle>
+<circle cx="214.73" cy="770.00" r="3" fill="#2457a6"><title>distance=16.65; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="215.57" cy="770.00" r="3" fill="#2457a6"><title>distance=16.75; observations=4; fills=0; exposure=0.02; rate=0</title></circle>
+<circle cx="216.40" cy="770.00" r="3" fill="#2457a6"><title>distance=16.85; observations=4; fills=0; exposure=0.02; rate=0</title></circle>
+<circle cx="216.82" cy="770.00" r="3" fill="#2457a6"><title>distance=16.9; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="217.24" cy="770.00" r="3" fill="#2457a6"><title>distance=16.95; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="218.08" cy="770.00" r="3" fill="#2457a6"><title>distance=17.05; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="218.50" cy="770.00" r="3" fill="#2457a6"><title>distance=17.1; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="218.92" cy="770.00" r="3" fill="#2457a6"><title>distance=17.15; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="220.18" cy="770.00" r="3" fill="#2457a6"><title>distance=17.3; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="220.60" cy="770.00" r="3" fill="#2457a6"><title>distance=17.35; observations=2; fills=0; exposure=0.01; rate=0</title></circle>
+<circle cx="221.86" cy="770.00" r="3" fill="#2457a6"><title>distance=17.5; observations=2; fills=0; exposure=0.01; rate=0</title></circle>
+<circle cx="223.96" cy="680.00" r="3" fill="#2457a6"><title>distance=17.75; observations=2; fills=1; exposure=0.01; rate=100</title></circle>
+<circle cx="224.80" cy="680.00" r="3" fill="#2457a6"><title>distance=17.85; observations=2; fills=1; exposure=0.01; rate=100</title></circle>
+<circle cx="225.64" cy="770.00" r="3" fill="#2457a6"><title>distance=17.95; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="226.06" cy="770.00" r="3" fill="#2457a6"><title>distance=18; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="226.48" cy="770.00" r="3" fill="#2457a6"><title>distance=18.05; observations=2; fills=0; exposure=0.01; rate=0</title></circle>
+<circle cx="227.31" cy="770.00" r="3" fill="#2457a6"><title>distance=18.15; observations=2; fills=0; exposure=0.01; rate=0</title></circle>
+<circle cx="228.15" cy="770.00" r="3" fill="#2457a6"><title>distance=18.25; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="228.57" cy="680.00" r="3" fill="#2457a6"><title>distance=18.3; observations=2; fills=1; exposure=0.01; rate=100</title></circle>
+<circle cx="228.99" cy="770.00" r="3" fill="#2457a6"><title>distance=18.35; observations=3; fills=0; exposure=0.015; rate=0</title></circle>
+<circle cx="229.41" cy="770.00" r="3" fill="#2457a6"><title>distance=18.4; observations=2; fills=0; exposure=0.01; rate=0</title></circle>
+<circle cx="229.83" cy="770.00" r="3" fill="#2457a6"><title>distance=18.45; observations=2; fills=0; exposure=0.01; rate=0</title></circle>
+<circle cx="230.25" cy="770.00" r="3" fill="#2457a6"><title>distance=18.5; observations=2; fills=0; exposure=0.01; rate=0</title></circle>
+<circle cx="230.67" cy="770.00" r="3" fill="#2457a6"><title>distance=18.55; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="231.09" cy="770.00" r="3" fill="#2457a6"><title>distance=18.6; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="231.51" cy="770.00" r="3" fill="#2457a6"><title>distance=18.65; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="231.93" cy="770.00" r="3" fill="#2457a6"><title>distance=18.7; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="232.35" cy="770.00" r="3" fill="#2457a6"><title>distance=18.75; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="232.77" cy="770.00" r="3" fill="#2457a6"><title>distance=18.8; observations=2; fills=0; exposure=0.01; rate=0</title></circle>
+<circle cx="233.19" cy="770.00" r="3" fill="#2457a6"><title>distance=18.85; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="233.61" cy="770.00" r="3" fill="#2457a6"><title>distance=18.9; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="234.03" cy="770.00" r="3" fill="#2457a6"><title>distance=18.95; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="234.87" cy="770.00" r="3" fill="#2457a6"><title>distance=19.05; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="236.13" cy="770.00" r="3" fill="#2457a6"><title>distance=19.2; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="237.38" cy="710.00" r="3" fill="#2457a6"><title>distance=19.35; observations=3; fills=1; exposure=0.015; rate=66.6667</title></circle>
+<circle cx="238.22" cy="770.00" r="3" fill="#2457a6"><title>distance=19.45; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="241.58" cy="770.00" r="3" fill="#2457a6"><title>distance=19.85; observations=2; fills=0; exposure=0.01; rate=0</title></circle>
+<circle cx="242.42" cy="770.00" r="3" fill="#2457a6"><title>distance=19.95; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="244.52" cy="590.00" r="3" fill="#2457a6"><title>distance=20.2; observations=1; fills=1; exposure=0.005; rate=200</title></circle>
+<circle cx="245.36" cy="770.00" r="3" fill="#2457a6"><title>distance=20.3; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="245.78" cy="770.00" r="3" fill="#2457a6"><title>distance=20.35; observations=2; fills=0; exposure=0.01; rate=0</title></circle>
+<circle cx="246.62" cy="770.00" r="3" fill="#2457a6"><title>distance=20.45; observations=2; fills=0; exposure=0.01; rate=0</title></circle>
+<circle cx="247.04" cy="770.00" r="3" fill="#2457a6"><title>distance=20.5; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="247.87" cy="770.00" r="3" fill="#2457a6"><title>distance=20.6; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="248.29" cy="770.00" r="3" fill="#2457a6"><title>distance=20.65; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="248.71" cy="680.00" r="3" fill="#2457a6"><title>distance=20.7; observations=2; fills=1; exposure=0.01; rate=100</title></circle>
+<circle cx="249.55" cy="710.00" r="3" fill="#2457a6"><title>distance=20.8; observations=3; fills=1; exposure=0.015; rate=66.6667</title></circle>
+<circle cx="249.97" cy="770.00" r="3" fill="#2457a6"><title>distance=20.85; observations=3; fills=0; exposure=0.015; rate=0</title></circle>
+<circle cx="250.39" cy="770.00" r="3" fill="#2457a6"><title>distance=20.9; observations=2; fills=0; exposure=0.01; rate=0</title></circle>
+<circle cx="250.81" cy="770.00" r="3" fill="#2457a6"><title>distance=20.95; observations=2; fills=0; exposure=0.01; rate=0</title></circle>
+<circle cx="251.23" cy="770.00" r="3" fill="#2457a6"><title>distance=21; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="251.65" cy="770.00" r="3" fill="#2457a6"><title>distance=21.05; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="252.07" cy="590.00" r="3" fill="#2457a6"><title>distance=21.1; observations=1; fills=1; exposure=0.005; rate=200</title></circle>
+<circle cx="252.49" cy="770.00" r="3" fill="#2457a6"><title>distance=21.15; observations=2; fills=0; exposure=0.01; rate=0</title></circle>
+<circle cx="252.91" cy="770.00" r="3" fill="#2457a6"><title>distance=21.2; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="253.75" cy="770.00" r="3" fill="#2457a6"><title>distance=21.3; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="254.17" cy="770.00" r="3" fill="#2457a6"><title>distance=21.35; observations=3; fills=0; exposure=0.015; rate=0</title></circle>
+<circle cx="254.59" cy="770.00" r="3" fill="#2457a6"><title>distance=21.4; observations=2; fills=0; exposure=0.01; rate=0</title></circle>
+<circle cx="255.01" cy="770.00" r="3" fill="#2457a6"><title>distance=21.45; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="255.85" cy="770.00" r="3" fill="#2457a6"><title>distance=21.55; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="256.27" cy="770.00" r="3" fill="#2457a6"><title>distance=21.6; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="257.95" cy="770.00" r="3" fill="#2457a6"><title>distance=21.8; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="260.04" cy="770.00" r="3" fill="#2457a6"><title>distance=22.05; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="261.72" cy="770.00" r="3" fill="#2457a6"><title>distance=22.25; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="263.82" cy="770.00" r="3" fill="#2457a6"><title>distance=22.5; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="264.24" cy="770.00" r="3" fill="#2457a6"><title>distance=22.55; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="264.66" cy="770.00" r="3" fill="#2457a6"><title>distance=22.6; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="265.50" cy="770.00" r="3" fill="#2457a6"><title>distance=22.7; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="265.92" cy="770.00" r="3" fill="#2457a6"><title>distance=22.75; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="266.76" cy="710.00" r="3" fill="#2457a6"><title>distance=22.85; observations=3; fills=1; exposure=0.015; rate=66.6667</title></circle>
+<circle cx="267.60" cy="770.00" r="3" fill="#2457a6"><title>distance=22.95; observations=2; fills=0; exposure=0.01; rate=0</title></circle>
+<circle cx="268.02" cy="770.00" r="3" fill="#2457a6"><title>distance=23; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="268.44" cy="770.00" r="3" fill="#2457a6"><title>distance=23.05; observations=2; fills=0; exposure=0.01; rate=0</title></circle>
+<circle cx="269.27" cy="770.00" r="3" fill="#2457a6"><title>distance=23.15; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="269.69" cy="770.00" r="3" fill="#2457a6"><title>distance=23.2; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="270.11" cy="770.00" r="3" fill="#2457a6"><title>distance=23.25; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="270.53" cy="770.00" r="3" fill="#2457a6"><title>distance=23.3; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="271.37" cy="770.00" r="3" fill="#2457a6"><title>distance=23.4; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="271.79" cy="770.00" r="3" fill="#2457a6"><title>distance=23.45; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="272.63" cy="770.00" r="3" fill="#2457a6"><title>distance=23.55; observations=2; fills=0; exposure=0.01; rate=0</title></circle>
+<circle cx="273.89" cy="770.00" r="3" fill="#2457a6"><title>distance=23.7; observations=3; fills=0; exposure=0.015; rate=0</title></circle>
+<circle cx="274.31" cy="770.00" r="3" fill="#2457a6"><title>distance=23.75; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="275.57" cy="770.00" r="3" fill="#2457a6"><title>distance=23.9; observations=2; fills=0; exposure=0.01; rate=0</title></circle>
+<circle cx="276.83" cy="770.00" r="3" fill="#2457a6"><title>distance=24.05; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="278.93" cy="770.00" r="3" fill="#2457a6"><title>distance=24.3; observations=2; fills=0; exposure=0.01; rate=0</title></circle>
+<circle cx="280.18" cy="770.00" r="3" fill="#2457a6"><title>distance=24.45; observations=2; fills=0; exposure=0.01; rate=0</title></circle>
+<circle cx="283.12" cy="770.00" r="3" fill="#2457a6"><title>distance=24.8; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="284.38" cy="770.00" r="3" fill="#2457a6"><title>distance=24.95; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="284.80" cy="770.00" r="3" fill="#2457a6"><title>distance=25; observations=2; fills=0; exposure=0.01; rate=0</title></circle>
+<circle cx="285.22" cy="770.00" r="3" fill="#2457a6"><title>distance=25.05; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="286.48" cy="770.00" r="3" fill="#2457a6"><title>distance=25.2; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="287.32" cy="770.00" r="3" fill="#2457a6"><title>distance=25.3; observations=2; fills=0; exposure=0.01; rate=0</title></circle>
+<circle cx="289.83" cy="770.00" r="3" fill="#2457a6"><title>distance=25.6; observations=2; fills=0; exposure=0.01; rate=0</title></circle>
+<circle cx="290.67" cy="770.00" r="3" fill="#2457a6"><title>distance=25.7; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="292.35" cy="770.00" r="3" fill="#2457a6"><title>distance=25.9; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="294.87" cy="770.00" r="3" fill="#2457a6"><title>distance=26.2; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="295.29" cy="770.00" r="3" fill="#2457a6"><title>distance=26.25; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="295.71" cy="770.00" r="3" fill="#2457a6"><title>distance=26.3; observations=2; fills=0; exposure=0.01; rate=0</title></circle>
+<circle cx="296.13" cy="770.00" r="3" fill="#2457a6"><title>distance=26.35; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="296.97" cy="770.00" r="3" fill="#2457a6"><title>distance=26.45; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="298.65" cy="770.00" r="3" fill="#2457a6"><title>distance=26.65; observations=2; fills=0; exposure=0.01; rate=0</title></circle>
+<circle cx="300.32" cy="770.00" r="3" fill="#2457a6"><title>distance=26.85; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="300.74" cy="770.00" r="3" fill="#2457a6"><title>distance=26.9; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="301.16" cy="770.00" r="3" fill="#2457a6"><title>distance=26.95; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="303.68" cy="770.00" r="3" fill="#2457a6"><title>distance=27.25; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="305.78" cy="770.00" r="3" fill="#2457a6"><title>distance=27.5; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="308.30" cy="770.00" r="3" fill="#2457a6"><title>distance=27.8; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="310.81" cy="770.00" r="3" fill="#2457a6"><title>distance=28.1; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="311.65" cy="770.00" r="3" fill="#2457a6"><title>distance=28.2; observations=2; fills=0; exposure=0.01; rate=0</title></circle>
+<circle cx="313.75" cy="680.00" r="3" fill="#2457a6"><title>distance=28.45; observations=2; fills=1; exposure=0.01; rate=100</title></circle>
+<circle cx="315.43" cy="770.00" r="3" fill="#2457a6"><title>distance=28.65; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="317.53" cy="770.00" r="3" fill="#2457a6"><title>distance=28.9; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="318.79" cy="770.00" r="3" fill="#2457a6"><title>distance=29.05; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="320.47" cy="770.00" r="3" fill="#2457a6"><title>distance=29.25; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="322.56" cy="770.00" r="3" fill="#2457a6"><title>distance=29.5; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="323.82" cy="770.00" r="3" fill="#2457a6"><title>distance=29.65; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="324.24" cy="770.00" r="3" fill="#2457a6"><title>distance=29.7; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="324.66" cy="770.00" r="3" fill="#2457a6"><title>distance=29.75; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="326.34" cy="770.00" r="3" fill="#2457a6"><title>distance=29.95; observations=2; fills=0; exposure=0.01; rate=0</title></circle>
+<circle cx="328.02" cy="770.00" r="3" fill="#2457a6"><title>distance=30.15; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="328.86" cy="770.00" r="3" fill="#2457a6"><title>distance=30.25; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="329.28" cy="770.00" r="3" fill="#2457a6"><title>distance=30.3; observations=2; fills=0; exposure=0.01; rate=0</title></circle>
+<circle cx="329.70" cy="770.00" r="3" fill="#2457a6"><title>distance=30.35; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="330.96" cy="770.00" r="3" fill="#2457a6"><title>distance=30.5; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="334.31" cy="770.00" r="3" fill="#2457a6"><title>distance=30.9; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="335.57" cy="770.00" r="3" fill="#2457a6"><title>distance=31.05; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="339.77" cy="770.00" r="3" fill="#2457a6"><title>distance=31.55; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="340.19" cy="770.00" r="3" fill="#2457a6"><title>distance=31.6; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="341.03" cy="770.00" r="3" fill="#2457a6"><title>distance=31.7; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="349.42" cy="590.00" r="3" fill="#2457a6"><title>distance=32.7; observations=1; fills=1; exposure=0.005; rate=200</title></circle>
+<circle cx="352.77" cy="590.00" r="3" fill="#2457a6"><title>distance=33.1; observations=1; fills=1; exposure=0.005; rate=200</title></circle>
+<circle cx="354.45" cy="770.00" r="3" fill="#2457a6"><title>distance=33.3; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="356.13" cy="770.00" r="3" fill="#2457a6"><title>distance=33.5; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="356.55" cy="770.00" r="3" fill="#2457a6"><title>distance=33.55; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="358.23" cy="770.00" r="3" fill="#2457a6"><title>distance=33.75; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="359.07" cy="770.00" r="3" fill="#2457a6"><title>distance=33.85; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="360.33" cy="770.00" r="3" fill="#2457a6"><title>distance=34; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="362.85" cy="590.00" r="3" fill="#2457a6"><title>distance=34.3; observations=1; fills=1; exposure=0.005; rate=200</title></circle>
+<circle cx="367.88" cy="770.00" r="3" fill="#2457a6"><title>distance=34.9; observations=2; fills=0; exposure=0.01; rate=0</title></circle>
+<circle cx="370.82" cy="770.00" r="3" fill="#2457a6"><title>distance=35.25; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="372.92" cy="770.00" r="3" fill="#2457a6"><title>distance=35.5; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="373.34" cy="770.00" r="3" fill="#2457a6"><title>distance=35.55; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="377.95" cy="770.00" r="3" fill="#2457a6"><title>distance=36.1; observations=2; fills=0; exposure=0.01; rate=0</title></circle>
+<circle cx="378.79" cy="770.00" r="3" fill="#2457a6"><title>distance=36.2; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="379.63" cy="770.00" r="3" fill="#2457a6"><title>distance=36.3; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="381.73" cy="770.00" r="3" fill="#2457a6"><title>distance=36.55; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="383.41" cy="590.00" r="3" fill="#2457a6"><title>distance=36.75; observations=1; fills=1; exposure=0.005; rate=200</title></circle>
+<circle cx="384.24" cy="770.00" r="3" fill="#2457a6"><title>distance=36.85; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="386.76" cy="770.00" r="3" fill="#2457a6"><title>distance=37.15; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="388.02" cy="770.00" r="3" fill="#2457a6"><title>distance=37.3; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="389.28" cy="770.00" r="3" fill="#2457a6"><title>distance=37.45; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="391.80" cy="770.00" r="3" fill="#2457a6"><title>distance=37.75; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="393.06" cy="770.00" r="3" fill="#2457a6"><title>distance=37.9; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="395.15" cy="770.00" r="3" fill="#2457a6"><title>distance=38.15; observations=2; fills=0; exposure=0.01; rate=0</title></circle>
+<circle cx="398.09" cy="770.00" r="3" fill="#2457a6"><title>distance=38.5; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="399.77" cy="770.00" r="3" fill="#2457a6"><title>distance=38.7; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="403.13" cy="770.00" r="3" fill="#2457a6"><title>distance=39.1; observations=2; fills=0; exposure=0.01; rate=0</title></circle>
+<circle cx="406.90" cy="770.00" r="3" fill="#2457a6"><title>distance=39.55; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="408.16" cy="770.00" r="3" fill="#2457a6"><title>distance=39.7; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="410.26" cy="590.00" r="3" fill="#2457a6"><title>distance=39.95; observations=1; fills=1; exposure=0.005; rate=200</title></circle>
+<circle cx="416.55" cy="770.00" r="3" fill="#2457a6"><title>distance=40.7; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="419.07" cy="770.00" r="3" fill="#2457a6"><title>distance=41; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="420.33" cy="770.00" r="3" fill="#2457a6"><title>distance=41.15; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="421.59" cy="770.00" r="3" fill="#2457a6"><title>distance=41.3; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="423.69" cy="770.00" r="3" fill="#2457a6"><title>distance=41.55; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="424.11" cy="770.00" r="3" fill="#2457a6"><title>distance=41.6; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="424.53" cy="770.00" r="3" fill="#2457a6"><title>distance=41.65; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="425.79" cy="770.00" r="3" fill="#2457a6"><title>distance=41.8; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="426.20" cy="770.00" r="3" fill="#2457a6"><title>distance=41.85; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="427.04" cy="770.00" r="3" fill="#2457a6"><title>distance=41.95; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="428.30" cy="770.00" r="3" fill="#2457a6"><title>distance=42.1; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="431.24" cy="770.00" r="3" fill="#2457a6"><title>distance=42.45; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="432.50" cy="770.00" r="3" fill="#2457a6"><title>distance=42.6; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="436.28" cy="770.00" r="3" fill="#2457a6"><title>distance=43.05; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="450.54" cy="590.00" r="3" fill="#2457a6"><title>distance=44.75; observations=1; fills=1; exposure=0.005; rate=200</title></circle>
+<circle cx="456.42" cy="770.00" r="3" fill="#2457a6"><title>distance=45.45; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="459.35" cy="770.00" r="3" fill="#2457a6"><title>distance=45.8; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="462.29" cy="770.00" r="3" fill="#2457a6"><title>distance=46.15; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="468.16" cy="770.00" r="3" fill="#2457a6"><title>distance=46.85; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="471.94" cy="770.00" r="3" fill="#2457a6"><title>distance=47.3; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="476.14" cy="770.00" r="3" fill="#2457a6"><title>distance=47.8; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="482.85" cy="590.00" r="3" fill="#2457a6"><title>distance=48.6; observations=1; fills=1; exposure=0.005; rate=200</title></circle>
+<circle cx="488.31" cy="770.00" r="3" fill="#2457a6"><title>distance=49.25; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="489.56" cy="770.00" r="3" fill="#2457a6"><title>distance=49.4; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="495.44" cy="770.00" r="3" fill="#2457a6"><title>distance=50.1; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="496.70" cy="770.00" r="3" fill="#2457a6"><title>distance=50.25; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="499.21" cy="770.00" r="3" fill="#2457a6"><title>distance=50.55; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="501.73" cy="770.00" r="3" fill="#2457a6"><title>distance=50.85; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="507.19" cy="770.00" r="3" fill="#2457a6"><title>distance=51.5; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="510.12" cy="770.00" r="3" fill="#2457a6"><title>distance=51.85; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="518.10" cy="770.00" r="3" fill="#2457a6"><title>distance=52.8; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="524.39" cy="770.00" r="3" fill="#2457a6"><title>distance=53.55; observations=2; fills=0; exposure=0.01; rate=0</title></circle>
+<circle cx="527.33" cy="770.00" r="3" fill="#2457a6"><title>distance=53.9; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="529.85" cy="590.00" r="3" fill="#2457a6"><title>distance=54.2; observations=1; fills=1; exposure=0.005; rate=200</title></circle>
+<circle cx="530.68" cy="770.00" r="3" fill="#2457a6"><title>distance=54.3; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="544.53" cy="770.00" r="3" fill="#2457a6"><title>distance=55.95; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="545.79" cy="590.00" r="3" fill="#2457a6"><title>distance=56.1; observations=1; fills=1; exposure=0.005; rate=200</title></circle>
+<circle cx="550.41" cy="770.00" r="3" fill="#2457a6"><title>distance=56.65; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="550.83" cy="590.00" r="3" fill="#2457a6"><title>distance=56.7; observations=1; fills=1; exposure=0.005; rate=200</title></circle>
+<circle cx="552.50" cy="590.00" r="3" fill="#2457a6"><title>distance=56.9; observations=1; fills=1; exposure=0.005; rate=200</title></circle>
+<circle cx="555.02" cy="770.00" r="3" fill="#2457a6"><title>distance=57.2; observations=2; fills=0; exposure=0.01; rate=0</title></circle>
+<circle cx="558.38" cy="770.00" r="3" fill="#2457a6"><title>distance=57.6; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="559.22" cy="770.00" r="3" fill="#2457a6"><title>distance=57.7; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="563.41" cy="770.00" r="3" fill="#2457a6"><title>distance=58.2; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="564.67" cy="770.00" r="3" fill="#2457a6"><title>distance=58.35; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="570.55" cy="770.00" r="3" fill="#2457a6"><title>distance=59.05; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="576.84" cy="770.00" r="3" fill="#2457a6"><title>distance=59.8; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="594.04" cy="770.00" r="3" fill="#2457a6"><title>distance=61.85; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="595.72" cy="770.00" r="3" fill="#2457a6"><title>distance=62.05; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="599.08" cy="770.00" r="3" fill="#2457a6"><title>distance=62.45; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="603.28" cy="770.00" r="3" fill="#2457a6"><title>distance=62.95; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="604.11" cy="770.00" r="3" fill="#2457a6"><title>distance=63.05; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="604.53" cy="590.00" r="3" fill="#2457a6"><title>distance=63.1; observations=1; fills=1; exposure=0.005; rate=200</title></circle>
+<circle cx="607.05" cy="770.00" r="3" fill="#2457a6"><title>distance=63.4; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="607.89" cy="770.00" r="3" fill="#2457a6"><title>distance=63.5; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="608.31" cy="590.00" r="3" fill="#2457a6"><title>distance=63.55; observations=1; fills=1; exposure=0.005; rate=200</title></circle>
+<circle cx="609.15" cy="770.00" r="3" fill="#2457a6"><title>distance=63.65; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="609.57" cy="770.00" r="3" fill="#2457a6"><title>distance=63.7; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="610.41" cy="770.00" r="3" fill="#2457a6"><title>distance=63.8; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="611.67" cy="770.00" r="3" fill="#2457a6"><title>distance=63.95; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="614.19" cy="770.00" r="3" fill="#2457a6"><title>distance=64.25; observations=2; fills=0; exposure=0.01; rate=0</title></circle>
+<circle cx="615.44" cy="590.00" r="3" fill="#2457a6"><title>distance=64.4; observations=1; fills=1; exposure=0.005; rate=200</title></circle>
+<circle cx="617.54" cy="770.00" r="3" fill="#2457a6"><title>distance=64.65; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="633.07" cy="770.00" r="3" fill="#2457a6"><title>distance=66.5; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="637.26" cy="770.00" r="3" fill="#2457a6"><title>distance=67; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="651.95" cy="770.00" r="3" fill="#2457a6"><title>distance=68.75; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="654.89" cy="770.00" r="3" fill="#2457a6"><title>distance=69.1; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="656.98" cy="770.00" r="3" fill="#2457a6"><title>distance=69.35; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="659.50" cy="770.00" r="3" fill="#2457a6"><title>distance=69.65; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="661.60" cy="770.00" r="3" fill="#2457a6"><title>distance=69.9; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="662.02" cy="770.00" r="3" fill="#2457a6"><title>distance=69.95; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="664.54" cy="770.00" r="3" fill="#2457a6"><title>distance=70.25; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="666.22" cy="770.00" r="3" fill="#2457a6"><title>distance=70.45; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="666.64" cy="590.00" r="3" fill="#2457a6"><title>distance=70.5; observations=1; fills=1; exposure=0.005; rate=200</title></circle>
+<circle cx="669.15" cy="770.00" r="3" fill="#2457a6"><title>distance=70.8; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="673.77" cy="770.00" r="3" fill="#2457a6"><title>distance=71.35; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="681.32" cy="770.00" r="3" fill="#2457a6"><title>distance=72.25; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="707.34" cy="770.00" r="3" fill="#2457a6"><title>distance=75.35; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="711.53" cy="770.00" r="3" fill="#2457a6"><title>distance=75.85; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="716.15" cy="770.00" r="3" fill="#2457a6"><title>distance=76.4; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="720.34" cy="770.00" r="3" fill="#2457a6"><title>distance=76.9; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="793.35" cy="770.00" r="3" fill="#2457a6"><title>distance=85.6; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="798.81" cy="770.00" r="3" fill="#2457a6"><title>distance=86.25; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="804.26" cy="770.00" r="3" fill="#2457a6"><title>distance=86.9; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="839.09" cy="770.00" r="3" fill="#2457a6"><title>distance=91.05; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="850.00" cy="734.00" r="3" fill="#2457a6"><title>distance=92.35; observations=5; fills=1; exposure=0.025; rate=40</title></circle>
+<polyline points="75.00,742.84 84.69,743.68 94.38,744.49 104.06,745.28 113.75,746.04 123.44,746.78 133.12,747.50 142.81,748.19 152.50,748.87 162.19,749.52 171.88,750.15 181.56,750.76 191.25,751.36 200.94,751.93 210.62,752.49 220.31,753.03 230.00,753.55 239.69,754.06 249.38,754.55 259.06,755.03 268.75,755.49 278.44,755.94 288.12,756.37 297.81,756.79 307.50,757.20 317.19,757.59 326.88,757.98 336.56,758.35 346.25,758.71 355.94,759.06 365.63,759.39 375.31,759.72 385.00,760.04 394.69,760.34 404.38,760.64 414.06,760.93 423.75,761.21 433.44,761.48 443.12,761.75 452.81,762.00 462.50,762.25 472.19,762.49 481.87,762.72 491.56,762.94 501.25,763.16 510.94,763.37 520.62,763.58 530.31,763.77 540.00,763.97 549.69,764.15 559.37,764.33 569.06,764.51 578.75,764.68 588.44,764.84 598.12,765.00 607.81,765.15 617.50,765.30 627.19,765.45 636.88,765.59 646.56,765.73 656.25,765.86 665.94,765.98 675.62,766.11 685.31,766.23 695.00,766.35 704.69,766.46 714.38,766.57 724.06,766.67 733.75,766.78 743.44,766.88 753.12,766.97 762.81,767.06 772.50,767.16 782.19,767.24 791.88,767.33 801.56,767.41 811.25,767.49 820.94,767.57 830.63,767.64 840.31,767.72 850.00,767.79" fill="none" stroke="#cc4b37" stroke-width="2"/>
+<text x="240" y="792">Distance from midpoint (price units); hover points for bin counts</text>
+<text x="20" y="830" class="title">trending full book (gamma=0.1, 40000 quote observations); fit</text>
+<line x1="75" y1="1030" x2="850" y2="1030" class="axis"/>
+<line x1="75" y1="850" x2="75" y2="1030" class="axis"/>
+<line x1="75" y1="1030.0" x2="850" y2="1030.0" class="grid"/>
+<text x="28" y="1034.0">0.0</text>
+<line x1="75" y1="985.0" x2="850" y2="985.0" class="grid"/>
+<text x="28" y="989.0">50.0</text>
+<line x1="75" y1="940.0" x2="850" y2="940.0" class="grid"/>
+<text x="28" y="944.0">100.0</text>
+<line x1="75" y1="895.0" x2="850" y2="895.0" class="grid"/>
+<text x="28" y="899.0">150.0</text>
+<line x1="75" y1="850.0" x2="850" y2="850.0" class="grid"/>
+<text x="28" y="854.0">200.0</text>
+<circle cx="75.00" cy="998.43" r="3" fill="#2457a6"><title>distance=0; observations=2554; fills=448; exposure=12.77; rate=35.0822</title></circle>
+<circle cx="77.08" cy="1001.96" r="3" fill="#2457a6"><title>distance=0.05; observations=321; fills=50; exposure=1.605; rate=31.1526</title></circle>
+<circle cx="79.16" cy="1006.96" r="3" fill="#2457a6"><title>distance=0.1; observations=461; fills=59; exposure=2.305; rate=25.5965</title></circle>
+<circle cx="81.23" cy="1003.63" r="3" fill="#2457a6"><title>distance=0.15; observations=471; fills=69; exposure=2.355; rate=29.2994</title></circle>
+<circle cx="83.31" cy="1003.52" r="3" fill="#2457a6"><title>distance=0.2; observations=571; fills=84; exposure=2.855; rate=29.4221</title></circle>
+<circle cx="85.39" cy="1007.80" r="3" fill="#2457a6"><title>distance=0.25; observations=673; fills=83; exposure=3.365; rate=24.6657</title></circle>
+<circle cx="87.47" cy="1009.74" r="3" fill="#2457a6"><title>distance=0.3; observations=835; fills=94; exposure=4.175; rate=22.515</title></circle>
+<circle cx="89.54" cy="1011.74" r="3" fill="#2457a6"><title>distance=0.35; observations=828; fills=84; exposure=4.14; rate=20.2899</title></circle>
+<circle cx="91.62" cy="1005.94" r="3" fill="#2457a6"><title>distance=0.4; observations=980; fills=131; exposure=4.9; rate=26.7347</title></circle>
+<circle cx="93.70" cy="1009.22" r="3" fill="#2457a6"><title>distance=0.45; observations=1083; fills=125; exposure=5.415; rate=23.084</title></circle>
+<circle cx="95.78" cy="1012.98" r="3" fill="#2457a6"><title>distance=0.5; observations=1555; fills=147; exposure=7.775; rate=18.9068</title></circle>
+<circle cx="97.86" cy="1009.21" r="3" fill="#2457a6"><title>distance=0.55; observations=1662; fills=192; exposure=8.31; rate=23.1047</title></circle>
+<circle cx="99.93" cy="1008.28" r="3" fill="#2457a6"><title>distance=0.6; observations=2544; fills=307; exposure=12.72; rate=24.1352</title></circle>
+<circle cx="102.01" cy="1009.81" r="3" fill="#2457a6"><title>distance=0.65; observations=7784; fills=873; exposure=38.92; rate=22.4306</title></circle>
+<circle cx="104.09" cy="1009.47" r="3" fill="#2457a6"><title>distance=0.7; observations=2666; fills=304; exposure=13.33; rate=22.8057</title></circle>
+<circle cx="106.17" cy="1007.80" r="3" fill="#2457a6"><title>distance=0.75; observations=1670; fills=206; exposure=8.35; rate=24.6707</title></circle>
+<circle cx="108.24" cy="1010.55" r="3" fill="#2457a6"><title>distance=0.8; observations=1370; fills=148; exposure=6.85; rate=21.6058</title></circle>
+<circle cx="110.32" cy="1015.87" r="3" fill="#2457a6"><title>distance=0.85; observations=2446; fills=192; exposure=12.23; rate=15.6991</title></circle>
+<circle cx="112.40" cy="1012.42" r="3" fill="#2457a6"><title>distance=0.9; observations=1290; fills=126; exposure=6.45; rate=19.5349</title></circle>
+<circle cx="114.48" cy="1009.57" r="3" fill="#2457a6"><title>distance=0.95; observations=828; fills=94; exposure=4.14; rate=22.7053</title></circle>
+<circle cx="116.55" cy="1007.47" r="3" fill="#2457a6"><title>distance=1; observations=767; fills=96; exposure=3.835; rate=25.0326</title></circle>
+<circle cx="118.63" cy="1005.73" r="3" fill="#2457a6"><title>distance=1.05; observations=712; fills=96; exposure=3.56; rate=26.9663</title></circle>
+<circle cx="120.71" cy="1006.03" r="3" fill="#2457a6"><title>distance=1.1; observations=781; fills=104; exposure=3.905; rate=26.6325</title></circle>
+<circle cx="122.79" cy="1006.97" r="3" fill="#2457a6"><title>distance=1.15; observations=594; fills=76; exposure=2.97; rate=25.5892</title></circle>
+<circle cx="124.87" cy="1009.48" r="3" fill="#2457a6"><title>distance=1.2; observations=465; fills=53; exposure=2.325; rate=22.7957</title></circle>
+<circle cx="126.94" cy="1004.48" r="3" fill="#2457a6"><title>distance=1.25; observations=402; fills=57; exposure=2.01; rate=28.3582</title></circle>
+<circle cx="129.02" cy="1012.40" r="3" fill="#2457a6"><title>distance=1.3; observations=317; fills=31; exposure=1.585; rate=19.5584</title></circle>
+<circle cx="131.10" cy="1003.33" r="3" fill="#2457a6"><title>distance=1.35; observations=324; fills=48; exposure=1.62; rate=29.6296</title></circle>
+<circle cx="133.18" cy="1009.05" r="3" fill="#2457a6"><title>distance=1.4; observations=232; fills=27; exposure=1.16; rate=23.2759</title></circle>
+<circle cx="135.25" cy="1011.61" r="3" fill="#2457a6"><title>distance=1.45; observations=186; fills=19; exposure=0.93; rate=20.4301</title></circle>
+<circle cx="137.33" cy="1008.88" r="3" fill="#2457a6"><title>distance=1.5; observations=179; fills=21; exposure=0.895; rate=23.4637</title></circle>
+<circle cx="139.41" cy="1006.67" r="3" fill="#2457a6"><title>distance=1.55; observations=162; fills=21; exposure=0.81; rate=25.9259</title></circle>
+<circle cx="141.49" cy="1006.32" r="3" fill="#2457a6"><title>distance=1.6; observations=152; fills=20; exposure=0.76; rate=26.3158</title></circle>
+<circle cx="143.57" cy="997.27" r="3" fill="#2457a6"><title>distance=1.65; observations=154; fills=28; exposure=0.77; rate=36.3636</title></circle>
+<circle cx="145.64" cy="1000.00" r="3" fill="#2457a6"><title>distance=1.7; observations=132; fills=22; exposure=0.66; rate=33.3333</title></circle>
+<circle cx="147.72" cy="1018.22" r="3" fill="#2457a6"><title>distance=1.75; observations=107; fills=7; exposure=0.535; rate=13.0841</title></circle>
+<circle cx="149.80" cy="1015.45" r="3" fill="#2457a6"><title>distance=1.8; observations=99; fills=8; exposure=0.495; rate=16.1616</title></circle>
+<circle cx="151.88" cy="1008.40" r="3" fill="#2457a6"><title>distance=1.85; observations=100; fills=12; exposure=0.5; rate=24</title></circle>
+<circle cx="153.95" cy="1007.50" r="3" fill="#2457a6"><title>distance=1.9; observations=88; fills=11; exposure=0.44; rate=25</title></circle>
+<circle cx="156.03" cy="1006.86" r="3" fill="#2457a6"><title>distance=1.95; observations=70; fills=9; exposure=0.35; rate=25.7143</title></circle>
+<circle cx="158.11" cy="1001.20" r="3" fill="#2457a6"><title>distance=2; observations=50; fills=8; exposure=0.25; rate=32</title></circle>
+<circle cx="160.19" cy="1008.40" r="3" fill="#2457a6"><title>distance=2.05; observations=75; fills=9; exposure=0.375; rate=24</title></circle>
+<circle cx="162.27" cy="1017.67" r="3" fill="#2457a6"><title>distance=2.1; observations=73; fills=5; exposure=0.365; rate=13.6986</title></circle>
+<circle cx="164.34" cy="1004.29" r="3" fill="#2457a6"><title>distance=2.15; observations=63; fills=9; exposure=0.315; rate=28.5714</title></circle>
+<circle cx="166.42" cy="1012.00" r="3" fill="#2457a6"><title>distance=2.2; observations=40; fills=4; exposure=0.2; rate=20</title></circle>
+<circle cx="168.50" cy="1020.77" r="3" fill="#2457a6"><title>distance=2.25; observations=39; fills=2; exposure=0.195; rate=10.2564</title></circle>
+<circle cx="170.58" cy="1020.00" r="3" fill="#2457a6"><title>distance=2.3; observations=54; fills=3; exposure=0.27; rate=11.1111</title></circle>
+<circle cx="172.65" cy="1002.73" r="3" fill="#2457a6"><title>distance=2.35; observations=33; fills=5; exposure=0.165; rate=30.303</title></circle>
+<circle cx="174.73" cy="1006.92" r="3" fill="#2457a6"><title>distance=2.4; observations=39; fills=5; exposure=0.195; rate=25.641</title></circle>
+<circle cx="176.81" cy="1001.58" r="3" fill="#2457a6"><title>distance=2.45; observations=38; fills=6; exposure=0.19; rate=31.5789</title></circle>
+<circle cx="178.89" cy="1026.00" r="3" fill="#2457a6"><title>distance=2.5; observations=45; fills=1; exposure=0.225; rate=4.44444</title></circle>
+<circle cx="180.97" cy="1013.12" r="3" fill="#2457a6"><title>distance=2.55; observations=32; fills=3; exposure=0.16; rate=18.75</title></circle>
+<circle cx="183.04" cy="1010.71" r="3" fill="#2457a6"><title>distance=2.6; observations=28; fills=3; exposure=0.14; rate=21.4286</title></circle>
+<circle cx="185.12" cy="1014.12" r="3" fill="#2457a6"><title>distance=2.65; observations=34; fills=3; exposure=0.17; rate=17.6471</title></circle>
+<circle cx="187.20" cy="1010.71" r="3" fill="#2457a6"><title>distance=2.7; observations=28; fills=3; exposure=0.14; rate=21.4286</title></circle>
+<circle cx="189.28" cy="975.22" r="3" fill="#2457a6"><title>distance=2.75; observations=23; fills=7; exposure=0.115; rate=60.8696</title></circle>
+<circle cx="191.35" cy="1001.88" r="3" fill="#2457a6"><title>distance=2.8; observations=32; fills=5; exposure=0.16; rate=31.25</title></circle>
+<circle cx="193.43" cy="1023.79" r="3" fill="#2457a6"><title>distance=2.85; observations=29; fills=1; exposure=0.145; rate=6.89655</title></circle>
+<circle cx="195.51" cy="1017.59" r="3" fill="#2457a6"><title>distance=2.9; observations=29; fills=2; exposure=0.145; rate=13.7931</title></circle>
+<circle cx="197.59" cy="1002.31" r="3" fill="#2457a6"><title>distance=2.95; observations=13; fills=2; exposure=0.065; rate=30.7692</title></circle>
+<circle cx="199.66" cy="1021.43" r="3" fill="#2457a6"><title>distance=3; observations=21; fills=1; exposure=0.105; rate=9.52381</title></circle>
+<circle cx="201.74" cy="1000.00" r="3" fill="#2457a6"><title>distance=3.05; observations=12; fills=2; exposure=0.06; rate=33.3333</title></circle>
+<circle cx="203.82" cy="1030.00" r="3" fill="#2457a6"><title>distance=3.1; observations=10; fills=0; exposure=0.05; rate=0</title></circle>
+<circle cx="205.90" cy="1030.00" r="3" fill="#2457a6"><title>distance=3.15; observations=10; fills=0; exposure=0.05; rate=0</title></circle>
+<circle cx="207.98" cy="958.00" r="3" fill="#2457a6"><title>distance=3.2; observations=10; fills=4; exposure=0.05; rate=80</title></circle>
+<circle cx="210.05" cy="1013.64" r="3" fill="#2457a6"><title>distance=3.25; observations=11; fills=1; exposure=0.055; rate=18.1818</title></circle>
+<circle cx="212.13" cy="980.91" r="3" fill="#2457a6"><title>distance=3.3; observations=11; fills=3; exposure=0.055; rate=54.5455</title></circle>
+<circle cx="214.21" cy="1000.00" r="3" fill="#2457a6"><title>distance=3.35; observations=18; fills=3; exposure=0.09; rate=33.3333</title></circle>
+<circle cx="216.29" cy="982.00" r="3" fill="#2457a6"><title>distance=3.4; observations=15; fills=4; exposure=0.075; rate=53.3333</title></circle>
+<circle cx="218.36" cy="1030.00" r="3" fill="#2457a6"><title>distance=3.45; observations=11; fills=0; exposure=0.055; rate=0</title></circle>
+<circle cx="220.44" cy="1030.00" r="3" fill="#2457a6"><title>distance=3.5; observations=10; fills=0; exposure=0.05; rate=0</title></circle>
+<circle cx="222.52" cy="1030.00" r="3" fill="#2457a6"><title>distance=3.55; observations=5; fills=0; exposure=0.025; rate=0</title></circle>
+<circle cx="224.60" cy="1030.00" r="3" fill="#2457a6"><title>distance=3.6; observations=6; fills=0; exposure=0.03; rate=0</title></circle>
+<circle cx="226.68" cy="1030.00" r="3" fill="#2457a6"><title>distance=3.65; observations=6; fills=0; exposure=0.03; rate=0</title></circle>
+<circle cx="228.75" cy="1012.00" r="3" fill="#2457a6"><title>distance=3.7; observations=10; fills=1; exposure=0.05; rate=20</title></circle>
+<circle cx="230.83" cy="990.00" r="3" fill="#2457a6"><title>distance=3.75; observations=9; fills=2; exposure=0.045; rate=44.4444</title></circle>
+<circle cx="232.91" cy="1018.75" r="3" fill="#2457a6"><title>distance=3.8; observations=16; fills=1; exposure=0.08; rate=12.5</title></circle>
+<circle cx="234.99" cy="1004.29" r="3" fill="#2457a6"><title>distance=3.85; observations=7; fills=1; exposure=0.035; rate=28.5714</title></circle>
+<circle cx="237.06" cy="988.46" r="3" fill="#2457a6"><title>distance=3.9; observations=13; fills=3; exposure=0.065; rate=46.1538</title></circle>
+<circle cx="239.14" cy="1030.00" r="3" fill="#2457a6"><title>distance=3.95; observations=9; fills=0; exposure=0.045; rate=0</title></circle>
+<circle cx="241.22" cy="1016.15" r="3" fill="#2457a6"><title>distance=4; observations=13; fills=1; exposure=0.065; rate=15.3846</title></circle>
+<circle cx="243.30" cy="985.00" r="3" fill="#2457a6"><title>distance=4.05; observations=8; fills=2; exposure=0.04; rate=50</title></circle>
+<circle cx="245.38" cy="1017.14" r="3" fill="#2457a6"><title>distance=4.1; observations=14; fills=1; exposure=0.07; rate=14.2857</title></circle>
+<circle cx="247.45" cy="940.00" r="3" fill="#2457a6"><title>distance=4.15; observations=8; fills=4; exposure=0.04; rate=100</title></circle>
+<circle cx="249.53" cy="1030.00" r="3" fill="#2457a6"><title>distance=4.2; observations=5; fills=0; exposure=0.025; rate=0</title></circle>
+<circle cx="251.61" cy="970.00" r="3" fill="#2457a6"><title>distance=4.25; observations=6; fills=2; exposure=0.03; rate=66.6667</title></circle>
+<circle cx="253.69" cy="1004.29" r="3" fill="#2457a6"><title>distance=4.3; observations=7; fills=1; exposure=0.035; rate=28.5714</title></circle>
+<circle cx="255.76" cy="1030.00" r="3" fill="#2457a6"><title>distance=4.35; observations=4; fills=0; exposure=0.02; rate=0</title></circle>
+<circle cx="257.84" cy="997.27" r="3" fill="#2457a6"><title>distance=4.4; observations=11; fills=2; exposure=0.055; rate=36.3636</title></circle>
+<circle cx="259.92" cy="1030.00" r="3" fill="#2457a6"><title>distance=4.45; observations=6; fills=0; exposure=0.03; rate=0</title></circle>
+<circle cx="262.00" cy="1030.00" r="3" fill="#2457a6"><title>distance=4.5; observations=7; fills=0; exposure=0.035; rate=0</title></circle>
+<circle cx="264.08" cy="1007.50" r="3" fill="#2457a6"><title>distance=4.55; observations=8; fills=1; exposure=0.04; rate=25</title></circle>
+<circle cx="266.15" cy="1030.00" r="3" fill="#2457a6"><title>distance=4.6; observations=7; fills=0; exposure=0.035; rate=0</title></circle>
+<circle cx="268.23" cy="994.00" r="3" fill="#2457a6"><title>distance=4.65; observations=10; fills=2; exposure=0.05; rate=40</title></circle>
+<circle cx="270.31" cy="1012.00" r="3" fill="#2457a6"><title>distance=4.7; observations=10; fills=1; exposure=0.05; rate=20</title></circle>
+<circle cx="272.39" cy="992.11" r="3" fill="#2457a6"><title>distance=4.75; observations=19; fills=4; exposure=0.095; rate=42.1053</title></circle>
+<circle cx="274.46" cy="997.27" r="3" fill="#2457a6"><title>distance=4.8; observations=11; fills=2; exposure=0.055; rate=36.3636</title></circle>
+<circle cx="276.54" cy="994.00" r="3" fill="#2457a6"><title>distance=4.85; observations=5; fills=1; exposure=0.025; rate=40</title></circle>
+<circle cx="278.62" cy="1030.00" r="3" fill="#2457a6"><title>distance=4.9; observations=2; fills=0; exposure=0.01; rate=0</title></circle>
+<circle cx="280.70" cy="1030.00" r="3" fill="#2457a6"><title>distance=4.95; observations=3; fills=0; exposure=0.015; rate=0</title></circle>
+<circle cx="282.77" cy="1030.00" r="3" fill="#2457a6"><title>distance=5; observations=3; fills=0; exposure=0.015; rate=0</title></circle>
+<circle cx="284.85" cy="1030.00" r="3" fill="#2457a6"><title>distance=5.05; observations=5; fills=0; exposure=0.025; rate=0</title></circle>
+<circle cx="286.93" cy="978.57" r="3" fill="#2457a6"><title>distance=5.1; observations=7; fills=2; exposure=0.035; rate=57.1429</title></circle>
+<circle cx="289.01" cy="1030.00" r="3" fill="#2457a6"><title>distance=5.15; observations=6; fills=0; exposure=0.03; rate=0</title></circle>
+<circle cx="291.09" cy="974.62" r="3" fill="#2457a6"><title>distance=5.2; observations=13; fills=4; exposure=0.065; rate=61.5385</title></circle>
+<circle cx="293.16" cy="1030.00" r="3" fill="#2457a6"><title>distance=5.25; observations=5; fills=0; exposure=0.025; rate=0</title></circle>
+<circle cx="295.24" cy="1030.00" r="3" fill="#2457a6"><title>distance=5.3; observations=5; fills=0; exposure=0.025; rate=0</title></circle>
+<circle cx="297.32" cy="1030.00" r="3" fill="#2457a6"><title>distance=5.35; observations=4; fills=0; exposure=0.02; rate=0</title></circle>
+<circle cx="299.40" cy="1030.00" r="3" fill="#2457a6"><title>distance=5.4; observations=5; fills=0; exposure=0.025; rate=0</title></circle>
+<circle cx="301.47" cy="1030.00" r="3" fill="#2457a6"><title>distance=5.45; observations=3; fills=0; exposure=0.015; rate=0</title></circle>
+<circle cx="303.55" cy="1030.00" r="3" fill="#2457a6"><title>distance=5.5; observations=3; fills=0; exposure=0.015; rate=0</title></circle>
+<circle cx="305.63" cy="1030.00" r="3" fill="#2457a6"><title>distance=5.55; observations=4; fills=0; exposure=0.02; rate=0</title></circle>
+<circle cx="309.79" cy="1030.00" r="3" fill="#2457a6"><title>distance=5.65; observations=3; fills=0; exposure=0.015; rate=0</title></circle>
+<circle cx="311.86" cy="970.00" r="3" fill="#2457a6"><title>distance=5.7; observations=3; fills=1; exposure=0.015; rate=66.6667</title></circle>
+<circle cx="313.94" cy="1030.00" r="3" fill="#2457a6"><title>distance=5.75; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="316.02" cy="1030.00" r="3" fill="#2457a6"><title>distance=5.8; observations=2; fills=0; exposure=0.01; rate=0</title></circle>
+<circle cx="318.10" cy="1030.00" r="3" fill="#2457a6"><title>distance=5.85; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="320.17" cy="1030.00" r="3" fill="#2457a6"><title>distance=5.9; observations=2; fills=0; exposure=0.01; rate=0</title></circle>
+<circle cx="322.25" cy="850.00" r="3" fill="#2457a6"><title>distance=5.95; observations=1; fills=1; exposure=0.005; rate=200</title></circle>
+<circle cx="324.33" cy="1030.00" r="3" fill="#2457a6"><title>distance=6; observations=2; fills=0; exposure=0.01; rate=0</title></circle>
+<circle cx="326.41" cy="1030.00" r="3" fill="#2457a6"><title>distance=6.05; observations=5; fills=0; exposure=0.025; rate=0</title></circle>
+<circle cx="328.49" cy="1030.00" r="3" fill="#2457a6"><title>distance=6.1; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="330.56" cy="1030.00" r="3" fill="#2457a6"><title>distance=6.15; observations=2; fills=0; exposure=0.01; rate=0</title></circle>
+<circle cx="332.64" cy="850.00" r="3" fill="#2457a6"><title>distance=6.2; observations=1; fills=1; exposure=0.005; rate=200</title></circle>
+<circle cx="334.72" cy="940.00" r="3" fill="#2457a6"><title>distance=6.25; observations=2; fills=1; exposure=0.01; rate=100</title></circle>
+<circle cx="336.80" cy="940.00" r="3" fill="#2457a6"><title>distance=6.3; observations=2; fills=1; exposure=0.01; rate=100</title></circle>
+<circle cx="338.87" cy="1030.00" r="3" fill="#2457a6"><title>distance=6.35; observations=2; fills=0; exposure=0.01; rate=0</title></circle>
+<circle cx="340.95" cy="1030.00" r="3" fill="#2457a6"><title>distance=6.4; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="343.03" cy="1030.00" r="3" fill="#2457a6"><title>distance=6.45; observations=2; fills=0; exposure=0.01; rate=0</title></circle>
+<circle cx="345.11" cy="940.00" r="3" fill="#2457a6"><title>distance=6.5; observations=2; fills=1; exposure=0.01; rate=100</title></circle>
+<circle cx="347.18" cy="1030.00" r="3" fill="#2457a6"><title>distance=6.55; observations=3; fills=0; exposure=0.015; rate=0</title></circle>
+<circle cx="349.26" cy="970.00" r="3" fill="#2457a6"><title>distance=6.6; observations=3; fills=1; exposure=0.015; rate=66.6667</title></circle>
+<circle cx="351.34" cy="970.00" r="3" fill="#2457a6"><title>distance=6.65; observations=6; fills=2; exposure=0.03; rate=66.6667</title></circle>
+<circle cx="353.42" cy="1030.00" r="3" fill="#2457a6"><title>distance=6.7; observations=4; fills=0; exposure=0.02; rate=0</title></circle>
+<circle cx="355.50" cy="1030.00" r="3" fill="#2457a6"><title>distance=6.75; observations=2; fills=0; exposure=0.01; rate=0</title></circle>
+<circle cx="357.57" cy="1030.00" r="3" fill="#2457a6"><title>distance=6.8; observations=4; fills=0; exposure=0.02; rate=0</title></circle>
+<circle cx="359.65" cy="1030.00" r="3" fill="#2457a6"><title>distance=6.85; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="361.73" cy="1030.00" r="3" fill="#2457a6"><title>distance=6.9; observations=2; fills=0; exposure=0.01; rate=0</title></circle>
+<circle cx="372.12" cy="1030.00" r="3" fill="#2457a6"><title>distance=7.15; observations=2; fills=0; exposure=0.01; rate=0</title></circle>
+<circle cx="374.20" cy="1030.00" r="3" fill="#2457a6"><title>distance=7.2; observations=3; fills=0; exposure=0.015; rate=0</title></circle>
+<circle cx="376.27" cy="1030.00" r="3" fill="#2457a6"><title>distance=7.25; observations=4; fills=0; exposure=0.02; rate=0</title></circle>
+<circle cx="378.35" cy="1030.00" r="3" fill="#2457a6"><title>distance=7.3; observations=2; fills=0; exposure=0.01; rate=0</title></circle>
+<circle cx="380.43" cy="1030.00" r="3" fill="#2457a6"><title>distance=7.35; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="382.51" cy="1030.00" r="3" fill="#2457a6"><title>distance=7.4; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="386.66" cy="850.00" r="3" fill="#2457a6"><title>distance=7.5; observations=1; fills=1; exposure=0.005; rate=200</title></circle>
+<circle cx="397.05" cy="1030.00" r="3" fill="#2457a6"><title>distance=7.75; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="403.28" cy="1030.00" r="3" fill="#2457a6"><title>distance=7.9; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="417.83" cy="1030.00" r="3" fill="#2457a6"><title>distance=8.25; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="419.91" cy="1030.00" r="3" fill="#2457a6"><title>distance=8.3; observations=2; fills=0; exposure=0.01; rate=0</title></circle>
+<circle cx="421.98" cy="1030.00" r="3" fill="#2457a6"><title>distance=8.35; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="424.06" cy="1030.00" r="3" fill="#2457a6"><title>distance=8.4; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="440.68" cy="1030.00" r="3" fill="#2457a6"><title>distance=8.8; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="442.76" cy="1030.00" r="3" fill="#2457a6"><title>distance=8.85; observations=2; fills=0; exposure=0.01; rate=0</title></circle>
+<circle cx="444.84" cy="1030.00" r="3" fill="#2457a6"><title>distance=8.9; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="446.92" cy="1030.00" r="3" fill="#2457a6"><title>distance=8.95; observations=2; fills=0; exposure=0.01; rate=0</title></circle>
+<circle cx="448.99" cy="850.00" r="3" fill="#2457a6"><title>distance=9; observations=1; fills=1; exposure=0.005; rate=200</title></circle>
+<circle cx="451.07" cy="1030.00" r="3" fill="#2457a6"><title>distance=9.05; observations=2; fills=0; exposure=0.01; rate=0</title></circle>
+<circle cx="455.23" cy="1030.00" r="3" fill="#2457a6"><title>distance=9.15; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="457.31" cy="1030.00" r="3" fill="#2457a6"><title>distance=9.2; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="459.38" cy="1030.00" r="3" fill="#2457a6"><title>distance=9.25; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="461.46" cy="1030.00" r="3" fill="#2457a6"><title>distance=9.3; observations=2; fills=0; exposure=0.01; rate=0</title></circle>
+<circle cx="463.54" cy="1030.00" r="3" fill="#2457a6"><title>distance=9.35; observations=2; fills=0; exposure=0.01; rate=0</title></circle>
+<circle cx="465.62" cy="1030.00" r="3" fill="#2457a6"><title>distance=9.4; observations=2; fills=0; exposure=0.01; rate=0</title></circle>
+<circle cx="467.69" cy="1030.00" r="3" fill="#2457a6"><title>distance=9.45; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="469.77" cy="1030.00" r="3" fill="#2457a6"><title>distance=9.5; observations=2; fills=0; exposure=0.01; rate=0</title></circle>
+<circle cx="471.85" cy="1030.00" r="3" fill="#2457a6"><title>distance=9.55; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="476.01" cy="1030.00" r="3" fill="#2457a6"><title>distance=9.65; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="480.16" cy="1030.00" r="3" fill="#2457a6"><title>distance=9.75; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="482.24" cy="1030.00" r="3" fill="#2457a6"><title>distance=9.8; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="490.55" cy="850.00" r="3" fill="#2457a6"><title>distance=10; observations=1; fills=1; exposure=0.005; rate=200</title></circle>
+<circle cx="498.86" cy="1030.00" r="3" fill="#2457a6"><title>distance=10.2; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="500.94" cy="1030.00" r="3" fill="#2457a6"><title>distance=10.25; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="505.09" cy="1030.00" r="3" fill="#2457a6"><title>distance=10.35; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="507.17" cy="1030.00" r="3" fill="#2457a6"><title>distance=10.4; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="511.33" cy="1030.00" r="3" fill="#2457a6"><title>distance=10.5; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="527.95" cy="1030.00" r="3" fill="#2457a6"><title>distance=10.9; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="542.49" cy="1030.00" r="3" fill="#2457a6"><title>distance=11.25; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="544.57" cy="1030.00" r="3" fill="#2457a6"><title>distance=11.3; observations=2; fills=0; exposure=0.01; rate=0</title></circle>
+<circle cx="548.73" cy="1030.00" r="3" fill="#2457a6"><title>distance=11.4; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="550.80" cy="1030.00" r="3" fill="#2457a6"><title>distance=11.45; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="552.88" cy="1030.00" r="3" fill="#2457a6"><title>distance=11.5; observations=2; fills=0; exposure=0.01; rate=0</title></circle>
+<circle cx="573.66" cy="850.00" r="3" fill="#2457a6"><title>distance=12; observations=1; fills=1; exposure=0.005; rate=200</title></circle>
+<circle cx="598.59" cy="850.00" r="3" fill="#2457a6"><title>distance=12.6; observations=1; fills=1; exposure=0.005; rate=200</title></circle>
+<circle cx="625.60" cy="1030.00" r="3" fill="#2457a6"><title>distance=13.25; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="629.76" cy="1030.00" r="3" fill="#2457a6"><title>distance=13.35; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="652.61" cy="940.00" r="3" fill="#2457a6"><title>distance=13.9; observations=2; fills=1; exposure=0.01; rate=100</title></circle>
+<circle cx="654.69" cy="1030.00" r="3" fill="#2457a6"><title>distance=13.95; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="656.77" cy="940.00" r="3" fill="#2457a6"><title>distance=14; observations=2; fills=1; exposure=0.01; rate=100</title></circle>
+<circle cx="658.85" cy="1030.00" r="3" fill="#2457a6"><title>distance=14.05; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="660.92" cy="1030.00" r="3" fill="#2457a6"><title>distance=14.1; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="663.00" cy="1030.00" r="3" fill="#2457a6"><title>distance=14.15; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="667.16" cy="1030.00" r="3" fill="#2457a6"><title>distance=14.25; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="712.87" cy="1030.00" r="3" fill="#2457a6"><title>distance=15.35; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="717.02" cy="1030.00" r="3" fill="#2457a6"><title>distance=15.45; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="733.65" cy="1030.00" r="3" fill="#2457a6"><title>distance=15.85; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="752.35" cy="1030.00" r="3" fill="#2457a6"><title>distance=16.3; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="756.50" cy="1030.00" r="3" fill="#2457a6"><title>distance=16.4; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="837.53" cy="1030.00" r="3" fill="#2457a6"><title>distance=18.35; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="843.77" cy="1030.00" r="3" fill="#2457a6"><title>distance=18.5; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="850.00" cy="1030.00" r="3" fill="#2457a6"><title>distance=18.65; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<polyline points="75.00,1007.81 84.69,1008.08 94.38,1008.34 104.06,1008.60 113.75,1008.86 123.44,1009.11 133.12,1009.36 142.81,1009.61 152.50,1009.86 162.19,1010.10 171.88,1010.34 181.56,1010.58 191.25,1010.81 200.94,1011.04 210.62,1011.27 220.31,1011.50 230.00,1011.72 239.69,1011.94 249.38,1012.16 259.06,1012.37 268.75,1012.58 278.44,1012.79 288.12,1013.00 297.81,1013.20 307.50,1013.41 317.19,1013.61 326.88,1013.80 336.56,1014.00 346.25,1014.19 355.94,1014.38 365.62,1014.57 375.31,1014.76 385.00,1014.94 394.69,1015.12 404.38,1015.30 414.06,1015.48 423.75,1015.65 433.44,1015.82 443.12,1015.99 452.81,1016.16 462.50,1016.33 472.19,1016.49 481.88,1016.66 491.56,1016.82 501.25,1016.98 510.94,1017.13 520.62,1017.29 530.31,1017.44 540.00,1017.59 549.69,1017.74 559.38,1017.89 569.06,1018.03 578.75,1018.18 588.44,1018.32 598.12,1018.46 607.81,1018.60 617.50,1018.74 627.19,1018.87 636.88,1019.01 646.56,1019.14 656.25,1019.27 665.94,1019.40 675.62,1019.53 685.31,1019.65 695.00,1019.78 704.69,1019.90 714.38,1020.02 724.06,1020.14 733.75,1020.26 743.44,1020.38 753.12,1020.49 762.81,1020.61 772.50,1020.72 782.19,1020.83 791.88,1020.94 801.56,1021.05 811.25,1021.16 820.94,1021.27 830.63,1021.37 840.31,1021.48 850.00,1021.58" fill="none" stroke="#cc4b37" stroke-width="2"/>
+<text x="240" y="1052">Distance from midpoint (price units); hover points for bin counts</text>
+<text x="20" y="1090" class="title">thin_liquidity full book (gamma=0.1, 40000 quote observations); 95% fill-decay interval includes zero; decay is not identified</text>
+<line x1="75" y1="1290" x2="850" y2="1290" class="axis"/>
+<line x1="75" y1="1110" x2="75" y2="1290" class="axis"/>
+<line x1="75" y1="1290.0" x2="850" y2="1290.0" class="grid"/>
+<text x="28" y="1294.0">0.0</text>
+<line x1="75" y1="1245.0" x2="850" y2="1245.0" class="grid"/>
+<text x="28" y="1249.0">50.0</text>
+<line x1="75" y1="1200.0" x2="850" y2="1200.0" class="grid"/>
+<text x="28" y="1204.0">100.0</text>
+<line x1="75" y1="1155.0" x2="850" y2="1155.0" class="grid"/>
+<text x="28" y="1159.0">150.0</text>
+<line x1="75" y1="1110.0" x2="850" y2="1110.0" class="grid"/>
+<text x="28" y="1114.0">200.0</text>
+<circle cx="75.00" cy="1261.98" r="3" fill="#2457a6"><title>distance=0; observations=758; fills=118; exposure=3.79; rate=31.1346</title></circle>
+<circle cx="80.87" cy="1256.17" r="3" fill="#2457a6"><title>distance=0.05; observations=133; fills=25; exposure=0.665; rate=37.594</title></circle>
+<circle cx="86.74" cy="1257.97" r="3" fill="#2457a6"><title>distance=0.1; observations=236; fills=42; exposure=1.18; rate=35.5932</title></circle>
+<circle cx="92.61" cy="1266.64" r="3" fill="#2457a6"><title>distance=0.15; observations=131; fills=17; exposure=0.655; rate=25.9542</title></circle>
+<circle cx="98.48" cy="1251.77" r="3" fill="#2457a6"><title>distance=0.2; observations=113; fills=24; exposure=0.565; rate=42.4779</title></circle>
+<circle cx="104.36" cy="1272.31" r="3" fill="#2457a6"><title>distance=0.25; observations=173; fills=17; exposure=0.865; rate=19.6532</title></circle>
+<circle cx="110.23" cy="1262.90" r="3" fill="#2457a6"><title>distance=0.3; observations=186; fills=28; exposure=0.93; rate=30.1075</title></circle>
+<circle cx="116.10" cy="1261.06" r="3" fill="#2457a6"><title>distance=0.35; observations=255; fills=41; exposure=1.275; rate=32.1569</title></circle>
+<circle cx="121.97" cy="1260.38" r="3" fill="#2457a6"><title>distance=0.4; observations=316; fills=52; exposure=1.58; rate=32.9114</title></circle>
+<circle cx="127.84" cy="1263.05" r="3" fill="#2457a6"><title>distance=0.45; observations=394; fills=59; exposure=1.97; rate=29.9492</title></circle>
+<circle cx="133.71" cy="1265.28" r="3" fill="#2457a6"><title>distance=0.5; observations=415; fills=57; exposure=2.075; rate=27.4699</title></circle>
+<circle cx="139.58" cy="1264.07" r="3" fill="#2457a6"><title>distance=0.55; observations=583; fills=84; exposure=2.915; rate=28.8165</title></circle>
+<circle cx="145.45" cy="1262.87" r="3" fill="#2457a6"><title>distance=0.6; observations=1254; fills=189; exposure=6.27; rate=30.1435</title></circle>
+<circle cx="151.33" cy="1262.31" r="3" fill="#2457a6"><title>distance=0.65; observations=29783; fills=4581; exposure=148.915; rate=30.7625</title></circle>
+<circle cx="157.20" cy="1261.92" r="3" fill="#2457a6"><title>distance=0.7; observations=1154; fills=180; exposure=5.77; rate=31.1958</title></circle>
+<circle cx="163.07" cy="1262.65" r="3" fill="#2457a6"><title>distance=0.75; observations=566; fills=86; exposure=2.83; rate=30.3887</title></circle>
+<circle cx="168.94" cy="1258.93" r="3" fill="#2457a6"><title>distance=0.8; observations=365; fills=63; exposure=1.825; rate=34.5205</title></circle>
+<circle cx="174.81" cy="1282.36" r="3" fill="#2457a6"><title>distance=0.85; observations=1248; fills=53; exposure=6.24; rate=8.49359</title></circle>
+<circle cx="180.68" cy="1267.41" r="3" fill="#2457a6"><title>distance=0.9; observations=263; fills=33; exposure=1.315; rate=25.0951</title></circle>
+<circle cx="186.55" cy="1265.09" r="3" fill="#2457a6"><title>distance=0.95; observations=159; fills=22; exposure=0.795; rate=27.673</title></circle>
+<circle cx="192.42" cy="1262.61" r="3" fill="#2457a6"><title>distance=1; observations=92; fills=14; exposure=0.46; rate=30.4348</title></circle>
+<circle cx="198.30" cy="1273.82" r="3" fill="#2457a6"><title>distance=1.05; observations=89; fills=8; exposure=0.445; rate=17.9775</title></circle>
+<circle cx="204.17" cy="1254.29" r="3" fill="#2457a6"><title>distance=1.1; observations=126; fills=25; exposure=0.63; rate=39.6825</title></circle>
+<circle cx="210.04" cy="1264.29" r="3" fill="#2457a6"><title>distance=1.15; observations=77; fills=11; exposure=0.385; rate=28.5714</title></circle>
+<circle cx="215.91" cy="1271.30" r="3" fill="#2457a6"><title>distance=1.2; observations=77; fills=8; exposure=0.385; rate=20.7792</title></circle>
+<circle cx="221.78" cy="1273.45" r="3" fill="#2457a6"><title>distance=1.25; observations=87; fills=8; exposure=0.435; rate=18.3908</title></circle>
+<circle cx="227.65" cy="1254.59" r="3" fill="#2457a6"><title>distance=1.3; observations=61; fills=12; exposure=0.305; rate=39.3443</title></circle>
+<circle cx="233.52" cy="1270.85" r="3" fill="#2457a6"><title>distance=1.35; observations=47; fills=5; exposure=0.235; rate=21.2766</title></circle>
+<circle cx="239.39" cy="1271.69" r="3" fill="#2457a6"><title>distance=1.4; observations=59; fills=6; exposure=0.295; rate=20.339</title></circle>
+<circle cx="245.27" cy="1251.70" r="3" fill="#2457a6"><title>distance=1.45; observations=47; fills=10; exposure=0.235; rate=42.5532</title></circle>
+<circle cx="251.14" cy="1269.23" r="3" fill="#2457a6"><title>distance=1.5; observations=26; fills=3; exposure=0.13; rate=23.0769</title></circle>
+<circle cx="257.01" cy="1284.19" r="3" fill="#2457a6"><title>distance=1.55; observations=31; fills=1; exposure=0.155; rate=6.45161</title></circle>
+<circle cx="262.88" cy="1279.41" r="3" fill="#2457a6"><title>distance=1.6; observations=34; fills=2; exposure=0.17; rate=11.7647</title></circle>
+<circle cx="268.75" cy="1255.71" r="3" fill="#2457a6"><title>distance=1.65; observations=21; fills=4; exposure=0.105; rate=38.0952</title></circle>
+<circle cx="274.62" cy="1270.54" r="3" fill="#2457a6"><title>distance=1.7; observations=37; fills=4; exposure=0.185; rate=21.6216</title></circle>
+<circle cx="280.49" cy="1273.26" r="3" fill="#2457a6"><title>distance=1.75; observations=43; fills=4; exposure=0.215; rate=18.6047</title></circle>
+<circle cx="286.36" cy="1255.38" r="3" fill="#2457a6"><title>distance=1.8; observations=26; fills=5; exposure=0.13; rate=38.4615</title></circle>
+<circle cx="292.23" cy="1273.64" r="3" fill="#2457a6"><title>distance=1.85; observations=33; fills=3; exposure=0.165; rate=18.1818</title></circle>
+<circle cx="298.11" cy="1266.00" r="3" fill="#2457a6"><title>distance=1.9; observations=30; fills=4; exposure=0.15; rate=26.6667</title></circle>
+<circle cx="303.98" cy="1237.50" r="3" fill="#2457a6"><title>distance=1.95; observations=24; fills=7; exposure=0.12; rate=58.3333</title></circle>
+<circle cx="309.85" cy="1224.55" r="3" fill="#2457a6"><title>distance=2; observations=11; fills=4; exposure=0.055; rate=72.7273</title></circle>
+<circle cx="315.72" cy="1234.62" r="3" fill="#2457a6"><title>distance=2.05; observations=26; fills=8; exposure=0.13; rate=61.5385</title></circle>
+<circle cx="321.59" cy="1248.00" r="3" fill="#2457a6"><title>distance=2.1; observations=30; fills=7; exposure=0.15; rate=46.6667</title></circle>
+<circle cx="327.46" cy="1275.60" r="3" fill="#2457a6"><title>distance=2.15; observations=25; fills=2; exposure=0.125; rate=16</title></circle>
+<circle cx="333.33" cy="1277.59" r="3" fill="#2457a6"><title>distance=2.2; observations=29; fills=2; exposure=0.145; rate=13.7931</title></circle>
+<circle cx="339.20" cy="1268.82" r="3" fill="#2457a6"><title>distance=2.25; observations=17; fills=2; exposure=0.085; rate=23.5294</title></circle>
+<circle cx="345.08" cy="1270.00" r="3" fill="#2457a6"><title>distance=2.3; observations=18; fills=2; exposure=0.09; rate=22.2222</title></circle>
+<circle cx="350.95" cy="1290.00" r="3" fill="#2457a6"><title>distance=2.35; observations=12; fills=0; exposure=0.06; rate=0</title></circle>
+<circle cx="356.82" cy="1266.00" r="3" fill="#2457a6"><title>distance=2.4; observations=15; fills=2; exposure=0.075; rate=26.6667</title></circle>
+<circle cx="362.69" cy="1264.29" r="3" fill="#2457a6"><title>distance=2.45; observations=14; fills=2; exposure=0.07; rate=28.5714</title></circle>
+<circle cx="368.56" cy="1250.00" r="3" fill="#2457a6"><title>distance=2.5; observations=9; fills=2; exposure=0.045; rate=44.4444</title></circle>
+<circle cx="374.43" cy="1254.00" r="3" fill="#2457a6"><title>distance=2.55; observations=10; fills=2; exposure=0.05; rate=40</title></circle>
+<circle cx="380.30" cy="1267.50" r="3" fill="#2457a6"><title>distance=2.6; observations=24; fills=3; exposure=0.12; rate=25</title></circle>
+<circle cx="386.17" cy="1260.00" r="3" fill="#2457a6"><title>distance=2.65; observations=6; fills=1; exposure=0.03; rate=33.3333</title></circle>
+<circle cx="392.05" cy="1290.00" r="3" fill="#2457a6"><title>distance=2.7; observations=4; fills=0; exposure=0.02; rate=0</title></circle>
+<circle cx="397.92" cy="1290.00" r="3" fill="#2457a6"><title>distance=2.75; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="403.79" cy="1264.29" r="3" fill="#2457a6"><title>distance=2.8; observations=7; fills=1; exposure=0.035; rate=28.5714</title></circle>
+<circle cx="409.66" cy="1290.00" r="3" fill="#2457a6"><title>distance=2.85; observations=2; fills=0; exposure=0.01; rate=0</title></circle>
+<circle cx="415.53" cy="1290.00" r="3" fill="#2457a6"><title>distance=2.9; observations=9; fills=0; exposure=0.045; rate=0</title></circle>
+<circle cx="421.40" cy="1280.53" r="3" fill="#2457a6"><title>distance=2.95; observations=19; fills=1; exposure=0.095; rate=10.5263</title></circle>
+<circle cx="427.27" cy="1200.00" r="3" fill="#2457a6"><title>distance=3; observations=2; fills=1; exposure=0.01; rate=100</title></circle>
+<circle cx="433.14" cy="1264.29" r="3" fill="#2457a6"><title>distance=3.05; observations=7; fills=1; exposure=0.035; rate=28.5714</title></circle>
+<circle cx="439.02" cy="1290.00" r="3" fill="#2457a6"><title>distance=3.1; observations=10; fills=0; exposure=0.05; rate=0</title></circle>
+<circle cx="444.89" cy="1290.00" r="3" fill="#2457a6"><title>distance=3.15; observations=2; fills=0; exposure=0.01; rate=0</title></circle>
+<circle cx="450.76" cy="1200.00" r="3" fill="#2457a6"><title>distance=3.2; observations=2; fills=1; exposure=0.01; rate=100</title></circle>
+<circle cx="456.63" cy="1200.00" r="3" fill="#2457a6"><title>distance=3.25; observations=2; fills=1; exposure=0.01; rate=100</title></circle>
+<circle cx="462.50" cy="1290.00" r="3" fill="#2457a6"><title>distance=3.3; observations=4; fills=0; exposure=0.02; rate=0</title></circle>
+<circle cx="468.37" cy="1254.00" r="3" fill="#2457a6"><title>distance=3.35; observations=10; fills=2; exposure=0.05; rate=40</title></circle>
+<circle cx="474.24" cy="1250.00" r="3" fill="#2457a6"><title>distance=3.4; observations=9; fills=2; exposure=0.045; rate=44.4444</title></circle>
+<circle cx="480.11" cy="1254.00" r="3" fill="#2457a6"><title>distance=3.45; observations=5; fills=1; exposure=0.025; rate=40</title></circle>
+<circle cx="485.98" cy="1290.00" r="3" fill="#2457a6"><title>distance=3.5; observations=3; fills=0; exposure=0.015; rate=0</title></circle>
+<circle cx="491.86" cy="1290.00" r="3" fill="#2457a6"><title>distance=3.55; observations=3; fills=0; exposure=0.015; rate=0</title></circle>
+<circle cx="497.73" cy="1270.00" r="3" fill="#2457a6"><title>distance=3.6; observations=9; fills=1; exposure=0.045; rate=22.2222</title></circle>
+<circle cx="503.60" cy="1290.00" r="3" fill="#2457a6"><title>distance=3.65; observations=5; fills=0; exposure=0.025; rate=0</title></circle>
+<circle cx="509.47" cy="1290.00" r="3" fill="#2457a6"><title>distance=3.7; observations=3; fills=0; exposure=0.015; rate=0</title></circle>
+<circle cx="515.34" cy="1290.00" r="3" fill="#2457a6"><title>distance=3.75; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="521.21" cy="1290.00" r="3" fill="#2457a6"><title>distance=3.8; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="527.08" cy="1200.00" r="3" fill="#2457a6"><title>distance=3.85; observations=2; fills=1; exposure=0.01; rate=100</title></circle>
+<circle cx="532.95" cy="1290.00" r="3" fill="#2457a6"><title>distance=3.9; observations=3; fills=0; exposure=0.015; rate=0</title></circle>
+<circle cx="538.83" cy="1218.00" r="3" fill="#2457a6"><title>distance=3.95; observations=5; fills=2; exposure=0.025; rate=80</title></circle>
+<circle cx="544.70" cy="1290.00" r="3" fill="#2457a6"><title>distance=4; observations=2; fills=0; exposure=0.01; rate=0</title></circle>
+<circle cx="550.57" cy="1290.00" r="3" fill="#2457a6"><title>distance=4.05; observations=2; fills=0; exposure=0.01; rate=0</title></circle>
+<circle cx="562.31" cy="1290.00" r="3" fill="#2457a6"><title>distance=4.15; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="574.05" cy="1290.00" r="3" fill="#2457a6"><title>distance=4.25; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="579.92" cy="1290.00" r="3" fill="#2457a6"><title>distance=4.3; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="585.80" cy="1290.00" r="3" fill="#2457a6"><title>distance=4.35; observations=2; fills=0; exposure=0.01; rate=0</title></circle>
+<circle cx="591.67" cy="1247.14" r="3" fill="#2457a6"><title>distance=4.4; observations=21; fills=5; exposure=0.105; rate=47.619</title></circle>
+<circle cx="603.41" cy="1200.00" r="3" fill="#2457a6"><title>distance=4.5; observations=2; fills=1; exposure=0.01; rate=100</title></circle>
+<circle cx="626.89" cy="1290.00" r="3" fill="#2457a6"><title>distance=4.7; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="644.51" cy="1110.00" r="3" fill="#2457a6"><title>distance=4.85; observations=1; fills=1; exposure=0.005; rate=200</title></circle>
+<circle cx="656.25" cy="1110.00" r="3" fill="#2457a6"><title>distance=4.95; observations=1; fills=1; exposure=0.005; rate=200</title></circle>
+<circle cx="662.12" cy="1200.00" r="3" fill="#2457a6"><title>distance=5; observations=2; fills=1; exposure=0.01; rate=100</title></circle>
+<circle cx="667.99" cy="1290.00" r="3" fill="#2457a6"><title>distance=5.05; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="673.86" cy="1110.00" r="3" fill="#2457a6"><title>distance=5.1; observations=1; fills=1; exposure=0.005; rate=200</title></circle>
+<circle cx="679.73" cy="1290.00" r="3" fill="#2457a6"><title>distance=5.15; observations=2; fills=0; exposure=0.01; rate=0</title></circle>
+<circle cx="691.48" cy="1230.00" r="3" fill="#2457a6"><title>distance=5.25; observations=3; fills=1; exposure=0.015; rate=66.6667</title></circle>
+<circle cx="697.35" cy="1290.00" r="3" fill="#2457a6"><title>distance=5.3; observations=2; fills=0; exposure=0.01; rate=0</title></circle>
+<circle cx="703.22" cy="1290.00" r="3" fill="#2457a6"><title>distance=5.35; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="709.09" cy="1230.00" r="3" fill="#2457a6"><title>distance=5.4; observations=3; fills=1; exposure=0.015; rate=66.6667</title></circle>
+<circle cx="714.96" cy="1290.00" r="3" fill="#2457a6"><title>distance=5.45; observations=2; fills=0; exposure=0.01; rate=0</title></circle>
+<circle cx="720.83" cy="1290.00" r="3" fill="#2457a6"><title>distance=5.5; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="750.19" cy="1290.00" r="3" fill="#2457a6"><title>distance=5.75; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="761.93" cy="1290.00" r="3" fill="#2457a6"><title>distance=5.85; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="767.80" cy="1230.00" r="3" fill="#2457a6"><title>distance=5.9; observations=3; fills=1; exposure=0.015; rate=66.6667</title></circle>
+<circle cx="779.55" cy="1290.00" r="3" fill="#2457a6"><title>distance=6; observations=2; fills=0; exposure=0.01; rate=0</title></circle>
+<circle cx="785.42" cy="1290.00" r="3" fill="#2457a6"><title>distance=6.05; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="791.29" cy="1290.00" r="3" fill="#2457a6"><title>distance=6.1; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="797.16" cy="1110.00" r="3" fill="#2457a6"><title>distance=6.15; observations=2; fills=2; exposure=0.01; rate=200</title></circle>
+<circle cx="803.03" cy="1290.00" r="3" fill="#2457a6"><title>distance=6.2; observations=2; fills=0; exposure=0.01; rate=0</title></circle>
+<circle cx="808.90" cy="1110.00" r="3" fill="#2457a6"><title>distance=6.25; observations=1; fills=1; exposure=0.005; rate=200</title></circle>
+<circle cx="832.39" cy="1290.00" r="3" fill="#2457a6"><title>distance=6.45; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="838.26" cy="1290.00" r="3" fill="#2457a6"><title>distance=6.5; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="844.13" cy="1290.00" r="3" fill="#2457a6"><title>distance=6.55; observations=2; fills=0; exposure=0.01; rate=0</title></circle>
+<circle cx="850.00" cy="1290.00" r="3" fill="#2457a6"><title>distance=6.6; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<text x="240" y="1312">Distance from midpoint (price units); hover points for bin counts</text>
+<text x="20" y="1350" class="title">informed full book (gamma=0.1, 40000 quote observations); fit</text>
+<line x1="75" y1="1550" x2="850" y2="1550" class="axis"/>
+<line x1="75" y1="1370" x2="75" y2="1550" class="axis"/>
+<line x1="75" y1="1550.0" x2="850" y2="1550.0" class="grid"/>
+<text x="28" y="1554.0">0.0</text>
+<line x1="75" y1="1505.0" x2="850" y2="1505.0" class="grid"/>
+<text x="28" y="1509.0">50.0</text>
+<line x1="75" y1="1460.0" x2="850" y2="1460.0" class="grid"/>
+<text x="28" y="1464.0">100.0</text>
+<line x1="75" y1="1415.0" x2="850" y2="1415.0" class="grid"/>
+<text x="28" y="1419.0">150.0</text>
+<line x1="75" y1="1370.0" x2="850" y2="1370.0" class="grid"/>
+<text x="28" y="1374.0">200.0</text>
+<circle cx="75.00" cy="1516.77" r="3" fill="#2457a6"><title>distance=0; observations=2064; fills=381; exposure=10.32; rate=36.9186</title></circle>
+<circle cx="81.74" cy="1523.51" r="3" fill="#2457a6"><title>distance=0.05; observations=265; fills=39; exposure=1.325; rate=29.434</title></circle>
+<circle cx="88.48" cy="1526.66" r="3" fill="#2457a6"><title>distance=0.1; observations=401; fills=52; exposure=2.005; rate=25.9352</title></circle>
+<circle cx="95.22" cy="1524.29" r="3" fill="#2457a6"><title>distance=0.15; observations=441; fills=63; exposure=2.205; rate=28.5714</title></circle>
+<circle cx="101.96" cy="1525.12" r="3" fill="#2457a6"><title>distance=0.2; observations=521; fills=72; exposure=2.605; rate=27.6392</title></circle>
+<circle cx="108.70" cy="1528.90" r="3" fill="#2457a6"><title>distance=0.25; observations=691; fills=81; exposure=3.455; rate=23.4443</title></circle>
+<circle cx="115.43" cy="1530.40" r="3" fill="#2457a6"><title>distance=0.3; observations=891; fills=97; exposure=4.455; rate=21.7733</title></circle>
+<circle cx="122.17" cy="1530.37" r="3" fill="#2457a6"><title>distance=0.35; observations=1027; fills=112; exposure=5.135; rate=21.8111</title></circle>
+<circle cx="128.91" cy="1531.49" r="3" fill="#2457a6"><title>distance=0.4; observations=1235; fills=127; exposure=6.175; rate=20.5668</title></circle>
+<circle cx="135.65" cy="1531.63" r="3" fill="#2457a6"><title>distance=0.45; observations=1264; fills=129; exposure=6.32; rate=20.4114</title></circle>
+<circle cx="142.39" cy="1530.33" r="3" fill="#2457a6"><title>distance=0.5; observations=1446; fills=158; exposure=7.23; rate=21.8534</title></circle>
+<circle cx="149.13" cy="1532.93" r="3" fill="#2457a6"><title>distance=0.55; observations=1698; fills=161; exposure=8.49; rate=18.9635</title></circle>
+<circle cx="155.87" cy="1528.84" r="3" fill="#2457a6"><title>distance=0.6; observations=2884; fills=339; exposure=14.42; rate=23.509</title></circle>
+<circle cx="162.61" cy="1531.10" r="3" fill="#2457a6"><title>distance=0.65; observations=7602; fills=798; exposure=38.01; rate=20.9945</title></circle>
+<circle cx="169.35" cy="1530.98" r="3" fill="#2457a6"><title>distance=0.7; observations=3170; fills=335; exposure=15.85; rate=21.1356</title></circle>
+<circle cx="176.09" cy="1530.86" r="3" fill="#2457a6"><title>distance=0.75; observations=1853; fills=197; exposure=9.265; rate=21.2628</title></circle>
+<circle cx="182.83" cy="1531.08" r="3" fill="#2457a6"><title>distance=0.8; observations=1560; fills=164; exposure=7.8; rate=21.0256</title></circle>
+<circle cx="189.57" cy="1537.92" r="3" fill="#2457a6"><title>distance=0.85; observations=2279; fills=153; exposure=11.395; rate=13.4269</title></circle>
+<circle cx="196.30" cy="1528.52" r="3" fill="#2457a6"><title>distance=0.9; observations=1165; fills=139; exposure=5.825; rate=23.8627</title></circle>
+<circle cx="203.04" cy="1528.57" r="3" fill="#2457a6"><title>distance=0.95; observations=966; fills=115; exposure=4.83; rate=23.8095</title></circle>
+<circle cx="209.78" cy="1527.32" r="3" fill="#2457a6"><title>distance=1; observations=873; fills=110; exposure=4.365; rate=25.2005</title></circle>
+<circle cx="216.52" cy="1527.95" r="3" fill="#2457a6"><title>distance=1.05; observations=694; fills=85; exposure=3.47; rate=24.4957</title></circle>
+<circle cx="223.26" cy="1530.05" r="3" fill="#2457a6"><title>distance=1.1; observations=731; fills=81; exposure=3.655; rate=22.1614</title></circle>
+<circle cx="230.00" cy="1524.66" r="3" fill="#2457a6"><title>distance=1.15; observations=547; fills=77; exposure=2.735; rate=28.1536</title></circle>
+<circle cx="236.74" cy="1532.08" r="3" fill="#2457a6"><title>distance=1.2; observations=442; fills=44; exposure=2.21; rate=19.9095</title></circle>
+<circle cx="243.48" cy="1530.87" r="3" fill="#2457a6"><title>distance=1.25; observations=414; fills=44; exposure=2.07; rate=21.256</title></circle>
+<circle cx="250.22" cy="1525.77" r="3" fill="#2457a6"><title>distance=1.3; observations=364; fills=49; exposure=1.82; rate=26.9231</title></circle>
+<circle cx="256.96" cy="1520.11" r="3" fill="#2457a6"><title>distance=1.35; observations=277; fills=46; exposure=1.385; rate=33.213</title></circle>
+<circle cx="263.70" cy="1528.73" r="3" fill="#2457a6"><title>distance=1.4; observations=237; fills=28; exposure=1.185; rate=23.6287</title></circle>
+<circle cx="270.43" cy="1530.33" r="3" fill="#2457a6"><title>distance=1.45; observations=183; fills=20; exposure=0.915; rate=21.8579</title></circle>
+<circle cx="277.17" cy="1532.30" r="3" fill="#2457a6"><title>distance=1.5; observations=183; fills=18; exposure=0.915; rate=19.6721</title></circle>
+<circle cx="283.91" cy="1519.78" r="3" fill="#2457a6"><title>distance=1.55; observations=137; fills=23; exposure=0.685; rate=33.5766</title></circle>
+<circle cx="290.65" cy="1530.58" r="3" fill="#2457a6"><title>distance=1.6; observations=139; fills=15; exposure=0.695; rate=21.5827</title></circle>
+<circle cx="297.39" cy="1523.72" r="3" fill="#2457a6"><title>distance=1.65; observations=137; fills=20; exposure=0.685; rate=29.1971</title></circle>
+<circle cx="304.13" cy="1516.25" r="3" fill="#2457a6"><title>distance=1.7; observations=96; fills=18; exposure=0.48; rate=37.5</title></circle>
+<circle cx="310.87" cy="1530.20" r="3" fill="#2457a6"><title>distance=1.75; observations=100; fills=11; exposure=0.5; rate=22</title></circle>
+<circle cx="317.61" cy="1527.81" r="3" fill="#2457a6"><title>distance=1.8; observations=73; fills=9; exposure=0.365; rate=24.6575</title></circle>
+<circle cx="324.35" cy="1536.96" r="3" fill="#2457a6"><title>distance=1.85; observations=69; fills=5; exposure=0.345; rate=14.4928</title></circle>
+<circle cx="331.09" cy="1522.31" r="3" fill="#2457a6"><title>distance=1.9; observations=52; fills=8; exposure=0.26; rate=30.7692</title></circle>
+<circle cx="337.83" cy="1523.00" r="3" fill="#2457a6"><title>distance=1.95; observations=60; fills=9; exposure=0.3; rate=30</title></circle>
+<circle cx="344.57" cy="1517.76" r="3" fill="#2457a6"><title>distance=2; observations=67; fills=12; exposure=0.335; rate=35.8209</title></circle>
+<circle cx="351.30" cy="1518.70" r="3" fill="#2457a6"><title>distance=2.05; observations=46; fills=8; exposure=0.23; rate=34.7826</title></circle>
+<circle cx="358.04" cy="1535.00" r="3" fill="#2457a6"><title>distance=2.1; observations=60; fills=5; exposure=0.3; rate=16.6667</title></circle>
+<circle cx="364.78" cy="1536.15" r="3" fill="#2457a6"><title>distance=2.15; observations=52; fills=4; exposure=0.26; rate=15.3846</title></circle>
+<circle cx="371.52" cy="1530.00" r="3" fill="#2457a6"><title>distance=2.2; observations=27; fills=3; exposure=0.135; rate=22.2222</title></circle>
+<circle cx="378.26" cy="1535.60" r="3" fill="#2457a6"><title>distance=2.25; observations=25; fills=2; exposure=0.125; rate=16</title></circle>
+<circle cx="385.00" cy="1521.58" r="3" fill="#2457a6"><title>distance=2.3; observations=19; fills=3; exposure=0.095; rate=31.5789</title></circle>
+<circle cx="391.74" cy="1536.15" r="3" fill="#2457a6"><title>distance=2.35; observations=13; fills=1; exposure=0.065; rate=15.3846</title></circle>
+<circle cx="398.48" cy="1505.00" r="3" fill="#2457a6"><title>distance=2.4; observations=32; fills=8; exposure=0.16; rate=50</title></circle>
+<circle cx="405.22" cy="1524.29" r="3" fill="#2457a6"><title>distance=2.45; observations=35; fills=5; exposure=0.175; rate=28.5714</title></circle>
+<circle cx="411.96" cy="1522.31" r="3" fill="#2457a6"><title>distance=2.5; observations=26; fills=4; exposure=0.13; rate=30.7692</title></circle>
+<circle cx="418.70" cy="1533.64" r="3" fill="#2457a6"><title>distance=2.55; observations=22; fills=2; exposure=0.11; rate=18.1818</title></circle>
+<circle cx="425.43" cy="1550.00" r="3" fill="#2457a6"><title>distance=2.6; observations=19; fills=0; exposure=0.095; rate=0</title></circle>
+<circle cx="432.17" cy="1525.45" r="3" fill="#2457a6"><title>distance=2.65; observations=22; fills=3; exposure=0.11; rate=27.2727</title></circle>
+<circle cx="438.91" cy="1524.29" r="3" fill="#2457a6"><title>distance=2.7; observations=21; fills=3; exposure=0.105; rate=28.5714</title></circle>
+<circle cx="445.65" cy="1516.25" r="3" fill="#2457a6"><title>distance=2.75; observations=16; fills=3; exposure=0.08; rate=37.5</title></circle>
+<circle cx="452.39" cy="1520.00" r="3" fill="#2457a6"><title>distance=2.8; observations=12; fills=2; exposure=0.06; rate=33.3333</title></circle>
+<circle cx="459.13" cy="1522.31" r="3" fill="#2457a6"><title>distance=2.85; observations=13; fills=2; exposure=0.065; rate=30.7692</title></circle>
+<circle cx="465.87" cy="1521.20" r="3" fill="#2457a6"><title>distance=2.9; observations=25; fills=4; exposure=0.125; rate=32</title></circle>
+<circle cx="472.61" cy="1532.86" r="3" fill="#2457a6"><title>distance=2.95; observations=21; fills=2; exposure=0.105; rate=19.0476</title></circle>
+<circle cx="479.35" cy="1550.00" r="3" fill="#2457a6"><title>distance=3; observations=4; fills=0; exposure=0.02; rate=0</title></circle>
+<circle cx="486.09" cy="1510.00" r="3" fill="#2457a6"><title>distance=3.05; observations=9; fills=2; exposure=0.045; rate=44.4444</title></circle>
+<circle cx="492.83" cy="1550.00" r="3" fill="#2457a6"><title>distance=3.1; observations=7; fills=0; exposure=0.035; rate=0</title></circle>
+<circle cx="499.57" cy="1550.00" r="3" fill="#2457a6"><title>distance=3.15; observations=9; fills=0; exposure=0.045; rate=0</title></circle>
+<circle cx="506.30" cy="1537.14" r="3" fill="#2457a6"><title>distance=3.2; observations=14; fills=1; exposure=0.07; rate=14.2857</title></circle>
+<circle cx="513.04" cy="1538.00" r="3" fill="#2457a6"><title>distance=3.25; observations=15; fills=1; exposure=0.075; rate=13.3333</title></circle>
+<circle cx="519.78" cy="1550.00" r="3" fill="#2457a6"><title>distance=3.3; observations=10; fills=0; exposure=0.05; rate=0</title></circle>
+<circle cx="526.52" cy="1550.00" r="3" fill="#2457a6"><title>distance=3.35; observations=6; fills=0; exposure=0.03; rate=0</title></circle>
+<circle cx="533.26" cy="1550.00" r="3" fill="#2457a6"><title>distance=3.4; observations=4; fills=0; exposure=0.02; rate=0</title></circle>
+<circle cx="540.00" cy="1550.00" r="3" fill="#2457a6"><title>distance=3.45; observations=4; fills=0; exposure=0.02; rate=0</title></circle>
+<circle cx="546.74" cy="1370.00" r="3" fill="#2457a6"><title>distance=3.5; observations=2; fills=2; exposure=0.01; rate=200</title></circle>
+<circle cx="553.48" cy="1550.00" r="3" fill="#2457a6"><title>distance=3.55; observations=6; fills=0; exposure=0.03; rate=0</title></circle>
+<circle cx="560.22" cy="1490.00" r="3" fill="#2457a6"><title>distance=3.6; observations=3; fills=1; exposure=0.015; rate=66.6667</title></circle>
+<circle cx="566.96" cy="1550.00" r="3" fill="#2457a6"><title>distance=3.65; observations=3; fills=0; exposure=0.015; rate=0</title></circle>
+<circle cx="573.70" cy="1550.00" r="3" fill="#2457a6"><title>distance=3.7; observations=3; fills=0; exposure=0.015; rate=0</title></circle>
+<circle cx="580.43" cy="1370.00" r="3" fill="#2457a6"><title>distance=3.75; observations=1; fills=1; exposure=0.005; rate=200</title></circle>
+<circle cx="587.17" cy="1550.00" r="3" fill="#2457a6"><title>distance=3.8; observations=3; fills=0; exposure=0.015; rate=0</title></circle>
+<circle cx="593.91" cy="1550.00" r="3" fill="#2457a6"><title>distance=3.85; observations=2; fills=0; exposure=0.01; rate=0</title></circle>
+<circle cx="607.39" cy="1460.00" r="3" fill="#2457a6"><title>distance=3.95; observations=2; fills=1; exposure=0.01; rate=100</title></circle>
+<circle cx="614.13" cy="1520.00" r="3" fill="#2457a6"><title>distance=4; observations=6; fills=1; exposure=0.03; rate=33.3333</title></circle>
+<circle cx="620.87" cy="1550.00" r="3" fill="#2457a6"><title>distance=4.05; observations=6; fills=0; exposure=0.03; rate=0</title></circle>
+<circle cx="627.61" cy="1550.00" r="3" fill="#2457a6"><title>distance=4.1; observations=3; fills=0; exposure=0.015; rate=0</title></circle>
+<circle cx="641.09" cy="1550.00" r="3" fill="#2457a6"><title>distance=4.2; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="647.83" cy="1550.00" r="3" fill="#2457a6"><title>distance=4.25; observations=3; fills=0; exposure=0.015; rate=0</title></circle>
+<circle cx="654.57" cy="1550.00" r="3" fill="#2457a6"><title>distance=4.3; observations=3; fills=0; exposure=0.015; rate=0</title></circle>
+<circle cx="661.30" cy="1505.00" r="3" fill="#2457a6"><title>distance=4.35; observations=4; fills=1; exposure=0.02; rate=50</title></circle>
+<circle cx="668.04" cy="1496.00" r="3" fill="#2457a6"><title>distance=4.4; observations=10; fills=3; exposure=0.05; rate=60</title></circle>
+<circle cx="674.78" cy="1527.50" r="3" fill="#2457a6"><title>distance=4.45; observations=8; fills=1; exposure=0.04; rate=25</title></circle>
+<circle cx="681.52" cy="1550.00" r="3" fill="#2457a6"><title>distance=4.5; observations=6; fills=0; exposure=0.03; rate=0</title></circle>
+<circle cx="688.26" cy="1550.00" r="3" fill="#2457a6"><title>distance=4.55; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="695.00" cy="1550.00" r="3" fill="#2457a6"><title>distance=4.6; observations=4; fills=0; exposure=0.02; rate=0</title></circle>
+<circle cx="701.74" cy="1550.00" r="3" fill="#2457a6"><title>distance=4.65; observations=2; fills=0; exposure=0.01; rate=0</title></circle>
+<circle cx="708.48" cy="1550.00" r="3" fill="#2457a6"><title>distance=4.7; observations=2; fills=0; exposure=0.01; rate=0</title></circle>
+<circle cx="721.96" cy="1550.00" r="3" fill="#2457a6"><title>distance=4.8; observations=6; fills=0; exposure=0.03; rate=0</title></circle>
+<circle cx="728.70" cy="1490.00" r="3" fill="#2457a6"><title>distance=4.85; observations=3; fills=1; exposure=0.015; rate=66.6667</title></circle>
+<circle cx="735.43" cy="1550.00" r="3" fill="#2457a6"><title>distance=4.9; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="742.17" cy="1550.00" r="3" fill="#2457a6"><title>distance=4.95; observations=2; fills=0; exposure=0.01; rate=0</title></circle>
+<circle cx="748.91" cy="1550.00" r="3" fill="#2457a6"><title>distance=5; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="755.65" cy="1550.00" r="3" fill="#2457a6"><title>distance=5.05; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="762.39" cy="1550.00" r="3" fill="#2457a6"><title>distance=5.1; observations=2; fills=0; exposure=0.01; rate=0</title></circle>
+<circle cx="775.87" cy="1550.00" r="3" fill="#2457a6"><title>distance=5.2; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="782.61" cy="1550.00" r="3" fill="#2457a6"><title>distance=5.25; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="796.09" cy="1430.00" r="3" fill="#2457a6"><title>distance=5.35; observations=3; fills=2; exposure=0.015; rate=133.333</title></circle>
+<circle cx="802.83" cy="1550.00" r="3" fill="#2457a6"><title>distance=5.4; observations=3; fills=0; exposure=0.015; rate=0</title></circle>
+<circle cx="809.57" cy="1550.00" r="3" fill="#2457a6"><title>distance=5.45; observations=2; fills=0; exposure=0.01; rate=0</title></circle>
+<circle cx="816.30" cy="1550.00" r="3" fill="#2457a6"><title>distance=5.5; observations=2; fills=0; exposure=0.01; rate=0</title></circle>
+<circle cx="843.26" cy="1550.00" r="3" fill="#2457a6"><title>distance=5.7; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<circle cx="850.00" cy="1550.00" r="3" fill="#2457a6"><title>distance=5.75; observations=1; fills=0; exposure=0.005; rate=0</title></circle>
+<polyline points="75.00,1528.36 84.69,1528.49 94.38,1528.62 104.06,1528.75 113.75,1528.89 123.44,1529.02 133.12,1529.15 142.81,1529.27 152.50,1529.40 162.19,1529.53 171.88,1529.65 181.56,1529.78 191.25,1529.90 200.94,1530.03 210.62,1530.15 220.31,1530.27 230.00,1530.40 239.69,1530.52 249.38,1530.64 259.06,1530.76 268.75,1530.87 278.44,1530.99 288.12,1531.11 297.81,1531.23 307.50,1531.34 317.19,1531.46 326.88,1531.57 336.56,1531.68 346.25,1531.80 355.94,1531.91 365.62,1532.02 375.31,1532.13 385.00,1532.24 394.69,1532.35 404.38,1532.46 414.06,1532.57 423.75,1532.68 433.44,1532.78 443.12,1532.89 452.81,1532.99 462.50,1533.10 472.19,1533.20 481.88,1533.31 491.56,1533.41 501.25,1533.51 510.94,1533.61 520.62,1533.71 530.31,1533.81 540.00,1533.91 549.69,1534.01 559.38,1534.11 569.06,1534.21 578.75,1534.31 588.44,1534.40 598.12,1534.50 607.81,1534.59 617.50,1534.69 627.19,1534.78 636.88,1534.88 646.56,1534.97 656.25,1535.06 665.94,1535.16 675.62,1535.25 685.31,1535.34 695.00,1535.43 704.69,1535.52 714.38,1535.61 724.06,1535.70 733.75,1535.78 743.44,1535.87 753.12,1535.96 762.81,1536.05 772.50,1536.13 782.19,1536.22 791.88,1536.30 801.56,1536.39 811.25,1536.47 820.94,1536.55 830.62,1536.64 840.31,1536.72 850.00,1536.80" fill="none" stroke="#cc4b37" stroke-width="2"/>
+<text x="240" y="1572">Distance from midpoint (price units); hover points for bin counts</text>
 </svg>
