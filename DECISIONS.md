@@ -28,10 +28,12 @@
   checkout has no verified source/terms record. The synthetic simulator should
   remain independently runnable; add dataset calibration only after verifying
   the exact source, license/terms, schema, and redistribution restrictions.
-- **Confidence intervals:** the reported PnL intervals use a normal
-  approximation across seeds. If seed counts are increased materially, a
-  paired bootstrap interval may be preferable, but no dependency is added for
-  this initial research version.
+- **Confidence intervals:** unpaired summaries use a normal approximation over
+  seeds. Paired PnL differences also report a paired bootstrap over seeds
+  (10,000 resamples, fixed bootstrap seed 271828) alongside the normal
+  approximation. The reported run uses 100 seeds; an earlier 20-seed run gave
+  the same picture, with some estimated-vs-symmetric orderings changing within
+  noise.
 - **Informed flow:** the informed regime uses sign of the preceding observed
   midpoint move as a simple directional signal. It is not intended as a
   realistic model of private information or strategic order splitting.
